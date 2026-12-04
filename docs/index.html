@@ -6,7 +6,7 @@
 <style>
   :root{color-scheme:light dark;
     --bg:#faf9f7; --card:#fff; --ink:#1b1a18; --muted:#6b6862; --line:#e5e1da;
-    --ok:#3f8f5f; --warn:#b07d1a; --bad:#c0392b; --accent:#2c3e6b;}
+    --ok:#387f54; --warn:#956a16; --bad:#c0392b; --accent:#2c3e6b;}
   @media (prefers-color-scheme:dark){:root{
     --bg:#16161a; --card:#1f1f25; --ink:#eceaf0; --muted:#a09daa; --line:#32323c;
     --ok:#6fc48c; --warn:#e0ad4a; --bad:#ef7566; --accent:#9db2e8;}}
@@ -36,20 +36,23 @@
   .ok .badge{color:var(--ok)} .warn .badge{color:var(--warn)} .fail .badge{color:var(--bad)}
   .detail{margin:.55rem 0 0;padding-left:1.15rem;font-size:.87rem;line-height:1.45}
   .detail.bad{color:var(--bad)} .detail.meh{color:var(--muted)}
+  .a11y-head{margin:.6rem 0 0;font-size:.87rem;font-weight:600;color:var(--warn)}
+  .detail.a11y{margin-top:.2rem;color:var(--muted)}
   footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);
     color:var(--muted);font-size:.85rem}
 </style></head><body><div class="wrap">
 
 <h1>Rize interactive pages</h1>
-<p class="stamp">Last checked December 3, 2026 at 8:16 AM Eastern. Checked automatically every week and before each term.</p>
+<p class="stamp">Last checked December 4, 2026 at 1:13 PM Eastern. Checked automatically every week and before each term.</p>
 
 <div class="summary">
   <h2>Everything is working. Some pages have minor notes.</h2>
   <ul class="counts">
-    <li><b>205</b> working</li>
-    <li><b>32</b> with notes</li>
+    <li><b>208</b> working</li>
+    <li><b>30</b> with notes</li>
     <li><b>0</b> broken</li>
-    <li><b>237</b> pages total</li>
+    <li><b>238</b> pages total</li>
+    <li><b>28</b> with serious accessibility problems</li>
   </ul>
   <p class="what"><strong>Instructors:</strong> you do not need to check anything on this page yourself.
   If a page below is marked <strong>Broken</strong>, or if a page looks wrong to you while teaching,
@@ -67,6 +70,7 @@
         </div>
         
         <ul class="detail meh"><li>Outbound link is dead (HTTP 404): https://www.ecfr.gov/current/title-41/subtitle-B/chapter-60/part-60-3</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -76,6 +80,7 @@
         </div>
         
         <ul class="detail meh"><li>Outbound link is dead (HTTP 406): https://www.euronews.com/next/2024/12/20/italys-privacy-watchdog-fines-openai-15-million-after-probe-into-chatgpt-data-collection</li><li>Outbound link is dead (HTTP 406): https://time.com/6247678/openai-kenya-workers/</li></ul>
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -83,6 +88,7 @@
           <a href="https://ail-iv.netlify.app/a1-black-mirror/">Black Mirror Scenario Analysis · AIL IV Assignment 1</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -94,6 +100,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Scrollable region must have keyboard access, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -103,6 +111,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Scrollable region must have keyboard access, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -112,6 +122,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Scrollable region must have keyboard access, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -121,6 +133,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Scrollable region must have keyboard access, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -128,6 +142,7 @@
           <a href="https://ail-iv.netlify.app/a6-transparency-label/">EU AI Act: Transparency Label · AIL IV Assignment 6</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -139,6 +154,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -148,6 +164,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Scrollable region must have keyboard access, 3 places</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -157,6 +175,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Scrollable region must have keyboard access, 3 places</li></ul>
       </li></ul>
 <h3>ASM I</h3>
 <ul class="pages">
@@ -168,6 +188,7 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -177,6 +198,7 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js</li></ul>
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -184,6 +206,7 @@
           <a href="https://swachtel-dev.github.io/asm-fm-formula-trainer/?unit=3">Exam FM Formula Trainer</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -195,6 +218,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -202,6 +226,7 @@
           <a href="https://swachtel-dev.github.io/asm-fm-formula-trainer/?unit=10">Exam FM Formula Trainer</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -213,6 +238,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -220,6 +246,7 @@
           <a href="https://swachtel-dev.github.io/asm-fm-formula-trainer/?unit=5">Exam FM Formula Trainer</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -231,6 +258,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -238,6 +266,7 @@
           <a href="https://swachtel-dev.github.io/asm-fm-formula-trainer/">Exam FM Formula Trainer</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -249,6 +278,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -256,6 +286,7 @@
           <a href="https://swachtel-dev.github.io/asm-fm-formula-trainer/?unit=9">Exam FM Formula Trainer</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -267,6 +298,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -274,6 +306,7 @@
           <a href="https://swachtel-dev.github.io/asm-fm-formula-trainer/?unit=6">Exam FM Formula Trainer</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -285,6 +318,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>DAM II</h3>
 <ul class="pages">
@@ -296,6 +331,7 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -305,6 +341,7 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -314,6 +351,7 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -323,6 +361,7 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -332,6 +371,7 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js</li></ul>
+        
       </li></ul>
 <h3>ECONM II</h3>
 <ul class="pages">
@@ -343,6 +383,7 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js</li><li>Depends on an unpinned CDN version, which can change without notice: https://cdn.jsdelivr.net/npm/marked/marked.min.js</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -352,6 +393,7 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js</li><li>Depends on an unpinned CDN version, which can change without notice: https://cdn.jsdelivr.net/npm/marked/marked.min.js</li></ul>
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -361,101 +403,10 @@
         </div>
         
         
-      </li></ul>
-<h3>ENGLH I</h3>
-<ul class="pages">
-      <li class="page warn">
-        <div class="page-head">
-          <span class="dot" aria-hidden="true"></span>
-          <a href="https://englh-i.netlify.app/summary-showdown/">Summary Showdown | ENGLH I</a>
-          <span class="badge">Note</span>
-        </div>
-        
-        <ul class="detail meh"><li>Outbound link is dead (HTTP 0): https://www.npr.org/sections/shots-health-news/2025/02/04/nx-s1-5285413/cereal-sugar-kids-advertising-health</li></ul>
-      </li>
-      <li class="page ok">
-        <div class="page-head">
-          <span class="dot" aria-hidden="true"></span>
-          <a href="https://englh-i.netlify.app/reading-the-situation/">Reading the Situation | ENGLH I</a>
-          <span class="badge">Working</span>
-        </div>
-        
-        
-      </li>
-      <li class="page ok">
-        <div class="page-head">
-          <span class="dot" aria-hidden="true"></span>
-          <a href="https://englh-i.netlify.app/the-gist-stand/">The Gist Stand</a>
-          <span class="badge">Working</span>
-        </div>
-        
-        
-      </li>
-      <li class="page ok">
-        <div class="page-head">
-          <span class="dot" aria-hidden="true"></span>
-          <a href="https://englh-i.netlify.app/fact-trail-nyc/">Fact Trail NYC</a>
-          <span class="badge">Working</span>
-        </div>
-        
-        
-      </li>
-      <li class="page ok">
-        <div class="page-head">
-          <span class="dot" aria-hidden="true"></span>
-          <a href="https://englh-i.netlify.app/tracing-a-viral-claim/">Tracing a Viral Claim | ENGLH I</a>
-          <span class="badge">Working</span>
-        </div>
-        
-        
-      </li>
-      <li class="page ok">
-        <div class="page-head">
-          <span class="dot" aria-hidden="true"></span>
-          <a href="https://englh-i.netlify.app/the-other-side/">The Other Side | ENGLH I</a>
-          <span class="badge">Working</span>
-        </div>
-        
-        
-      </li>
-      <li class="page ok">
-        <div class="page-head">
-          <span class="dot" aria-hidden="true"></span>
-          <a href="https://englh-i.netlify.app/town-hall-showdown/">Town Hall Showdown</a>
-          <span class="badge">Working</span>
-        </div>
-        
-        
-      </li>
-      <li class="page ok">
-        <div class="page-head">
-          <span class="dot" aria-hidden="true"></span>
-          <a href="https://englh-i.netlify.app/conversation-map/">Conversation Map | ENGLH I</a>
-          <span class="badge">Working</span>
-        </div>
-        
-        
-      </li>
-      <li class="page ok">
-        <div class="page-head">
-          <span class="dot" aria-hidden="true"></span>
-          <a href="https://englh-i.netlify.app/the-parlor/">The Parlor</a>
-          <span class="badge">Working</span>
-        </div>
-        
         
       </li></ul>
 <h3>FINAN VIII</h3>
 <ul class="pages">
-      <li class="page warn">
-        <div class="page-head">
-          <span class="dot" aria-hidden="true"></span>
-          <a href="https://swachtel-dev.github.io/gamestop-explorer/">The GameStop Squeeze: A Data Explorer</a>
-          <span class="badge">Note</span>
-        </div>
-        
-        <ul class="detail meh"><li>Outbound link is dead (HTTP 0): https://www.npr.org/2021/02/18/968829355/gamestop-hearing-today-roaring-kitty-along-with-ceos-to-appear-before-congress</li></ul>
-      </li>
       <li class="page warn">
         <div class="page-head">
           <span class="dot" aria-hidden="true"></span>
@@ -464,6 +415,7 @@
         </div>
         
         <ul class="detail meh"><li>Outbound link is dead (HTTP 404): https://investors.block.xyz/financial-information/sec-filings</li><li>Outbound link is dead (HTTP 404): https://investors.sofi.com/financial-information/sec-filings</li><li>Outbound link is dead (HTTP 404): https://investors.toasttab.com/financial-information/sec-filings</li></ul>
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -471,6 +423,7 @@
           <a href="https://swachtel-dev.github.io/digital-asset-profiles/">Digital Asset Profiles | FINAN-VIII Unit 5</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -482,6 +435,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -489,6 +443,7 @@
           <a href="https://swachtel-dev.github.io/cbdc-primer/">Central Bank Digital Currencies Primer</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -500,6 +455,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -507,6 +463,7 @@
           <a href="https://swachtel-dev.github.io/blockchain-crypto-primer/">Blockchain, Crypto, and Digital Assets — FINAN VIII Unit 5</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -518,6 +475,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -525,6 +483,7 @@
           <a href="https://swachtel-dev.github.io/reserve-currency-wargame/">Reserve Currency Wargame · FINAN VIII</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -536,6 +495,17 @@
         </div>
         
         
+        
+      </li>
+      <li class="page ok">
+        <div class="page-head">
+          <span class="dot" aria-hidden="true"></span>
+          <a href="https://swachtel-dev.github.io/gamestop-explorer/">The GameStop Squeeze: A Data Explorer</a>
+          <span class="badge">Working</span>
+        </div>
+        
+        
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -543,6 +513,7 @@
           <a href="https://swachtel-dev.github.io/algorithmic-lending/">Algorithmic Lending and Credit Access</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -556,6 +527,8 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css</li></ul>
+        <p class="a11y-head">Accessibility: 2 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Buttons must have discernible text, 1 place</li><li>Elements must meet minimum color contrast ratio thresholds, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -565,6 +538,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -572,6 +547,7 @@
           <a href="https://ethicsquiz.netlify.app/">Your Ethical Compass — Ethics and Justice Assessment</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -585,6 +561,7 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js</li><li>Depends on an unpinned CDN version, which can change without notice: https://cdn.jsdelivr.net/npm/marked/marked.min.js</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -594,6 +571,7 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js</li><li>Depends on an unpinned CDN version, which can change without notice: https://cdn.jsdelivr.net/npm/marked/marked.min.js</li></ul>
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -601,6 +579,7 @@
           <a href="https://swachtel-dev.github.io/calc-batting-cage/">The Batting Cage — Calc II</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -612,6 +591,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must have their visible text as part of their accessible name, 1 place</li></ul>
       </li></ul>
 <h3>PROJM VI</h3>
 <ul class="pages">
@@ -623,6 +604,8 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js</li><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js</li></ul>
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must meet minimum color contrast ratio thresholds, 5 places</li></ul>
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -632,6 +615,8 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js</li><li>Outbound link is dead (HTTP 0): https://agilealliance.org/resources/experience-reports/scrum-kanban-teams-journey/</li></ul>
+        <p class="a11y-head">Accessibility: 2 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must have their visible text as part of their accessible name, 8 places</li><li>Links must be distinguishable without relying on color, 1 place</li></ul>
       </li></ul>
 <h3>PSYCH I</h3>
 <ul class="pages">
@@ -643,6 +628,8 @@
         </div>
         
         <ul class="detail meh"><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js</li><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js</li><li>Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js</li></ul>
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must have their visible text as part of their accessible name, 1 place</li></ul>
       </li></ul>
 <h3>SPNSH II</h3>
 <ul class="pages">
@@ -654,6 +641,7 @@
         </div>
         
         <ul class="detail meh"><li>Page rendered only 182 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -662,7 +650,8 @@
           <span class="badge">Note</span>
         </div>
         
-        <ul class="detail meh"><li>Page rendered only 137 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        <ul class="detail meh"><li>Page rendered only 153 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -671,7 +660,8 @@
           <span class="badge">Note</span>
         </div>
         
-        <ul class="detail meh"><li>Page rendered only 126 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        <ul class="detail meh"><li>Page rendered only 131 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -681,6 +671,7 @@
         </div>
         
         <ul class="detail meh"><li>Page rendered only 161 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -689,7 +680,8 @@
           <span class="badge">Note</span>
         </div>
         
-        <ul class="detail meh"><li>Page rendered only 178 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        <ul class="detail meh"><li>Page rendered only 177 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -698,7 +690,8 @@
           <span class="badge">Note</span>
         </div>
         
-        <ul class="detail meh"><li>Page rendered only 149 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        <ul class="detail meh"><li>Page rendered only 152 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -707,7 +700,8 @@
           <span class="badge">Note</span>
         </div>
         
-        <ul class="detail meh"><li>Page rendered only 132 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        <ul class="detail meh"><li>Page rendered only 135 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -716,7 +710,8 @@
           <span class="badge">Note</span>
         </div>
         
-        <ul class="detail meh"><li>Page rendered only 153 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        <ul class="detail meh"><li>Page rendered only 150 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -726,6 +721,7 @@
         </div>
         
         <ul class="detail meh"><li>Page rendered only 152 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -734,7 +730,8 @@
           <span class="badge">Note</span>
         </div>
         
-        <ul class="detail meh"><li>Page rendered only 185 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        <ul class="detail meh"><li>Page rendered only 155 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -743,7 +740,8 @@
           <span class="badge">Note</span>
         </div>
         
-        <ul class="detail meh"><li>Page rendered only 152 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        <ul class="detail meh"><li>Page rendered only 195 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page warn">
         <div class="page-head">
@@ -752,7 +750,8 @@
           <span class="badge">Note</span>
         </div>
         
-        <ul class="detail meh"><li>Page rendered only 140 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        <ul class="detail meh"><li>Page rendered only 144 characters of visible text (floor 300), but its own self-check passed.</li></ul>
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -760,6 +759,7 @@
           <a href="https://spanish-ii.netlify.app/spnsh2-tareas/index.html?unit=2">Unit 2: Mis vacaciones preferidas · Spanish II</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -771,6 +771,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -778,6 +779,7 @@
           <a href="https://spanish-ii.netlify.app/spnsh2-tareas/index.html?unit=4">Unit 4: ¡Ayúdame con la fiesta! · Spanish II</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -789,6 +791,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -796,6 +799,7 @@
           <a href="https://spanish-ii.netlify.app/spnsh2-tareas/index.html?unit=6">Unit 6: Un día en mi vida de estudiante · Spanish II</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -807,6 +811,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -814,6 +819,7 @@
           <a href="https://spanish-ii.netlify.app/spnsh2-tareas/index.html?unit=8">Unit 8: Cuando yo era niño o niña · Spanish II</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -825,6 +831,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -832,6 +839,7 @@
           <a href="https://spanish-ii.netlify.app/spnsh2-tareas/index.html?unit=10">Unit 10: De compras · Spanish II</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -843,6 +851,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -850,6 +859,7 @@
           <a href="https://spanish-ii.netlify.app/spnsh2-tareas/index.html?unit=12">Unit 12: Un recuerdo especial, borrador · Spanish II</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -861,6 +871,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -868,6 +879,7 @@
           <a href="https://spanish-ii.netlify.app/spnsh2-tareas/index.html?unit=14">Unit 14: Un recuerdo especial · Spanish II</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -881,6 +893,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>ACCNT I</h3>
 <ul class="pages">
@@ -892,6 +906,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>ACCNT X</h3>
 <ul class="pages">
@@ -901,6 +917,7 @@
           <a href="https://swachtel-dev.github.io/translate-or-remeasure/">Translate or Remeasure</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -914,6 +931,7 @@
         </div>
         
         
+        
       </li></ul>
 <h3>AIL I</h3>
 <ul class="pages">
@@ -925,6 +943,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>AIL II</h3>
 <ul class="pages">
@@ -936,6 +956,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>AIL III</h3>
 <ul class="pages">
@@ -947,6 +969,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -956,6 +979,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must meet minimum color contrast ratio thresholds, 3 places</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -963,6 +988,7 @@
           <a href="https://ail-iii.netlify.app/styling/">Screen Studio: Spacing and Type</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -974,6 +1000,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -983,6 +1010,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 2 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must meet minimum color contrast ratio thresholds, 3 places</li><li>Images must have alternative text, 6 places</li></ul>
       </li></ul>
 <h3>BIOLG VI</h3>
 <ul class="pages">
@@ -992,6 +1021,7 @@
           <a href="https://rizecomputerscience.github.io/Anatomy-I-StudyGuide/">Units 1 to 13 Practice</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -1005,6 +1035,19 @@
         </div>
         
         
+        
+      </li></ul>
+<h3>BUSNS XII</h3>
+<ul class="pages">
+      <li class="page ok">
+        <div class="page-head">
+          <span class="dot" aria-hidden="true"></span>
+          <a href="https://busns12-hindsight-trap.netlify.app/">The Hindsight Trap</a>
+          <span class="badge">Working</span>
+        </div>
+        
+        
+        
       </li></ul>
 <h3>CHEMY I</h3>
 <ul class="pages">
@@ -1014,6 +1057,7 @@
           <a href="https://rizecomputerscience.github.io/Chemistry-I-StudyGuide/">General Chemistry I Practice</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -1027,6 +1071,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1034,6 +1079,7 @@
           <a href="https://chem-ii-unit2.netlify.app/">CHEMY II Unit 2 Slides</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1045,6 +1091,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1052,6 +1099,7 @@
           <a href="https://chem-ii-unit4.netlify.app/">CHEMY II Unit 4 Slides</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -1065,6 +1113,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>COMPS VII</h3>
 <ul class="pages">
@@ -1076,6 +1126,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>CRIMJ VII</h3>
 <ul class="pages">
@@ -1087,6 +1139,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1096,6 +1149,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1103,6 +1157,7 @@
           <a href="https://follow-the-case.netlify.app/">Follow the Case: One Case, Two States</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -1116,6 +1171,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>DMARK I</h3>
 <ul class="pages">
@@ -1127,6 +1184,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>DMARK III</h3>
 <ul class="pages">
@@ -1138,6 +1197,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>DSM I</h3>
 <ul class="pages">
@@ -1149,6 +1210,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>ECONM I</h3>
 <ul class="pages">
@@ -1160,6 +1223,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1167,6 +1231,7 @@
           <a href="https://swachtel-dev.github.io/macro-practice-exams/midterm/">Practice Midterm — ECONM-I</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1178,6 +1243,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1185,6 +1251,7 @@
           <a href="https://swachtel-dev.github.io/macro-interactives/u2.html">The Market Lab — ECONM-I Unit 2</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1196,6 +1263,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1203,6 +1271,99 @@
           <a href="https://swachtel-dev.github.io/macro-interactives/u3.html">The PPF Lab — ECONM-I Unit 3</a>
           <span class="badge">Working</span>
         </div>
+        
+        
+        
+      </li></ul>
+<h3>ENGLH I</h3>
+<ul class="pages">
+      <li class="page ok">
+        <div class="page-head">
+          <span class="dot" aria-hidden="true"></span>
+          <a href="https://englh-i.netlify.app/reading-the-situation/">Reading the Situation | ENGLH I</a>
+          <span class="badge">Working</span>
+        </div>
+        
+        
+        
+      </li>
+      <li class="page ok">
+        <div class="page-head">
+          <span class="dot" aria-hidden="true"></span>
+          <a href="https://englh-i.netlify.app/summary-showdown/">Summary Showdown | ENGLH I</a>
+          <span class="badge">Working</span>
+        </div>
+        
+        
+        
+      </li>
+      <li class="page ok">
+        <div class="page-head">
+          <span class="dot" aria-hidden="true"></span>
+          <a href="https://englh-i.netlify.app/the-gist-stand/">The Gist Stand</a>
+          <span class="badge">Working</span>
+        </div>
+        
+        
+        
+      </li>
+      <li class="page ok">
+        <div class="page-head">
+          <span class="dot" aria-hidden="true"></span>
+          <a href="https://englh-i.netlify.app/fact-trail-nyc/">Fact Trail NYC</a>
+          <span class="badge">Working</span>
+        </div>
+        
+        
+        
+      </li>
+      <li class="page ok">
+        <div class="page-head">
+          <span class="dot" aria-hidden="true"></span>
+          <a href="https://englh-i.netlify.app/tracing-a-viral-claim/">Tracing a Viral Claim | ENGLH I</a>
+          <span class="badge">Working</span>
+        </div>
+        
+        
+        
+      </li>
+      <li class="page ok">
+        <div class="page-head">
+          <span class="dot" aria-hidden="true"></span>
+          <a href="https://englh-i.netlify.app/the-other-side/">The Other Side | ENGLH I</a>
+          <span class="badge">Working</span>
+        </div>
+        
+        
+        
+      </li>
+      <li class="page ok">
+        <div class="page-head">
+          <span class="dot" aria-hidden="true"></span>
+          <a href="https://englh-i.netlify.app/town-hall-showdown/">Town Hall Showdown</a>
+          <span class="badge">Working</span>
+        </div>
+        
+        
+        
+      </li>
+      <li class="page ok">
+        <div class="page-head">
+          <span class="dot" aria-hidden="true"></span>
+          <a href="https://englh-i.netlify.app/conversation-map/">Conversation Map | ENGLH I</a>
+          <span class="badge">Working</span>
+        </div>
+        
+        
+        
+      </li>
+      <li class="page ok">
+        <div class="page-head">
+          <span class="dot" aria-hidden="true"></span>
+          <a href="https://englh-i.netlify.app/the-parlor/">The Parlor</a>
+          <span class="badge">Working</span>
+        </div>
+        
         
         
       </li></ul>
@@ -1216,6 +1377,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>FINAN I</h3>
 <ul class="pages">
@@ -1227,6 +1390,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1234,6 +1398,7 @@
           <a href="https://swachtel-dev.github.io/finan-i-business-evaluation/">How to Evaluate a Business - FINAN I Unit 2</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1245,6 +1410,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1252,6 +1418,7 @@
           <a href="https://swachtel-dev.github.io/finan-i-financial-markets-preview/">What's Next: Financial Markets and Institutions - FINAN I Unit 14</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1263,6 +1430,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1270,6 +1438,7 @@
           <a href="https://swachtel-dev.github.io/finan-i-trend-toolkit/">Trend Analysis Toolkit - FINAN I Unit 7</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1281,6 +1450,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1288,6 +1458,7 @@
           <a href="https://swachtel-dev.github.io/finan-i-balance-glossary/">Balance Sheet Glossary - FINAN I Unit 5</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1299,6 +1470,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1306,6 +1478,7 @@
           <a href="https://swachtel-dev.github.io/finan-i-excel-projections/">Excel Techniques: Projections and Scenario Modeling - FINAN I Unit 8</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1317,6 +1490,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1324,6 +1498,7 @@
           <a href="https://swachtel-dev.github.io/finan-i-excel-basics/">Excel Basics: Tutorials &amp; Getting Help - FINAN I Unit 2</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1335,6 +1510,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1344,6 +1520,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>FINAN III</h3>
 <ul class="pages">
@@ -1355,6 +1533,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must have their visible text as part of their accessible name, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1362,6 +1542,7 @@
           <a href="https://rizecomputerscience.github.io/finan3-videos/charging-interest.html">Is Charging Interest Evil?</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1373,6 +1554,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1382,6 +1564,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must have their visible text as part of their accessible name, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1389,6 +1573,7 @@
           <a href="https://rizecomputerscience.github.io/finan3-videos/bankfind-tearsheet.html">Finding a Bank's Numbers in FDIC BankFind</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1400,6 +1585,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1407,6 +1593,7 @@
           <a href="https://rizecomputerscience.github.io/finan3-videos/where-a-mortgage-goes.html">Where a Mortgage Goes</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1418,6 +1605,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1425,6 +1613,7 @@
           <a href="https://rizecomputerscience.github.io/finan3-videos/yahoo-earnings-story.html">Finding an Earnings Story on Yahoo Finance</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1436,6 +1625,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1443,6 +1633,7 @@
           <a href="https://rizecomputerscience.github.io/finan3-videos/ir-three-documents.html">Finding a Company's Three Documents on Its Investor Relations Page</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1454,6 +1645,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1461,6 +1653,7 @@
           <a href="https://rizecomputerscience.github.io/finan3-videos/yahoo-closes.html">Finding the Closing Prices Around Your Stock's Biggest Move on Yahoo Finance</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1472,6 +1665,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1479,6 +1673,7 @@
           <a href="https://swachtel-dev.github.io/bond-desk/">The Rate-Shock Bond Desk — Financial Markets and Institutions</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1490,6 +1685,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1497,6 +1693,7 @@
           <a href="https://swachtel-dev.github.io/carry-desk/">The Carry Desk — Financial Markets and Institutions</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1508,6 +1705,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1515,6 +1713,7 @@
           <a href="https://rizecomputerscience.github.io/finan3-florence-desk/">The Banker of Florence</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1526,6 +1725,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1533,6 +1733,7 @@
           <a href="https://rizecomputerscience.github.io/finan3-currency-desk/">The Currency Desk</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -1546,6 +1747,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1553,6 +1755,7 @@
           <a href="https://rizecomputerscience.github.io/finan4-variance-desk/">The Variance Desk</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1564,6 +1767,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1571,6 +1775,7 @@
           <a href="https://rizecomputerscience.github.io/finan4-offer-desk/">The Offer Desk</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1582,6 +1787,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1589,6 +1795,7 @@
           <a href="https://rizecomputerscience.github.io/finan4-cash-flow-desk/">Relevant or Not?</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1600,6 +1807,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1607,6 +1815,7 @@
           <a href="https://rizecomputerscience.github.io/finan4-videos/u08-bond-prices.html">Why Bond Prices Fall When Interest Rates Rise</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1618,6 +1827,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1625,6 +1835,7 @@
           <a href="https://rizecomputerscience.github.io/finan4-valuation-desk/">The Valuation Desk</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1636,6 +1847,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1643,6 +1855,7 @@
           <a href="https://rizecomputerscience.github.io/finan4-videos/project-kit-walkthrough.html">Filling In Your Project Kit: The Draft Steps</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1654,6 +1867,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1663,6 +1877,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1670,6 +1885,7 @@
           <a href="https://rizecomputerscience.github.io/finan4-leverage-desk/">The Leverage Desk</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -1683,6 +1899,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>HADMN I</h3>
 <ul class="pages">
@@ -1694,6 +1912,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1703,6 +1922,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>HADMN II</h3>
 <ul class="pages">
@@ -1714,6 +1935,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 4 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must only use supported ARIA attributes, 15 places</li><li>Required ARIA attributes must be provided, 15 places</li><li>Elements must meet minimum color contrast ratio thresholds, 3 places</li><li>&lt;li&gt; elements must be contained in a &lt;ul&gt; or &lt;ol&gt;, 15 places</li></ul>
       </li></ul>
 <h3>HADMN IV</h3>
 <ul class="pages">
@@ -1725,6 +1948,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1732,6 +1956,7 @@
           <a href="https://lakesidecommunityfishbone.netlify.app/">Lakewood Community Medical Center: ED Throughput Crisis</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1743,6 +1968,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 2 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must meet minimum color contrast ratio thresholds, 9 places</li><li>Select element must have an accessible name, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1750,6 +1977,7 @@
           <a href="https://conflictstylescasenegotiation.netlify.app/">Conflict Navigation in Healthcare Operations</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1761,6 +1989,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must meet minimum color contrast ratio thresholds, 1 place</li></ul>
       </li></ul>
 <h3>HADMN VI</h3>
 <ul class="pages">
@@ -1772,6 +2002,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must have their visible text as part of their accessible name, 6 places</li></ul>
       </li></ul>
 <h3>HISTY II</h3>
 <ul class="pages">
@@ -1781,6 +2013,7 @@
           <a href="https://histyii-orderingww2.netlify.app/">Order the Events of WWII</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -1794,6 +2027,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1801,6 +2036,7 @@
           <a href="https://rizecomputerscience.github.io/ITM/itm1-u7-billing-printer/">Billing office printer · Ticket Bench</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1812,6 +2048,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1819,6 +2056,7 @@
           <a href="https://rizecomputerscience.github.io/ITM/itm1-u7-front-desk-computer/">Front desk computer · Ticket Bench</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1830,6 +2068,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1839,6 +2078,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1846,6 +2086,7 @@
           <a href="https://rizecomputerscience.github.io/ITM/itm1-u8-nurse-phone-wifi/">On-call nurse's phone · Ticket Bench</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -1859,6 +2100,7 @@
         </div>
         
         
+        
       </li></ul>
 <h3>MATHS I</h3>
 <ul class="pages">
@@ -1870,6 +2112,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1879,6 +2122,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must have their visible text as part of their accessible name, 5 places</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1886,6 +2131,7 @@
           <a href="https://rizecomputerscience.github.io/calc1-practice-unit-09/">Unit 9 Practice</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1897,6 +2143,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1904,6 +2151,7 @@
           <a href="https://rizecomputerscience.github.io/calc1-continuity-checker/">Continuity Checker</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1915,6 +2163,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1922,6 +2171,7 @@
           <a href="https://rizecomputerscience.github.io/calc1-sketching-the-derivative/">Sketching the Derivative</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1933,6 +2183,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1940,6 +2191,7 @@
           <a href="https://rizecomputerscience.github.io/calc1-secant-to-tangent/">Secant to Tangent</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1951,6 +2203,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1958,6 +2211,7 @@
           <a href="https://rizecomputerscience.github.io/calc1-adding-up/">Adding Up</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1969,6 +2223,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1978,6 +2233,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>All touch targets must be 24px large, or leave sufficient space, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -1985,6 +2242,7 @@
           <a href="https://rizecomputerscience.github.io/calc1-practice-unit-11/">Unit 11 Practice</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -1996,6 +2254,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2003,6 +2262,7 @@
           <a href="https://rizecomputerscience.github.io/calc1-related-rates-setup/">Related Rates Setup</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2014,6 +2274,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2021,6 +2282,7 @@
           <a href="https://rizecomputerscience.github.io/calc1-practice-unit-02/">Unit 2 Practice</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2032,6 +2294,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2039,6 +2302,7 @@
           <a href="https://rizecomputerscience.github.io/calc1-optimization-explorer/">Optimization Explorer</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2050,6 +2314,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2059,6 +2324,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2066,6 +2332,7 @@
           <a href="https://rizecomputerscience.github.io/calc1-speed-at-an-instant/">Speed at an Instant</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -2079,6 +2346,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2088,6 +2356,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must have their visible text as part of their accessible name, 1 place</li></ul>
       </li></ul>
 <h3>MATHS VII</h3>
 <ul class="pages">
@@ -2099,6 +2369,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2108,6 +2379,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must have their visible text as part of their accessible name, 1 place</li></ul>
       </li></ul>
 <h3>MATHS VIII</h3>
 <ul class="pages">
@@ -2117,6 +2390,7 @@
           <a href="https://rizecomputerscience.github.io/maths8-what-averaging-does/">What Averaging Does</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -2130,6 +2404,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must have their visible text as part of their accessible name, 8 places</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2137,6 +2413,7 @@
           <a href="https://rizecomputerscience.github.io/diffeq1-trace-determinant/">Linear Phase Portraits and the Trace-Determinant Plane</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2148,6 +2425,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2155,6 +2433,7 @@
           <a href="https://rizecomputerscience.github.io/diffeq1-heat-spread/">Watching Heat Spread</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2166,6 +2445,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2173,6 +2453,7 @@
           <a href="https://rizecomputerscience.github.io/diffeq1-phase-lines-harvesting/">Phase Lines and the Harvesting Bifurcation</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2184,6 +2465,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2191,6 +2473,7 @@
           <a href="https://rizecomputerscience.github.io/diffeq1-practice-unit-02/">Unit 2 Practice: Separable Equations and Euler's Method</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2202,6 +2485,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2209,6 +2493,7 @@
           <a href="https://rizecomputerscience.github.io/diffeq1-practice-unit-09/">Unit 9 Practice: The Laplace Transform</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2220,6 +2505,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2227,6 +2513,7 @@
           <a href="https://rizecomputerscience.github.io/diffeq1-practice-unit-11/">Unit 11 Practice: Nonlinear Systems</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2238,6 +2525,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2245,6 +2533,7 @@
           <a href="https://rizecomputerscience.github.io/diffeq1-practice-unit-08/">Unit 8 Practice: Forcing and Resonance</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2256,6 +2545,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2265,6 +2555,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2272,6 +2563,7 @@
           <a href="https://rizecomputerscience.github.io/diffeq1-practice-unit-05/">Unit 5 Practice: Second-Order Linear Equations</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -2285,6 +2577,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>NSM I</h3>
 <ul class="pages">
@@ -2296,6 +2590,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>PHM I</h3>
 <ul class="pages">
@@ -2307,6 +2603,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2316,6 +2613,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>PHYSC II</h3>
 <ul class="pages">
@@ -2327,6 +2626,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2334,6 +2634,7 @@
           <a href="https://physc-ii.netlify.app/unit-3/">Unit 3 Guided Learning</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2345,6 +2646,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2352,6 +2654,7 @@
           <a href="https://physc-ii.netlify.app/unit-5/">Unit 5 Guided Learning</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2363,6 +2666,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2370,6 +2674,7 @@
           <a href="https://physc-ii.netlify.app/unit-8/">Unit 8 Guided Learning</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2381,6 +2686,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2388,6 +2694,7 @@
           <a href="https://physc-ii.netlify.app/unit-10/">Unit 10 Guided Learning</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2399,6 +2706,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2406,6 +2714,7 @@
           <a href="https://physc-ii.netlify.app/unit-12/">Unit 12 Guided Learning</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -2419,6 +2728,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 2 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must meet minimum color contrast ratio thresholds, 3 places (light theme only)</li><li>Interactive controls must not be nested, 1 place</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2426,6 +2737,7 @@
           <a href="https://physc-iv-rhr.netlify.app/">Right-Hand Rule Practice</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li></ul>
@@ -2439,6 +2751,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>PROJM II</h3>
 <ul class="pages">
@@ -2450,6 +2764,7 @@
         </div>
         
         
+        
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2457,6 +2772,7 @@
           <a href="https://exemplar-profiles-projmii.netlify.app/">Exemplar LinkedIn Profiles - PM Career Stages</a>
           <span class="badge">Working</span>
         </div>
+        
         
         
       </li>
@@ -2468,6 +2784,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 2 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 2 places</li><li>Elements must have their visible text as part of their accessible name, 14 places</li></ul>
       </li>
       <li class="page ok">
         <div class="page-head">
@@ -2477,6 +2795,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 1 serious problem (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Elements must have their visible text as part of their accessible name, 1 place</li></ul>
       </li></ul>
 <h3>PROJM III</h3>
 <ul class="pages">
@@ -2488,6 +2808,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>PS I</h3>
 <ul class="pages">
@@ -2499,6 +2821,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>PS II</h3>
 <ul class="pages">
@@ -2510,6 +2834,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>SCM I</h3>
 <ul class="pages">
@@ -2521,6 +2847,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 <h3>SCP II</h3>
 <ul class="pages">
@@ -2532,6 +2860,8 @@
         </div>
         
         
+        <p class="a11y-head">Accessibility: 3 serious problems (WCAG 2.1 AA)</p>
+        <ul class="detail a11y"><li>Certain ARIA roles must be contained by particular parents, 5 places</li><li>Elements must meet minimum color contrast ratio thresholds, 36 places</li><li>&lt;html&gt; element must have a lang attribute, 1 place</li></ul>
       </li></ul>
 
 <footer>
