@@ -202,6 +202,10 @@ async function checkPage(browser, entry) {
 async function scanA11y(page) {
   try {
     await page.addScriptTag({ content: AXE });
+    // The self-check can leave the page scrolled; a sticky header then sits over whatever is
+    // under it and axe reports that element as too small to tap. Scan from the top, as a
+    // student first sees it.
+    await page.evaluate(() => window.scrollTo(0, 0));
     const byRule = new Map();
     for (const scheme of ['light', 'dark']) {
       await page.emulateMedia({ colorScheme: scheme });
