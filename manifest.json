@@ -1461,6 +1461,30 @@
       }
     },
     {
+      "id": "gdm-i_mda-sorter",
+      "url": "https://gdm-i.netlify.app/mda-sorter/",
+      "courses": [
+        "GDM I"
+      ],
+      "owner": "netlify:gdm-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
+      "id": "gdm-i_mechanic-mashup",
+      "url": "https://gdm-i.netlify.app/mechanic-mashup/",
+      "courses": [
+        "GDM I"
+      ],
+      "owner": "netlify:gdm-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
       "id": "physc-ii_unit-2",
       "url": "https://physc-ii.netlify.app/unit-2/",
       "courses": [
@@ -1882,6 +1906,18 @@
       }
     },
     {
+      "id": "englh-i_same-message-three-readers",
+      "url": "https://englh-i.netlify.app/same-message-three-readers/",
+      "courses": [
+        "ENGLH I"
+      ],
+      "owner": "netlify:englh-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
       "id": "englh-i_summary-showdown",
       "url": "https://englh-i.netlify.app/summary-showdown/",
       "courses": [
@@ -1930,6 +1966,18 @@
       }
     },
     {
+      "id": "englh-i_from-topic-to-claim",
+      "url": "https://englh-i.netlify.app/from-topic-to-claim/",
+      "courses": [
+        "ENGLH I"
+      ],
+      "owner": "netlify:englh-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
       "id": "englh-i_the-other-side",
       "url": "https://englh-i.netlify.app/the-other-side/",
       "courses": [
@@ -1944,6 +1992,18 @@
     {
       "id": "englh-i_town-hall-showdown",
       "url": "https://englh-i.netlify.app/town-hall-showdown/",
+      "courses": [
+        "ENGLH I"
+      ],
+      "owner": "netlify:englh-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
+      "id": "englh-i_final-essay-proposal",
+      "url": "https://englh-i.netlify.app/final-essay-proposal/",
       "courses": [
         "ENGLH I"
       ],
@@ -2334,6 +2394,66 @@
       "expect": {
         "minVisibleText": 300,
         "selfCheck": true
+      }
+    },
+    {
+      "id": "gdm-i_is-it-a-game",
+      "url": "https://gdm-i.netlify.app/is-it-a-game/",
+      "courses": [
+        "GDM I"
+      ],
+      "owner": "netlify:gdm-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
+      "id": "gdm-i_assemble-your-party",
+      "url": "https://gdm-i.netlify.app/assemble-your-party/",
+      "courses": [
+        "GDM I"
+      ],
+      "owner": "netlify:gdm-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
+      "id": "gdm-i_scope-it",
+      "url": "https://gdm-i.netlify.app/scope-it/",
+      "courses": [
+        "GDM I"
+      ],
+      "owner": "netlify:gdm-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
+      "id": "gdm-i_balance-lab",
+      "url": "https://gdm-i.netlify.app/balance-lab/",
+      "courses": [
+        "GDM I"
+      ],
+      "owner": "netlify:gdm-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
+      "id": "gdm-i_juice-box",
+      "url": "https://gdm-i.netlify.app/juice-box/",
+      "courses": [
+        "GDM I"
+      ],
+      "owner": "netlify:gdm-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
       }
     },
     {

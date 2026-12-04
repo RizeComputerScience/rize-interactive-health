@@ -1,13 +1,13 @@
 {
   "summary": {
-    "generated": "2026-12-04T19:44:14.220Z",
-    "total": 238,
-    "fail": 0,
-    "warn": 29,
-    "ok": 209,
-    "deadLinks": 5,
-    "a11ySerious": 28,
-    "a11yUnscanned": 0
+    "generated": "2026-12-04T22:38:24.952Z",
+    "total": 248,
+    "fail": 81,
+    "warn": 11,
+    "ok": 156,
+    "deadLinks": 4,
+    "a11ySerious": 11,
+    "a11yUnscanned": 81
   },
   "results": [
     {
@@ -22,7 +22,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:26.335Z",
+      "checkedAt": "2026-12-04T22:35:44.121Z",
       "httpStatus": 200,
       "visibleText": 1327,
       "a11y": {
@@ -48,7 +48,7 @@
         "https://www.investopedia.com/terms/1/10-k.asp",
         "https://www.khanacademy.org/economics-finance-domain/core-finance/accounting-and-financial-stateme"
       ],
-      "checkedAt": "2026-12-04T19:40:26.336Z",
+      "checkedAt": "2026-12-04T22:35:44.122Z",
       "httpStatus": 200,
       "visibleText": 6664,
       "a11y": {
@@ -69,7 +69,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:26.336Z",
+      "checkedAt": "2026-12-04T22:35:44.122Z",
       "httpStatus": 200,
       "visibleText": 2603,
       "a11y": {
@@ -92,7 +92,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:26.336Z",
+      "checkedAt": "2026-12-04T22:35:44.122Z",
       "httpStatus": 200,
       "visibleText": 14866,
       "a11y": {
@@ -115,7 +115,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:26.336Z",
+      "checkedAt": "2026-12-04T22:35:44.122Z",
       "httpStatus": 200,
       "visibleText": 13697,
       "a11y": {
@@ -136,7 +136,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:26.336Z",
+      "checkedAt": "2026-12-04T22:35:44.122Z",
       "httpStatus": 200,
       "visibleText": 5716,
       "a11y": {
@@ -169,7 +169,7 @@
         "https://www.youtube.com/watch?v=9jLlOPqHxLs",
         "https://www.youtube.com/watch?v=GMNcJ0pXAY8"
       ],
-      "checkedAt": "2026-12-04T19:40:29.904Z",
+      "checkedAt": "2026-12-04T22:35:48.885Z",
       "httpStatus": 200,
       "visibleText": 14979,
       "a11y": {
@@ -190,7 +190,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:29.977Z",
+      "checkedAt": "2026-12-04T22:35:48.954Z",
       "httpStatus": 200,
       "visibleText": 1367,
       "a11y": {
@@ -211,7 +211,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:31.079Z",
+      "checkedAt": "2026-12-04T22:35:49.607Z",
       "httpStatus": 200,
       "visibleText": 2073,
       "a11y": {
@@ -232,7 +232,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:31.289Z",
+      "checkedAt": "2026-12-04T22:35:50.003Z",
       "httpStatus": 200,
       "visibleText": 2464,
       "a11y": {
@@ -253,7 +253,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:33.483Z",
+      "checkedAt": "2026-12-04T22:35:52.452Z",
       "httpStatus": 200,
       "visibleText": 1397,
       "a11y": {
@@ -274,7 +274,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:34.588Z",
+      "checkedAt": "2026-12-04T22:35:53.439Z",
       "httpStatus": 200,
       "visibleText": 2535,
       "a11y": {
@@ -302,7 +302,7 @@
         "https://www.conference-board.org/press/job-satisfaction-2024",
         "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
       ],
-      "checkedAt": "2026-12-04T19:40:34.962Z",
+      "checkedAt": "2026-12-04T22:38:02.637Z",
       "httpStatus": 200,
       "visibleText": 2851,
       "a11y": {
@@ -348,7 +348,7 @@
         "https://makerdao.com/en/whitepaper/",
         "https://daistats.com/"
       ],
-      "checkedAt": "2026-12-04T19:40:35.269Z",
+      "checkedAt": "2026-12-04T22:35:53.988Z",
       "httpStatus": 200,
       "visibleText": 6946,
       "a11y": {
@@ -369,7 +369,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:35.507Z",
+      "checkedAt": "2026-12-04T22:35:54.348Z",
       "httpStatus": 200,
       "visibleText": 4540,
       "a11y": {
@@ -394,7 +394,7 @@
         "https://corporatefinanceinstitute.com/resources/accounting/statement-of-cash-flows/",
         "https://www.investopedia.com/investing/what-is-a-cash-flow-statement/"
       ],
-      "checkedAt": "2026-12-04T19:40:36.261Z",
+      "checkedAt": "2026-12-04T22:35:55.226Z",
       "httpStatus": 200,
       "visibleText": 14897,
       "a11y": {
@@ -415,7 +415,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:36.862Z",
+      "checkedAt": "2026-12-04T22:35:55.913Z",
       "httpStatus": 200,
       "visibleText": 18199,
       "a11y": {
@@ -436,7 +436,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:37.823Z",
+      "checkedAt": "2026-12-04T22:35:56.969Z",
       "httpStatus": 200,
       "visibleText": 2688,
       "a11y": {
@@ -457,7 +457,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:38.004Z",
+      "checkedAt": "2026-12-04T22:35:57.318Z",
       "httpStatus": 200,
       "visibleText": 5251,
       "a11y": {
@@ -478,7 +478,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:38.225Z",
+      "checkedAt": "2026-12-04T22:35:57.976Z",
       "httpStatus": 200,
       "visibleText": 1350,
       "a11y": {
@@ -499,7 +499,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:39.204Z",
+      "checkedAt": "2026-12-04T22:35:58.022Z",
       "httpStatus": 200,
       "visibleText": 6493,
       "a11y": {
@@ -520,7 +520,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:39.608Z",
+      "checkedAt": "2026-12-04T22:35:59.000Z",
       "httpStatus": 200,
       "visibleText": 9222,
       "a11y": {
@@ -541,9 +541,9 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:40.051Z",
+      "checkedAt": "2026-12-04T22:35:59.940Z",
       "httpStatus": 200,
-      "visibleText": 1262,
+      "visibleText": 1394,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -574,7 +574,7 @@
         "https://www.piie.com/blogs/realtime-economics/2026/china-gives-state-backed-digital-cash-us-and-europe-should-take-note",
         "https://www.bis.org/publ/bppdf/bispap159.htm"
       ],
-      "checkedAt": "2026-12-04T19:40:41.141Z",
+      "checkedAt": "2026-12-04T22:36:00.175Z",
       "httpStatus": 200,
       "visibleText": 14202,
       "a11y": {
@@ -595,7 +595,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:41.325Z",
+      "checkedAt": "2026-12-04T22:36:00.731Z",
       "httpStatus": 200,
       "visibleText": 1408,
       "a11y": {
@@ -620,7 +620,7 @@
         "https://actuary.org/article/unmasking-hidden-bias/",
         "https://fortune.com/2021/05/26/lemonade-insurance-ai-face-scanning-fraud/"
       ],
-      "checkedAt": "2026-12-04T19:40:41.460Z",
+      "checkedAt": "2026-12-04T22:36:01.359Z",
       "httpStatus": 200,
       "visibleText": 19366,
       "a11y": {
@@ -644,7 +644,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:42.694Z",
+      "checkedAt": "2026-12-04T22:36:01.889Z",
       "httpStatus": 200,
       "visibleText": 3420,
       "a11y": {
@@ -679,7 +679,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:42.978Z",
+      "checkedAt": "2026-12-04T22:36:02.627Z",
       "httpStatus": 200,
       "visibleText": 10800,
       "a11y": {
@@ -700,7 +700,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:43.184Z",
+      "checkedAt": "2026-12-04T22:36:03.506Z",
       "httpStatus": 200,
       "visibleText": 1445,
       "a11y": {
@@ -721,9 +721,9 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:44.588Z",
+      "checkedAt": "2026-12-04T22:36:03.622Z",
       "httpStatus": 200,
-      "visibleText": 1046,
+      "visibleText": 1218,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -757,7 +757,7 @@
         "https://www.youtube.com/watch?v=uPRQnQxsL3E",
         "https://www.youtube.com/watch?v=5X5v7vRYQjc"
       ],
-      "checkedAt": "2026-12-04T19:40:44.931Z",
+      "checkedAt": "2026-12-04T22:36:04.447Z",
       "httpStatus": 200,
       "visibleText": 16450,
       "a11y": {
@@ -782,7 +782,7 @@
         "https://www.investopedia.com/terms/y/year-over-year.asp",
         "https://support.microsoft.com/en-us/office/create-a-chart-from-start-to-finish-0baf399e-dd61-4e18-8a73-b3fd5d5680c2"
       ],
-      "checkedAt": "2026-12-04T19:40:45.050Z",
+      "checkedAt": "2026-12-04T22:36:05.112Z",
       "httpStatus": 200,
       "visibleText": 5744,
       "a11y": {
@@ -807,7 +807,7 @@
         "https://www.berkshirehathaway.com/reports.html",
         "https://www.sec.gov/cgi-bin/browse-edgar?company=berkshire+hathaway&CIK=&type=10-K&dateb=&owner=include&count=40&search_text=&action=getcompany"
       ],
-      "checkedAt": "2026-12-04T19:40:45.739Z",
+      "checkedAt": "2026-12-04T22:36:06.608Z",
       "httpStatus": 200,
       "visibleText": 3893,
       "a11y": {
@@ -828,7 +828,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:46.702Z",
+      "checkedAt": "2026-12-04T22:36:06.720Z",
       "httpStatus": 200,
       "visibleText": 1431,
       "a11y": {
@@ -849,7 +849,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:47.711Z",
+      "checkedAt": "2026-12-04T22:36:08.008Z",
       "httpStatus": 200,
       "visibleText": 4134,
       "a11y": {
@@ -891,7 +891,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:48.392Z",
+      "checkedAt": "2026-12-04T22:36:08.432Z",
       "httpStatus": 200,
       "visibleText": 1360,
       "a11y": {
@@ -926,7 +926,7 @@
         "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/",
         "https://ethereum.org/developers/docs/standards/tokens/erc-20/"
       ],
-      "checkedAt": "2026-12-04T19:40:49.114Z",
+      "checkedAt": "2026-12-04T22:36:09.550Z",
       "httpStatus": 200,
       "visibleText": 12852,
       "a11y": {
@@ -951,7 +951,7 @@
         "https://www.investopedia.com/terms/b/balancesheet.asp",
         "https://corporatefinanceinstitute.com/resources/accounting/balance-sheet/"
       ],
-      "checkedAt": "2026-12-04T19:40:49.699Z",
+      "checkedAt": "2026-12-04T22:36:09.948Z",
       "httpStatus": 200,
       "visibleText": 7884,
       "a11y": {
@@ -975,7 +975,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:49.984Z",
+      "checkedAt": "2026-12-04T22:36:10.189Z",
       "httpStatus": 200,
       "visibleText": 17252,
       "a11y": {
@@ -996,7 +996,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:51.155Z",
+      "checkedAt": "2026-12-04T22:36:11.587Z",
       "httpStatus": 200,
       "visibleText": 1284,
       "a11y": {
@@ -1017,7 +1017,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:51.736Z",
+      "checkedAt": "2026-12-04T22:36:11.830Z",
       "httpStatus": 200,
       "visibleText": 1431,
       "a11y": {
@@ -1038,7 +1038,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:51.873Z",
+      "checkedAt": "2026-12-04T22:36:12.803Z",
       "httpStatus": 200,
       "visibleText": 6612,
       "a11y": {
@@ -1072,7 +1072,7 @@
       "links": [
         "https://support.microsoft.com/en-us/office/create-a-chart-from-start-to-finish-0baf399e-dd61-4e18-8a73-b3fd5d5680c2"
       ],
-      "checkedAt": "2026-12-04T19:40:52.824Z",
+      "checkedAt": "2026-12-04T22:36:13.062Z",
       "httpStatus": 200,
       "visibleText": 11265,
       "a11y": {
@@ -1093,7 +1093,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:52.937Z",
+      "checkedAt": "2026-12-04T22:36:14.386Z",
       "httpStatus": 200,
       "visibleText": 1367,
       "a11y": {
@@ -1117,7 +1117,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:53.971Z",
+      "checkedAt": "2026-12-04T22:36:14.508Z",
       "httpStatus": 200,
       "visibleText": 7125,
       "a11y": {
@@ -1138,7 +1138,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:54.653Z",
+      "checkedAt": "2026-12-04T22:36:14.876Z",
       "httpStatus": 200,
       "visibleText": 1358,
       "a11y": {
@@ -1163,7 +1163,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:54.859Z",
+      "checkedAt": "2026-12-04T22:36:16.327Z",
       "httpStatus": 200,
       "visibleText": 864,
       "a11y": {
@@ -1227,24 +1227,13 @@
         ]
       },
       "links": [],
-      "checkedAt": "2026-12-04T19:40:55.857Z",
+      "checkedAt": "2026-12-04T22:36:16.827Z",
       "httpStatus": 200,
       "visibleText": 6802,
       "a11y": {
-        "serious": 1,
+        "serious": 0,
         "other": 0,
-        "violations": [
-          {
-            "id": "label-content-name-mismatch",
-            "impact": "serious",
-            "help": "Elements must have their visible text as part of their accessible name",
-            "nodes": 1,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
+        "violations": []
       }
     },
     {
@@ -1291,24 +1280,13 @@
         ]
       },
       "links": [],
-      "checkedAt": "2026-12-04T19:40:56.030Z",
+      "checkedAt": "2026-12-04T22:36:17.519Z",
       "httpStatus": 200,
       "visibleText": 7015,
       "a11y": {
-        "serious": 1,
+        "serious": 0,
         "other": 0,
-        "violations": [
-          {
-            "id": "label-content-name-mismatch",
-            "impact": "serious",
-            "help": "Elements must have their visible text as part of their accessible name",
-            "nodes": 1,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
+        "violations": []
       }
     },
     {
@@ -1323,7 +1301,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:56.228Z",
+      "checkedAt": "2026-12-04T22:36:17.920Z",
       "httpStatus": 200,
       "visibleText": 3260,
       "a11y": {
@@ -1344,7 +1322,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:40:57.970Z",
+      "checkedAt": "2026-12-04T22:36:19.793Z",
       "httpStatus": 200,
       "visibleText": 6188,
       "a11y": {
@@ -1376,7 +1354,7 @@
         "https://etherscan.io/",
         "https://etherscan.io/gastracker"
       ],
-      "checkedAt": "2026-12-04T19:40:58.549Z",
+      "checkedAt": "2026-12-04T22:36:21.642Z",
       "httpStatus": 200,
       "visibleText": 14191,
       "a11y": {
@@ -1395,13 +1373,14 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"
+        "Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js",
+        "Outbound link is dead (HTTP 0): https://agilealliance.org/resources/experience-reports/scrum-kanban-teams-journey/"
       ],
       "selfCheck": null,
       "links": [
         "https://agilealliance.org/resources/experience-reports/scrum-kanban-teams-journey/"
       ],
-      "checkedAt": "2026-12-04T19:40:59.923Z",
+      "checkedAt": "2026-12-04T22:36:22.727Z",
       "httpStatus": 200,
       "visibleText": 1533,
       "a11y": {
@@ -1443,9 +1422,9 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:00.970Z",
+      "checkedAt": "2026-12-04T22:36:23.018Z",
       "httpStatus": 200,
-      "visibleText": 870,
+      "visibleText": 782,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -1464,7 +1443,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:01.752Z",
+      "checkedAt": "2026-12-04T22:36:25.577Z",
       "httpStatus": 200,
       "visibleText": 942,
       "a11y": {
@@ -1485,7 +1464,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:02.917Z",
+      "checkedAt": "2026-12-04T22:36:26.419Z",
       "httpStatus": 200,
       "visibleText": 1618,
       "a11y": {
@@ -1515,7 +1494,7 @@
         "https://www.bis.org/about/bisih/topics/cbdc/mcbdc_bridge.htm",
         "https://www.atlanticcouncil.org/programs/geoeconomics-center/dollar-dominance-monitor/"
       ],
-      "checkedAt": "2026-12-04T19:41:03.672Z",
+      "checkedAt": "2026-12-04T22:36:26.664Z",
       "httpStatus": 200,
       "visibleText": 11768,
       "a11y": {
@@ -1536,7 +1515,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:04.660Z",
+      "checkedAt": "2026-12-04T22:36:28.582Z",
       "httpStatus": 200,
       "visibleText": 1331,
       "a11y": {
@@ -1557,7 +1536,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:05.021Z",
+      "checkedAt": "2026-12-04T22:36:29.097Z",
       "httpStatus": 200,
       "visibleText": 2278,
       "a11y": {
@@ -1581,7 +1560,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:06.221Z",
+      "checkedAt": "2026-12-04T22:36:30.061Z",
       "httpStatus": 200,
       "visibleText": 12063,
       "a11y": {
@@ -1606,7 +1585,7 @@
         "https://www.congress.gov/event/117th-congress/house-event/LC66883/text",
         "https://www.npr.org/2021/02/18/968829355/gamestop-hearing-today-roaring-kitty-along-with-ceos-to-appear-before-congress"
       ],
-      "checkedAt": "2026-12-04T19:41:07.183Z",
+      "checkedAt": "2026-12-04T22:36:30.344Z",
       "httpStatus": 200,
       "visibleText": 3515,
       "a11y": {
@@ -1635,7 +1614,7 @@
         "https://www.youtube.com/watch?v=-4yCXpv-drg",
         "https://www.youtube.com/watch?v=iotrTlRT3q0"
       ],
-      "checkedAt": "2026-12-04T19:41:08.074Z",
+      "checkedAt": "2026-12-04T22:36:32.251Z",
       "httpStatus": 200,
       "visibleText": 5795,
       "a11y": {
@@ -1662,7 +1641,7 @@
         "https://www.brookings.edu/articles/an-ai-fair-lending-policy-agenda-for-the-federal-financial-regulators/",
         "https://www.federalreserve.gov/econres/feds/files/2017056pap.pdf"
       ],
-      "checkedAt": "2026-12-04T19:41:08.237Z",
+      "checkedAt": "2026-12-04T22:36:32.297Z",
       "httpStatus": 200,
       "visibleText": 4390,
       "a11y": {
@@ -1683,7 +1662,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:10.479Z",
+      "checkedAt": "2026-12-04T22:36:33.981Z",
       "httpStatus": 200,
       "visibleText": 1356,
       "a11y": {
@@ -1740,7 +1719,7 @@
         "https://investors.toasttab.com/",
         "https://pos.toasttab.com/about"
       ],
-      "checkedAt": "2026-12-04T19:41:10.605Z",
+      "checkedAt": "2026-12-04T22:36:34.757Z",
       "httpStatus": 200,
       "visibleText": 2643,
       "a11y": {
@@ -1766,7 +1745,7 @@
         "https://www.britannica.com/money/profit-margin-types",
         "https://corporatefinanceinstitute.com/resources/accounting/profit-margin/"
       ],
-      "checkedAt": "2026-12-04T19:41:11.010Z",
+      "checkedAt": "2026-12-04T22:36:34.880Z",
       "httpStatus": 200,
       "visibleText": 8164,
       "a11y": {
@@ -1819,24 +1798,13 @@
         ]
       },
       "links": [],
-      "checkedAt": "2026-12-04T19:41:11.811Z",
+      "checkedAt": "2026-12-04T22:36:35.641Z",
       "httpStatus": 200,
       "visibleText": 8139,
       "a11y": {
-        "serious": 1,
+        "serious": 0,
         "other": 0,
-        "violations": [
-          {
-            "id": "label-content-name-mismatch",
-            "impact": "serious",
-            "help": "Elements must have their visible text as part of their accessible name",
-            "nodes": 1,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
+        "violations": []
       }
     },
     {
@@ -1932,7 +1900,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/AvgFcnValue.aspx",
         "https://openstax.org/books/calculus-volume-1/pages/6-8-exponential-growth-and-decay"
       ],
-      "checkedAt": "2026-12-04T19:41:12.927Z",
+      "checkedAt": "2026-12-04T22:36:35.843Z",
       "httpStatus": 200,
       "visibleText": 5698,
       "a11y": {
@@ -2032,24 +2000,13 @@
         "https://tutorial.math.lamar.edu/Classes/DE/DirectionFields.aspx",
         "https://tutorial.math.lamar.edu/Classes/DE/EulersMethod.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:14.148Z",
+      "checkedAt": "2026-12-04T22:36:37.134Z",
       "httpStatus": 200,
       "visibleText": 3788,
       "a11y": {
-        "serious": 1,
+        "serious": 0,
         "other": 0,
-        "violations": [
-          {
-            "id": "label-content-name-mismatch",
-            "impact": "serious",
-            "help": "Elements must have their visible text as part of their accessible name",
-            "nodes": 8,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
+        "violations": []
       }
     },
     {
@@ -2140,7 +2097,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2026-12-04T19:41:14.498Z",
+      "checkedAt": "2026-12-04T22:36:37.329Z",
       "httpStatus": 200,
       "visibleText": 5282,
       "a11y": {
@@ -2245,7 +2202,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2026-12-04T19:41:15.094Z",
+      "checkedAt": "2026-12-04T22:36:38.002Z",
       "httpStatus": 200,
       "visibleText": 4828,
       "a11y": {
@@ -2353,7 +2310,7 @@
         "https://www.youtube.com/watch?v=ToIXSwZ1pJU",
         "https://www.jirka.org/diffyqs/html/heateq_section.html"
       ],
-      "checkedAt": "2026-12-04T19:41:16.738Z",
+      "checkedAt": "2026-12-04T22:36:38.359Z",
       "httpStatus": 200,
       "visibleText": 6658,
       "a11y": {
@@ -2495,7 +2452,7 @@
         "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
         "https://www.jirka.org/diffyqs/html/eigenmethod_section.html"
       ],
-      "checkedAt": "2026-12-04T19:41:18.686Z",
+      "checkedAt": "2026-12-04T22:36:40.335Z",
       "httpStatus": 200,
       "visibleText": 5232,
       "a11y": {
@@ -2538,24 +2495,13 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/ChainRule.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/DiffExpLogFcns.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:19.726Z",
+      "checkedAt": "2026-12-04T22:36:41.752Z",
       "httpStatus": 200,
       "visibleText": 5380,
       "a11y": {
-        "serious": 1,
+        "serious": 0,
         "other": 0,
-        "violations": [
-          {
-            "id": "label-content-name-mismatch",
-            "impact": "serious",
-            "help": "Elements must have their visible text as part of their accessible name",
-            "nodes": 5,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
+        "violations": []
       }
     },
     {
@@ -2650,7 +2596,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/ShapeofGraphPtII.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/MeanValueTheorem.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:20.419Z",
+      "checkedAt": "2026-12-04T22:36:42.143Z",
       "httpStatus": 200,
       "visibleText": 7452,
       "a11y": {
@@ -2742,7 +2688,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDefiniteIntegral.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/AvgFcnValue.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:21.267Z",
+      "checkedAt": "2026-12-04T22:36:43.710Z",
       "httpStatus": 200,
       "visibleText": 4016,
       "a11y": {
@@ -2829,7 +2775,7 @@
       "links": [
         "https://tutorial.math.lamar.edu/Classes/CalcI/Continuity.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:23.620Z",
+      "checkedAt": "2026-12-04T22:36:44.339Z",
       "httpStatus": 200,
       "visibleText": 3057,
       "a11y": {
@@ -2844,35 +2790,16 @@
       "courses": [
         "DAM II"
       ],
-      "title": "DAM II Practice: See the Math",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+      "title": "dam-ii_dam2-see-the-math",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "each interactive builds",
-            "ok": true,
-            "detail": "12 of 12"
-          },
-          {
-            "name": "each scene kind has a 2D version",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:24.121Z",
-      "httpStatus": 200,
-      "visibleText": 13014,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:36:46.089Z",
+      "httpStatus": 503
     },
     {
       "id": "calc1-practice-unit-06",
@@ -2971,7 +2898,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/LinearApproximations.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/Differentials.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:26.569Z",
+      "checkedAt": "2026-12-04T22:36:46.663Z",
       "httpStatus": 200,
       "visibleText": 6161,
       "a11y": {
@@ -3076,7 +3003,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2026-12-04T19:41:27.077Z",
+      "checkedAt": "2026-12-04T22:36:48.167Z",
       "httpStatus": 200,
       "visibleText": 4503,
       "a11y": {
@@ -3189,7 +3116,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2026-12-04T19:41:27.345Z",
+      "checkedAt": "2026-12-04T22:36:48.372Z",
       "httpStatus": 200,
       "visibleText": 6471,
       "a11y": {
@@ -3204,40 +3131,16 @@
       "courses": [
         "PHYSC IV"
       ],
-      "title": "Trig Function Sprint",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-iv-trig",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:29.771Z",
-      "httpStatus": 200,
-      "visibleText": 405,
-      "a11y": {
-        "serious": 2,
-        "other": 0,
-        "violations": [
-          {
-            "id": "color-contrast",
-            "impact": "serious",
-            "help": "Elements must meet minimum color contrast ratio thresholds",
-            "nodes": 3,
-            "themes": [
-              "light"
-            ]
-          },
-          {
-            "id": "nested-interactive",
-            "impact": "serious",
-            "help": "Interactive controls must not be nested",
-            "nodes": 1,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
-      }
+      "checkedAt": "2026-12-04T22:36:49.033Z",
+      "httpStatus": 503
     },
     {
       "id": "calc1-sketching-the-derivative",
@@ -3326,7 +3229,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DerivativeInterp.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDerivative.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:32.832Z",
+      "checkedAt": "2026-12-04T22:36:49.538Z",
       "httpStatus": 200,
       "visibleText": 4318,
       "a11y": {
@@ -3440,7 +3343,7 @@
         "https://tutorial.math.lamar.edu/Classes/DE/Separable.aspx",
         "https://tutorial.math.lamar.edu/Classes/DE/EulersMethod.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:32.901Z",
+      "checkedAt": "2026-12-04T22:36:49.710Z",
       "httpStatus": 200,
       "visibleText": 4864,
       "a11y": {
@@ -3521,7 +3424,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2026-12-04T19:41:33.288Z",
+      "checkedAt": "2026-12-04T22:36:51.995Z",
       "httpStatus": 200,
       "visibleText": 2991,
       "a11y": {
@@ -3625,7 +3528,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/Tangents_Rates.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDerivative.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:34.340Z",
+      "checkedAt": "2026-12-04T22:36:52.358Z",
       "httpStatus": 200,
       "visibleText": 3525,
       "a11y": {
@@ -3730,7 +3633,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DiffTrigFcns.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/HigherOrderDerivatives.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:34.583Z",
+      "checkedAt": "2026-12-04T22:36:54.393Z",
       "httpStatus": 200,
       "visibleText": 5533,
       "a11y": {
@@ -3745,20 +3648,16 @@
       "courses": [
         "PHYSC IV"
       ],
-      "title": "Right-Hand Rule Practice",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-iv-rhr",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:37.121Z",
-      "httpStatus": 200,
-      "visibleText": 1555,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:36:54.743Z",
+      "httpStatus": 503
     },
     {
       "id": "calc1-adding-up",
@@ -3836,7 +3735,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDefiniteIntegral.aspx",
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:41:37.791Z",
+      "checkedAt": "2026-12-04T22:36:55.195Z",
       "httpStatus": 200,
       "visibleText": 3664,
       "a11y": {
@@ -3951,7 +3850,7 @@
         "https://www.jirka.org/diffyqs/html/heateq_section.html",
         "https://tutorial.math.lamar.edu/Classes/DE/SolvingHeatEquation.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:38.301Z",
+      "checkedAt": "2026-12-04T22:36:55.548Z",
       "httpStatus": 200,
       "visibleText": 4880,
       "a11y": {
@@ -4043,7 +3942,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/LinearApproximations.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/Differentials.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:38.574Z",
+      "checkedAt": "2026-12-04T22:36:57.129Z",
       "httpStatus": 200,
       "visibleText": 3271,
       "a11y": {
@@ -4064,9 +3963,9 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:39.291Z",
+      "checkedAt": "2026-12-04T22:36:57.545Z",
       "httpStatus": 200,
-      "visibleText": 892,
+      "visibleText": 884,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -4159,24 +4058,13 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/InfiniteLimits.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/LimitsAtInfinityI.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:40.370Z",
+      "checkedAt": "2026-12-04T22:36:57.796Z",
       "httpStatus": 200,
       "visibleText": 6825,
       "a11y": {
-        "serious": 1,
+        "serious": 0,
         "other": 0,
-        "violations": [
-          {
-            "id": "target-size",
-            "impact": "serious",
-            "help": "All touch targets must be 24px large, or leave sufficient space",
-            "nodes": 1,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
+        "violations": []
       }
     },
     {
@@ -4270,7 +4158,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDefiniteIntegral.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/ComputingDefiniteIntegrals.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:41.551Z",
+      "checkedAt": "2026-12-04T22:36:59.442Z",
       "httpStatus": 200,
       "visibleText": 7023,
       "a11y": {
@@ -4374,7 +4262,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDerivative.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/DerivativeInterp.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:42.852Z",
+      "checkedAt": "2026-12-04T22:37:00.215Z",
       "httpStatus": 200,
       "visibleText": 6339,
       "a11y": {
@@ -4502,7 +4390,7 @@
         "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
         "https://tutorial.math.lamar.edu/Classes/DE/IVPWithStepFunction.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:43.187Z",
+      "checkedAt": "2026-12-04T22:37:00.355Z",
       "httpStatus": 200,
       "visibleText": 4538,
       "a11y": {
@@ -4597,7 +4485,7 @@
       "links": [
         "https://tutorial.math.lamar.edu/Classes/CalcI/RelatedRates.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:43.466Z",
+      "checkedAt": "2026-12-04T22:37:01.482Z",
       "httpStatus": 200,
       "visibleText": 3966,
       "a11y": {
@@ -4701,7 +4589,7 @@
         "https://www.desmos.com/scientific",
         "https://tutorial.math.lamar.edu/Extras/CommonErrors/CommonMathErrors.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:43.552Z",
+      "checkedAt": "2026-12-04T22:37:02.045Z",
       "httpStatus": 200,
       "visibleText": 17956,
       "a11y": {
@@ -4800,7 +4688,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/OneSidedLimits.aspx",
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:41:45.484Z",
+      "checkedAt": "2026-12-04T22:37:03.139Z",
       "httpStatus": 200,
       "visibleText": 6960,
       "a11y": {
@@ -4914,7 +4802,7 @@
         "https://www.jirka.org/diffyqs/html/auteq_section.html",
         "https://www.jirka.org/diffyqs/html/slopefields_section.html"
       ],
-      "checkedAt": "2026-12-04T19:41:47.007Z",
+      "checkedAt": "2026-12-04T22:37:04.323Z",
       "httpStatus": 200,
       "visibleText": 4342,
       "a11y": {
@@ -4929,20 +4817,16 @@
       "courses": [
         "AIL III"
       ],
-      "title": "Writing Studio: Temperature and AI Habits",
-      "status": "OK",
-      "fails": [],
+      "title": "ail-iii_writing",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:48.093Z",
-      "httpStatus": 200,
-      "visibleText": 206,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:05.062Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iii_find-the-button",
@@ -4950,31 +4834,16 @@
       "courses": [
         "AIL III"
       ],
-      "title": "Find the Button",
-      "status": "OK",
-      "fails": [],
+      "title": "ail-iii_find-the-button",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:48.407Z",
-      "httpStatus": 200,
-      "visibleText": 175,
-      "a11y": {
-        "serious": 1,
-        "other": 0,
-        "violations": [
-          {
-            "id": "color-contrast",
-            "impact": "serious",
-            "help": "Elements must meet minimum color contrast ratio thresholds",
-            "nodes": 3,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
-      }
+      "checkedAt": "2026-12-04T22:37:05.552Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iii_styling",
@@ -4982,48 +4851,16 @@
       "courses": [
         "AIL III"
       ],
-      "title": "Screen Studio: Spacing and Type",
-      "status": "OK",
-      "fails": [],
+      "title": "ail-iii_styling",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "three tabs",
-            "ok": true
-          },
-          {
-            "name": "sample screen present",
-            "ok": true
-          },
-          {
-            "name": "nine screens plus recap",
-            "ok": true
-          },
-          {
-            "name": "eleven terms in every word bank",
-            "ok": true
-          },
-          {
-            "name": "x-ray parts listed",
-            "ok": true
-          },
-          {
-            "name": "back and next present",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:48.589Z",
-      "httpStatus": 200,
-      "visibleText": 637,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:05.857Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iii_components",
@@ -5031,36 +4868,16 @@
       "courses": [
         "AIL III"
       ],
-      "title": "App Studio: Interface Components",
-      "status": "OK",
-      "fails": [],
+      "title": "ail-iii_components",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "ten components listed",
-            "ok": true
-          },
-          {
-            "name": "sample screen renders",
-            "ok": true
-          },
-          {
-            "name": "every component builds",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:41:49.438Z",
-      "httpStatus": 200,
-      "visibleText": 745,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:06.167Z",
+      "httpStatus": 503
     },
     {
       "id": "diffeq1-practice-unit-11",
@@ -5178,7 +4995,7 @@
         "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
         "https://www.jirka.org/diffyqs/html/nlinapps_section.html"
       ],
-      "checkedAt": "2026-12-04T19:41:50.804Z",
+      "checkedAt": "2026-12-04T22:37:06.221Z",
       "httpStatus": 200,
       "visibleText": 4733,
       "a11y": {
@@ -5292,7 +5109,7 @@
         "https://tutorial.math.lamar.edu/Classes/DE/DirectionFields.aspx",
         "https://www.jirka.org/diffyqs/html/introde_section.html"
       ],
-      "checkedAt": "2026-12-04T19:41:51.000Z",
+      "checkedAt": "2026-12-04T22:37:06.472Z",
       "httpStatus": 200,
       "visibleText": 4245,
       "a11y": {
@@ -5409,7 +5226,7 @@
         "https://www.jirka.org/diffyqs/html/sec_nonhom.html#sec_nonhom-5",
         "https://tutorial.math.lamar.edu/Classes/DE/VariationofParameters.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:52.029Z",
+      "checkedAt": "2026-12-04T22:37:06.686Z",
       "httpStatus": 200,
       "visibleText": 4739,
       "a11y": {
@@ -5502,7 +5319,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/Optimization.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/MoreOptimization.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:52.410Z",
+      "checkedAt": "2026-12-04T22:37:07.998Z",
       "httpStatus": 200,
       "visibleText": 9246,
       "a11y": {
@@ -5597,7 +5414,7 @@
       "links": [
         "https://tutorial.math.lamar.edu/Classes/CalcI/Optimization.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:52.526Z",
+      "checkedAt": "2026-12-04T22:37:09.116Z",
       "httpStatus": 200,
       "visibleText": 3697,
       "a11y": {
@@ -5612,22 +5429,16 @@
       "courses": [
         "CHEMY II"
       ],
-      "title": "General Chemistry II Slides",
-      "status": "OK",
-      "fails": [],
+      "title": "chemy-ii-slides",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
-      "links": [
-        "https://openstax.org/details/books/chemistry-2e"
-      ],
-      "checkedAt": "2026-12-04T19:41:53.255Z",
-      "httpStatus": 200,
-      "visibleText": 1434,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:09.516Z",
+      "httpStatus": 503
     },
     {
       "id": "chem-ii-unit2",
@@ -5649,7 +5460,7 @@
         "https://openstax.org/details/books/chemistry-2e",
         "https://creativecommons.org/licenses/by/4.0/"
       ],
-      "checkedAt": "2026-12-04T19:41:54.985Z",
+      "checkedAt": "2026-12-04T22:37:10.336Z",
       "httpStatus": 200,
       "visibleText": 647,
       "a11y": {
@@ -5680,7 +5491,7 @@
         "https://openstax.org/details/books/chemistry-2e",
         "https://creativecommons.org/licenses/by/4.0/"
       ],
-      "checkedAt": "2026-12-04T19:41:55.235Z",
+      "checkedAt": "2026-12-04T22:37:10.807Z",
       "httpStatus": 200,
       "visibleText": 655,
       "a11y": {
@@ -5708,7 +5519,7 @@
         "https://openstax.org/details/books/chemistry-2e",
         "https://creativecommons.org/licenses/by/4.0/"
       ],
-      "checkedAt": "2026-12-04T19:41:56.379Z",
+      "checkedAt": "2026-12-04T22:37:11.362Z",
       "httpStatus": 200,
       "visibleText": 649,
       "a11y": {
@@ -5801,7 +5612,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/Functions.aspx",
         "https://openstax.org/books/calculus-volume-1/pages/1-1-review-of-functions"
       ],
-      "checkedAt": "2026-12-04T19:41:57.140Z",
+      "checkedAt": "2026-12-04T22:37:11.809Z",
       "httpStatus": 200,
       "visibleText": 6879,
       "a11y": {
@@ -5915,7 +5726,7 @@
         "https://tutorial.math.lamar.edu/Classes/DE/Vibrations.aspx",
         "https://tutorial.math.lamar.edu/Classes/DE/UndeterminedCoefficients.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:57.312Z",
+      "checkedAt": "2026-12-04T22:37:13.241Z",
       "httpStatus": 200,
       "visibleText": 4137,
       "a11y": {
@@ -6029,7 +5840,7 @@
         "https://tutorial.math.lamar.edu/Classes/DE/Linear.aspx",
         "https://www.jirka.org/diffyqs/html/intfactor_section.html"
       ],
-      "checkedAt": "2026-12-04T19:41:58.313Z",
+      "checkedAt": "2026-12-04T22:37:13.759Z",
       "httpStatus": 200,
       "visibleText": 4168,
       "a11y": {
@@ -6145,7 +5956,7 @@
         "https://tutorial.math.lamar.edu/Classes/DE/ComplexRoots.aspx",
         "https://tutorial.math.lamar.edu/Classes/DE/RepeatedRoots.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:59.212Z",
+      "checkedAt": "2026-12-04T22:37:14.600Z",
       "httpStatus": 200,
       "visibleText": 4498,
       "a11y": {
@@ -6248,7 +6059,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/RelatedRates.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/LHospitalsRule.aspx"
       ],
-      "checkedAt": "2026-12-04T19:41:59.624Z",
+      "checkedAt": "2026-12-04T22:37:14.991Z",
       "httpStatus": 200,
       "visibleText": 6601,
       "a11y": {
@@ -6258,25 +6069,55 @@
       }
     },
     {
+      "id": "gdm-i_mda-sorter",
+      "url": "https://gdm-i.netlify.app/mda-sorter/",
+      "courses": [
+        "GDM I"
+      ],
+      "title": "gdm-i_mda-sorter",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:15.787Z",
+      "httpStatus": 503
+    },
+    {
+      "id": "gdm-i_mechanic-mashup",
+      "url": "https://gdm-i.netlify.app/mechanic-mashup/",
+      "courses": [
+        "GDM I"
+      ],
+      "title": "gdm-i_mechanic-mashup",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:16.179Z",
+      "httpStatus": 503
+    },
+    {
       "id": "physc-ii_unit-2",
       "url": "https://physc-ii.netlify.app/unit-2/",
       "courses": [
         "PHYSC II"
       ],
-      "title": "Unit 2 Guided Learning",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-ii_unit-2",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:00.628Z",
-      "httpStatus": 200,
-      "visibleText": 2010,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:16.546Z",
+      "httpStatus": 503
     },
     {
       "id": "physc-ii_unit-3",
@@ -6284,20 +6125,16 @@
       "courses": [
         "PHYSC II"
       ],
-      "title": "Unit 3 Guided Learning",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-ii_unit-3",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:01.597Z",
-      "httpStatus": 200,
-      "visibleText": 2801,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:16.823Z",
+      "httpStatus": 503
     },
     {
       "id": "physc-ii_unit-4",
@@ -6305,20 +6142,16 @@
       "courses": [
         "PHYSC II"
       ],
-      "title": "Unit 4 Guided Learning",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-ii_unit-4",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:02.368Z",
-      "httpStatus": 200,
-      "visibleText": 1373,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:17.137Z",
+      "httpStatus": 503
     },
     {
       "id": "physc-ii_unit-5",
@@ -6326,20 +6159,16 @@
       "courses": [
         "PHYSC II"
       ],
-      "title": "Unit 5 Guided Learning",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-ii_unit-5",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:02.705Z",
-      "httpStatus": 200,
-      "visibleText": 1090,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:17.363Z",
+      "httpStatus": 503
     },
     {
       "id": "physc-ii_unit-6",
@@ -6347,20 +6176,16 @@
       "courses": [
         "PHYSC II"
       ],
-      "title": "Unit 6 Guided Learning",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-ii_unit-6",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:03.857Z",
-      "httpStatus": 200,
-      "visibleText": 1633,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:17.717Z",
+      "httpStatus": 503
     },
     {
       "id": "physc-ii_unit-8",
@@ -6368,20 +6193,16 @@
       "courses": [
         "PHYSC II"
       ],
-      "title": "Unit 8 Guided Learning",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-ii_unit-8",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:04.837Z",
-      "httpStatus": 200,
-      "visibleText": 1948,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:17.775Z",
+      "httpStatus": 503
     },
     {
       "id": "physc-ii_unit-9",
@@ -6389,20 +6210,16 @@
       "courses": [
         "PHYSC II"
       ],
-      "title": "Unit 9 Guided Learning",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-ii_unit-9",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:06.535Z",
-      "httpStatus": 200,
-      "visibleText": 1970,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:18.215Z",
+      "httpStatus": 503
     },
     {
       "id": "physc-ii_unit-10",
@@ -6410,20 +6227,16 @@
       "courses": [
         "PHYSC II"
       ],
-      "title": "Unit 10 Guided Learning",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-ii_unit-10",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:07.723Z",
-      "httpStatus": 200,
-      "visibleText": 2029,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:18.378Z",
+      "httpStatus": 503
     },
     {
       "id": "physc-ii_unit-11",
@@ -6431,20 +6244,16 @@
       "courses": [
         "PHYSC II"
       ],
-      "title": "Unit 11 Guided Learning",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-ii_unit-11",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:08.201Z",
-      "httpStatus": 200,
-      "visibleText": 2321,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:18.428Z",
+      "httpStatus": 503
     },
     {
       "id": "physc-ii_unit-12",
@@ -6452,20 +6261,16 @@
       "courses": [
         "PHYSC II"
       ],
-      "title": "Unit 12 Guided Learning",
-      "status": "OK",
-      "fails": [],
+      "title": "physc-ii_unit-12",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:08.211Z",
-      "httpStatus": 200,
-      "visibleText": 1783,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:18.599Z",
+      "httpStatus": 503
     },
     {
       "id": "fivereturnstool",
@@ -6506,7 +6311,7 @@
       "links": [
         "https://www.bls.gov/ooh/"
       ],
-      "checkedAt": "2026-12-04T19:42:09.667Z",
+      "checkedAt": "2026-12-04T22:37:19.129Z",
       "httpStatus": 200,
       "visibleText": 5453,
       "a11y": {
@@ -6558,7 +6363,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:10.155Z",
+      "checkedAt": "2026-12-04T22:37:19.385Z",
       "httpStatus": 200,
       "visibleText": 12778,
       "a11y": {
@@ -6573,79 +6378,16 @@
       "courses": [
         "AIL III"
       ],
-      "title": "Grist Mill Night Market: Launch Audit Case",
-      "status": "OK",
-      "fails": [],
+      "title": "ail-iii_night-market",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "two tabs switch",
-            "ok": true,
-            "detail": "Build Notes tab should show and hide its panel"
-          },
-          {
-            "name": "promo has poster frame",
-            "ok": true,
-            "detail": "promo video is missing its poster frame"
-          },
-          {
-            "name": "six vendor photos",
-            "ok": true,
-            "detail": "expected 6 loaded vendor photos, got 6 of 6"
-          },
-          {
-            "name": "promo video present",
-            "ok": true,
-            "detail": "promo.mp4 missing or failed to load"
-          },
-          {
-            "name": "hero image set",
-            "ok": true,
-            "detail": "hero background image missing"
-          },
-          {
-            "name": "form has seven fields",
-            "ok": true
-          },
-          {
-            "name": "build notes sections",
-            "ok": true,
-            "detail": "expected 6 note sections"
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:11.850Z",
-      "httpStatus": 200,
-      "visibleText": 2031,
-      "a11y": {
-        "serious": 2,
-        "other": 0,
-        "violations": [
-          {
-            "id": "color-contrast",
-            "impact": "serious",
-            "help": "Elements must meet minimum color contrast ratio thresholds",
-            "nodes": 3,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          },
-          {
-            "id": "image-alt",
-            "impact": "critical",
-            "help": "Images must have alternative text",
-            "nodes": 6,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
-      }
+      "checkedAt": "2026-12-04T22:37:19.492Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iv_a1-black-mirror",
@@ -6653,51 +6395,16 @@
       "courses": [
         "AIL IV"
       ],
-      "title": "Black Mirror Scenario Analysis · AIL IV Assignment 1",
-      "status": "OK",
-      "fails": [],
-      "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "config has steps",
-            "ok": true
-          },
-          {
-            "name": "every step renders its fields",
-            "ok": true
-          },
-          {
-            "name": "readings load",
-            "ok": true
-          },
-          {
-            "name": "step reading links point to real readings",
-            "ok": true
-          },
-          {
-            "name": "PDF builds",
-            "ok": true
-          },
-          {
-            "name": "Word file builds",
-            "ok": true
-          }
-        ]
-      },
-      "links": [
-        "https://docs.google.com/document/d/1ofR8VfdqxFwWDX75taufW-1vn8BycDumD6aTcQAPuXc/copy",
-        "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai"
+      "title": "ail-iv_a1-black-mirror",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "checkedAt": "2026-12-04T19:42:12.674Z",
-      "httpStatus": 200,
-      "visibleText": 7753,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:19.610Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iv_a2-compas",
@@ -6705,61 +6412,16 @@
       "courses": [
         "AIL IV"
       ],
-      "title": "COMPAS Risk Assessment · AIL IV Assignment 2",
-      "status": "OK",
-      "fails": [],
-      "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "config has steps",
-            "ok": true
-          },
-          {
-            "name": "every step renders its fields",
-            "ok": true
-          },
-          {
-            "name": "readings load",
-            "ok": true
-          },
-          {
-            "name": "step reading links point to real readings",
-            "ok": true
-          },
-          {
-            "name": "PDF builds",
-            "ok": true
-          },
-          {
-            "name": "Word file builds",
-            "ok": true
-          }
-        ]
-      },
-      "links": [
-        "https://docs.google.com/document/d/1_xBHXaXdwMCG8sYAD7QZ_1C4hprZ1mkCe7omC1AAZrk/copy"
+      "title": "ail-iv_a2-compas",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "checkedAt": "2026-12-04T19:42:13.521Z",
-      "httpStatus": 200,
-      "visibleText": 21165,
-      "a11y": {
-        "serious": 1,
-        "other": 0,
-        "violations": [
-          {
-            "id": "scrollable-region-focusable",
-            "impact": "serious",
-            "help": "Scrollable region must have keyboard access",
-            "nodes": 1,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:20.146Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iv_a3-waymo-charter",
@@ -6767,61 +6429,16 @@
       "courses": [
         "AIL IV"
       ],
-      "title": "Waymo Safety Charter · AIL IV Assignment 3",
-      "status": "OK",
-      "fails": [],
-      "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "config has steps",
-            "ok": true
-          },
-          {
-            "name": "every step renders its fields",
-            "ok": true
-          },
-          {
-            "name": "readings load",
-            "ok": true
-          },
-          {
-            "name": "step reading links point to real readings",
-            "ok": true
-          },
-          {
-            "name": "PDF builds",
-            "ok": true
-          },
-          {
-            "name": "Word file builds",
-            "ok": true
-          }
-        ]
-      },
-      "links": [
-        "https://docs.google.com/document/d/1sqtfulB74hdBPqwDnjL1fJ4mGIPlCzSCVFK-UFDS4KU/copy"
+      "title": "ail-iv_a3-waymo-charter",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "checkedAt": "2026-12-04T19:42:14.064Z",
-      "httpStatus": 200,
-      "visibleText": 13848,
-      "a11y": {
-        "serious": 1,
-        "other": 0,
-        "violations": [
-          {
-            "id": "scrollable-region-focusable",
-            "impact": "serious",
-            "help": "Scrollable region must have keyboard access",
-            "nodes": 1,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:20.363Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iv_a4-datacenter",
@@ -6829,86 +6446,16 @@
       "courses": [
         "AIL IV"
       ],
-      "title": "AI Datacenter Environmental Assessment · AIL IV Assignment 4",
-      "status": "OK",
-      "fails": [],
-      "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "config has steps",
-            "ok": true
-          },
-          {
-            "name": "every step renders its fields",
-            "ok": true
-          },
-          {
-            "name": "readings load",
-            "ok": true
-          },
-          {
-            "name": "step reading links point to real readings",
-            "ok": true
-          },
-          {
-            "name": "PDF builds",
-            "ok": true
-          },
-          {
-            "name": "Word file builds",
-            "ok": true
-          }
-        ]
-      },
-      "links": [
-        "https://docs.google.com/document/d/1e3MPkU7BiDd37zrTdQtHfHMP8b7IIavWhOcITYCuW4o/copy",
-        "https://www.businessinsider.com/ai-runs-dirty-power-and-the-public-pays-the-price-2025-6",
-        "https://www.pewresearch.org/short-reads/2025/10/24/what-we-know-about-energy-use-at-us-data-centers-amid-the-ai-boom/",
-        "https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/how-hyperscalers-are-fueling-the-race-for-24-7-clean-power",
-        "https://www.opb.org/news/article/prineville-oregon-facebook-data-centers-economic-problems-housing/",
-        "https://arxiv.org/pdf/2304.03271",
-        "https://www.oregonlive.com/silicon-forest/2022/12/googles-water-use-is-soaring-in-the-dalles-records-show-with-two-more-data-centers-to-come.html",
-        "https://blog.equinix.com/blog/2024/09/19/how-data-centers-use-water-and-how-were-working-to-use-water-responsibly/",
-        "https://capitalpress.com/2023/05/12/big-property-tax-breaks-help-lure-amazon-to-e-oregon-county/",
-        "https://goodjobsfirst.org/will-data-center-job-creation-live-up-to-hype-i-have-some-concerns/",
-        "https://www.ocpp.org/2024/12/13/tech-giants-playing-oregonians/",
-        "https://www.opb.org/article/2024/12/20/portland-general-electric-residential-rates-increase-power-rate-hike-bill-price/",
-        "https://jlarc.virginia.gov/pdfs/reports/Rpt598-2.pdf",
-        "https://www.cpr.org/2025/10/14/ai-air-quality-impact/",
-        "https://www.deeplearning.ai/the-batch/generative-ai-and-gpu-boom-spawns-growing-e-waste-problem/",
-        "https://www.lincolninst.edu/publications/land-lines-magazine/articles/land-water-impacts-data-centers/",
-        "https://businessjournalism.org/2023/11/oregonian-data-centers/",
-        "https://www.govtech.com/public-safety/oregon-county-grapples-with-aftermath-of-data-center-dispute",
-        "https://lagrandeobserver.com/2023/09/26/ctuir-signs-memorandum-with-amazon-web-services/",
-        "https://iaia.org/wp-content/uploads/2025/03/Social-Impact-Assessment-Guidance-for-Assessing-and-Managing-the-Social-Impacts-of-Projects.pdf",
-        "https://www.oecd.org/en/publications/behind-esg-ratings_3f055f0c-en.html",
-        "https://www.nasdaq.com/articles/sustainability/sustainability-esg-metrics",
-        "https://www.techtarget.com/sustainability/feature/ESG-metrics-Tips-and-examples-for-measuring-ESG-performance",
-        "https://en.wikipedia.org/wiki/Social_impact_assessment",
-        "https://www.projectworks.com/blog/social-impact-assessment",
-        "https://managemagazine.com/article-bank/social-impact-assessment-what-is-it-and-how-to-do-it/"
+      "title": "ail-iv_a4-datacenter",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "checkedAt": "2026-12-04T19:42:14.234Z",
-      "httpStatus": 200,
-      "visibleText": 13345,
-      "a11y": {
-        "serious": 1,
-        "other": 0,
-        "violations": [
-          {
-            "id": "scrollable-region-focusable",
-            "impact": "serious",
-            "help": "Scrollable region must have keyboard access",
-            "nodes": 1,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:20.470Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iv_a5-clearview",
@@ -6916,70 +6463,16 @@
       "courses": [
         "AIL IV"
       ],
-      "title": "Clearview AI Ethical Synthesis · AIL IV Assignment 5",
-      "status": "OK",
-      "fails": [],
-      "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "config has steps",
-            "ok": true
-          },
-          {
-            "name": "every step renders its fields",
-            "ok": true
-          },
-          {
-            "name": "readings load",
-            "ok": true
-          },
-          {
-            "name": "step reading links point to real readings",
-            "ok": true
-          },
-          {
-            "name": "PDF builds",
-            "ok": true
-          },
-          {
-            "name": "Word file builds",
-            "ok": true
-          }
-        ]
-      },
-      "links": [
-        "https://docs.google.com/document/d/1k_UNpaJH1pe5BjSwFiG6DWFheYKM_zFGGFB4aU63YfA/copy",
-        "https://www.edpb.europa.eu/news/national-news/2022/french-sa-fines-clearview-ai-eur-20-million_en",
-        "https://www.edpb.europa.eu/news/national-news/2022/facial-recognition-italian-sa-fines-clearview-ai-eur-20-million_en",
-        "https://www.edpb.europa.eu/news/national-news/2022/hellenic-dpa-fines-clearview-ai-20-million-euros_en",
-        "https://www.edpb.europa.eu/news/national-news/2024/dutch-supervisory-authority-imposes-fine-clearview-because-illegal-data_en",
-        "https://www.law.kuleuven.be/citip/blog/law-enforcement-ai-in-the-spotlight-as-edpb-cast-doubt-on-legality-of-facial-recognition-tech/",
-        "https://www.usccr.gov/files/2024-09/civil-rights-implications-of-frt.pdf",
-        "https://www.aclu.org/news/privacy-technology/police-say-a-simple-warning-will-prevent-face-recognition-wrongful-arrests-thats-just-not-true",
-        "https://www.mixmode.ai/blog/what-the-clearview-ai-breach-tells-us-about-cybersecurity-today",
-        "https://www.clearview.ai/"
+      "title": "ail-iv_a5-clearview",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "checkedAt": "2026-12-04T19:42:14.361Z",
-      "httpStatus": 200,
-      "visibleText": 3951,
-      "a11y": {
-        "serious": 1,
-        "other": 0,
-        "violations": [
-          {
-            "id": "scrollable-region-focusable",
-            "impact": "serious",
-            "help": "Scrollable region must have keyboard access",
-            "nodes": 1,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:20.940Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iv_a6-transparency-label",
@@ -6987,63 +6480,16 @@
       "courses": [
         "AIL IV"
       ],
-      "title": "EU AI Act: Transparency Label · AIL IV Assignment 6",
-      "status": "OK",
-      "fails": [],
-      "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "config has steps",
-            "ok": true
-          },
-          {
-            "name": "every step renders its fields",
-            "ok": true
-          },
-          {
-            "name": "readings load",
-            "ok": true
-          },
-          {
-            "name": "step reading links point to real readings",
-            "ok": true
-          },
-          {
-            "name": "PDF builds",
-            "ok": true
-          },
-          {
-            "name": "Word file builds",
-            "ok": true
-          },
-          {
-            "name": "label renders",
-            "ok": true
-          },
-          {
-            "name": "PowerPoint label builds",
-            "ok": true
-          }
-        ]
-      },
-      "links": [
-        "https://docs.google.com/document/d/15qaRBbM6QLx4oJXDC-2A1TzyzdtHjiCYLXTeD6gOFOM/copy",
-        "https://artificialintelligenceact.eu/",
-        "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-        "https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/20240717-what-are-highrisk-ai-systems-within-the-meaning-of-the-eus-ai-act-and-what-requirements-apply-to-them",
-        "https://www.technologyreview.com/2023/12/11/1084942/five-things-you-need-to-know-about-the-eus-new-ai-act/",
-        "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      "title": "ail-iv_a6-transparency-label",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "checkedAt": "2026-12-04T19:42:16.152Z",
-      "httpStatus": 200,
-      "visibleText": 12191,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:21.005Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iv_verify-or-debunk",
@@ -7051,96 +6497,16 @@
       "courses": [
         "AIL IV"
       ],
-      "title": "Verify or Debunk · AIL IV Assignment 7",
-      "status": "OK",
-      "fails": [],
+      "title": "ail-iv_verify-or-debunk",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "two images defined",
-            "ok": true
-          },
-          {
-            "name": "one real and one fake image",
-            "ok": true
-          },
-          {
-            "name": "memo has 8 claims and 4 broad statements",
-            "ok": true
-          },
-          {
-            "name": "every claim has a key in its accepted set",
-            "ok": true
-          },
-          {
-            "name": "requirement is reachable (3 true, 3 false or unverifiable)",
-            "ok": true
-          },
-          {
-            "name": "image judging marks the right call right",
-            "ok": true
-          },
-          {
-            "name": "word counter",
-            "ok": true
-          },
-          {
-            "name": "case and law detection",
-            "ok": true
-          },
-          {
-            "name": "url check",
-            "ok": true
-          },
-          {
-            "name": "steps navigation rendered",
-            "ok": true
-          },
-          {
-            "name": "case image loads (if on screen)",
-            "ok": true
-          },
-          {
-            "name": "game script loaded",
-            "ok": true
-          },
-          {
-            "name": "reading embedded",
-            "ok": true
-          },
-          {
-            "name": "EV photo embedded",
-            "ok": true
-          },
-          {
-            "name": "receipt image draws",
-            "ok": true
-          },
-          {
-            "name": "receipt PDF builds",
-            "ok": true
-          },
-          {
-            "name": "receipt Word file builds",
-            "ok": true
-          },
-          {
-            "name": "images embedded",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:16.415Z",
-      "httpStatus": 200,
-      "visibleText": 1563,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:21.245Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iv_a8-hiring-ai",
@@ -7148,55 +6514,16 @@
       "courses": [
         "AIL IV"
       ],
-      "title": "AI Hiring Systems and the NIST AI RMF · AIL IV Assignment 8",
-      "status": "OK",
-      "fails": [],
-      "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "config has steps",
-            "ok": true
-          },
-          {
-            "name": "every step renders its fields",
-            "ok": true
-          },
-          {
-            "name": "readings load",
-            "ok": true
-          },
-          {
-            "name": "step reading links point to real readings",
-            "ok": true
-          },
-          {
-            "name": "PDF builds",
-            "ok": true
-          },
-          {
-            "name": "Word file builds",
-            "ok": true
-          }
-        ]
-      },
-      "links": [
-        "https://docs.google.com/document/d/1QaQx8LBiJ8shihw-RcUjUvfjmxO86gHMN3js_kq7U8g/copy",
-        "https://www.nist.gov/itl/ai-risk-management-framework",
-        "https://airc.nist.gov/",
-        "https://www.ecfr.gov/current/title-41/subtitle-B/chapter-60/part-60-3",
-        "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page",
-        "https://www.dol.gov/newsroom/releases/odep/odep20240924"
+      "title": "ail-iv_a8-hiring-ai",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "checkedAt": "2026-12-04T19:42:17.046Z",
-      "httpStatus": 200,
-      "visibleText": 10308,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:21.313Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iv_fp1-audit-proposal",
@@ -7204,66 +6531,16 @@
       "courses": [
         "AIL IV"
       ],
-      "title": "AI Ethics Audit Proposal · AIL IV Final Project 1",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Outbound link is dead (HTTP 406): https://www.euronews.com/next/2024/12/20/italys-privacy-watchdog-fines-openai-15-million-after-probe-into-chatgpt-data-collection",
-        "Outbound link is dead (HTTP 406): https://time.com/6247678/openai-kenya-workers/"
+      "title": "ail-iv_fp1-audit-proposal",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "config has steps",
-            "ok": true
-          },
-          {
-            "name": "every step renders its fields",
-            "ok": true
-          },
-          {
-            "name": "readings load",
-            "ok": true
-          },
-          {
-            "name": "step reading links point to real readings",
-            "ok": true
-          },
-          {
-            "name": "PDF builds",
-            "ok": true
-          },
-          {
-            "name": "Word file builds",
-            "ok": true
-          }
-        ]
-      },
-      "links": [
-        "https://docs.google.com/document/d/1KoXyYX7hyjytkahMlrD5ZzRkKar1oTuw2aBG07GMhvQ/copy",
-        "https://openai.com/policies/row-privacy-policy/",
-        "https://openai.com/policies/row-terms-of-use/",
-        "https://openai.com/policies/usage-policies/",
-        "https://openai.com/enterprise-privacy/",
-        "https://cdn.openai.com/gpt-5-system-card.pdf",
-        "https://www.euronews.com/next/2024/12/20/italys-privacy-watchdog-fines-openai-15-million-after-probe-into-chatgpt-data-collection",
-        "https://openai.com/blog/march-20-chatgpt-outage",
-        "https://www.cnbc.com/2023/06/22/judge-sanctions-lawyers-whose-ai-written-filing-contained-fake-citations.html",
-        "https://www.pbs.org/newshour/economy/chatgpt-violated-european-union-privacy-laws-italy-tells-chatbot-maker-openai",
-        "https://www.healthline.com/health/chat-gpt-for-health-info",
-        "https://www.brookings.edu/articles/the-politics-of-ai-chatgpt-and-political-bias/",
-        "https://time.com/6247678/openai-kenya-workers/",
-        "https://originality.ai/blog/openai-chatgpt-lawsuit-list"
-      ],
-      "checkedAt": "2026-12-04T19:42:17.882Z",
-      "httpStatus": 200,
-      "visibleText": 10659,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:21.561Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iv_fp2-audit-draft",
@@ -7271,61 +6548,16 @@
       "courses": [
         "AIL IV"
       ],
-      "title": "AI Ethics Audit: Draft · AIL IV Final Project 2",
-      "status": "OK",
-      "fails": [],
-      "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "config has steps",
-            "ok": true
-          },
-          {
-            "name": "every step renders its fields",
-            "ok": true
-          },
-          {
-            "name": "readings load",
-            "ok": true
-          },
-          {
-            "name": "step reading links point to real readings",
-            "ok": true
-          },
-          {
-            "name": "PDF builds",
-            "ok": true
-          },
-          {
-            "name": "Word file builds",
-            "ok": true
-          }
-        ]
-      },
-      "links": [
-        "https://docs.google.com/document/d/13n9uE5kA8TUz56oF0oi979E6Zvmqd-wBFY0tmtO_be0/copy"
+      "title": "ail-iv_fp2-audit-draft",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "checkedAt": "2026-12-04T19:42:18.200Z",
-      "httpStatus": 200,
-      "visibleText": 22102,
-      "a11y": {
-        "serious": 1,
-        "other": 0,
-        "violations": [
-          {
-            "id": "scrollable-region-focusable",
-            "impact": "serious",
-            "help": "Scrollable region must have keyboard access",
-            "nodes": 3,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:21.683Z",
+      "httpStatus": 503
     },
     {
       "id": "ail-iv_fp3-audit-final",
@@ -7333,61 +6565,16 @@
       "courses": [
         "AIL IV"
       ],
-      "title": "AI Ethics Audit: Final Submission · AIL IV Final Project 3",
-      "status": "OK",
-      "fails": [],
-      "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "config has steps",
-            "ok": true
-          },
-          {
-            "name": "every step renders its fields",
-            "ok": true
-          },
-          {
-            "name": "readings load",
-            "ok": true
-          },
-          {
-            "name": "step reading links point to real readings",
-            "ok": true
-          },
-          {
-            "name": "PDF builds",
-            "ok": true
-          },
-          {
-            "name": "Word file builds",
-            "ok": true
-          }
-        ]
-      },
-      "links": [
-        "https://docs.google.com/document/d/13n9uE5kA8TUz56oF0oi979E6Zvmqd-wBFY0tmtO_be0/copy"
+      "title": "ail-iv_fp3-audit-final",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "checkedAt": "2026-12-04T19:42:18.368Z",
-      "httpStatus": 200,
-      "visibleText": 22189,
-      "a11y": {
-        "serious": 1,
-        "other": 0,
-        "violations": [
-          {
-            "id": "scrollable-region-focusable",
-            "impact": "serious",
-            "help": "Scrollable region must have keyboard access",
-            "nodes": 3,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:21.941Z",
+      "httpStatus": 503
     },
     {
       "id": "busns12-hindsight-trap",
@@ -7441,7 +6628,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2026-12-04T19:42:19.890Z",
+      "checkedAt": "2026-12-04T22:37:21.952Z",
       "httpStatus": 200,
       "visibleText": 2166,
       "a11y": {
@@ -7456,20 +6643,16 @@
       "courses": [
         "CRIMJ VII"
       ],
-      "title": "You Be the Justice: The Due Process Cases",
-      "status": "OK",
-      "fails": [],
+      "title": "due-process-cases",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:20.028Z",
-      "httpStatus": 200,
-      "visibleText": 1157,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:22.266Z",
+      "httpStatus": 503
     },
     {
       "id": "youth-crime-numbers-simulation",
@@ -7477,20 +6660,16 @@
       "courses": [
         "CRIMJ VII"
       ],
-      "title": "Read the Numbers: How Much Youth Crime Is There?",
-      "status": "OK",
-      "fails": [],
+      "title": "youth-crime-numbers-simulation",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:20.685Z",
-      "httpStatus": 200,
-      "visibleText": 881,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:22.444Z",
+      "httpStatus": 503
     },
     {
       "id": "follow-the-case",
@@ -7498,20 +6677,16 @@
       "courses": [
         "CRIMJ VII"
       ],
-      "title": "Follow the Case: One Case, Two States",
-      "status": "OK",
-      "fails": [],
+      "title": "follow-the-case",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:21.571Z",
-      "httpStatus": 200,
-      "visibleText": 1331,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:22.678Z",
+      "httpStatus": 503
     },
     {
       "id": "dam-ii_dam2-lab-bayes-rule",
@@ -7519,39 +6694,16 @@
       "courses": [
         "DAM II"
       ],
-      "title": "DAM II Week 2: Lab: Bayes’ Rule",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+      "title": "dam-ii_dam2-lab-bayes-rule",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "each practice interactive builds",
-            "ok": true,
-            "detail": "2 of 2"
-          },
-          {
-            "name": "every field renders",
-            "ok": true
-          },
-          {
-            "name": "PDF library loads",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:22.271Z",
-      "httpStatus": 200,
-      "visibleText": 4926,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:22.993Z",
+      "httpStatus": 503
     },
     {
       "id": "dam-ii_dam2-lab-hypothesis-testing",
@@ -7559,39 +6711,16 @@
       "courses": [
         "DAM II"
       ],
-      "title": "DAM II Week 4: Lab: Hypothesis Testing",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+      "title": "dam-ii_dam2-lab-hypothesis-testing",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "each practice interactive builds",
-            "ok": true,
-            "detail": "2 of 2"
-          },
-          {
-            "name": "every field renders",
-            "ok": true
-          },
-          {
-            "name": "PDF library loads",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:22.277Z",
-      "httpStatus": 200,
-      "visibleText": 8026,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:23.112Z",
+      "httpStatus": 503
     },
     {
       "id": "dam-ii_dam2-lab-linear-regression",
@@ -7599,39 +6728,16 @@
       "courses": [
         "DAM II"
       ],
-      "title": "DAM II Week 6: Lab: Linear Regression",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+      "title": "dam-ii_dam2-lab-linear-regression",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "each practice interactive builds",
-            "ok": true,
-            "detail": "2 of 2"
-          },
-          {
-            "name": "every field renders",
-            "ok": true
-          },
-          {
-            "name": "PDF library loads",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:23.403Z",
-      "httpStatus": 200,
-      "visibleText": 4796,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:23.472Z",
+      "httpStatus": 503
     },
     {
       "id": "dam-ii_dam2-lab-bayesian-testing",
@@ -7639,39 +6745,16 @@
       "courses": [
         "DAM II"
       ],
-      "title": "DAM II Week 8: Lab: Bayesian Hypothesis Testing",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Depends on an unpinned CDN version, which can change without notice: https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+      "title": "dam-ii_dam2-lab-bayesian-testing",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "each practice interactive builds",
-            "ok": true,
-            "detail": "2 of 2"
-          },
-          {
-            "name": "every field renders",
-            "ok": true
-          },
-          {
-            "name": "PDF library loads",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:23.814Z",
-      "httpStatus": 200,
-      "visibleText": 4872,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:23.637Z",
+      "httpStatus": 503
     },
     {
       "id": "englh-i_reading-the-situation",
@@ -7679,51 +6762,33 @@
       "courses": [
         "ENGLH I"
       ],
-      "title": "Reading the Situation | ENGLH I",
-      "status": "OK",
-      "fails": [],
-      "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "sections loaded",
-            "ok": true,
-            "detail": "expected 5, got 5"
-          },
-          {
-            "name": "export libraries",
-            "ok": true,
-            "detail": "jsPDF or docx missing"
-          },
-          {
-            "name": "counter judges length",
-            "ok": true,
-            "detail": "{\"label\":\"4 sentences\",\"state\":\"long\",\"msg\":\"aim for 2 to 3 sentences\"}"
-          },
-          {
-            "name": "sheet renders every section",
-            "ok": true,
-            "detail": "a section title is missing from the export"
-          },
-          {
-            "name": "no identity fields",
-            "ok": true,
-            "detail": "a field asks for a name or email"
-          }
-        ]
-      },
-      "links": [
-        "https://news.harvard.edu/gazette/story/2025/03/harvard-expands-financial-aid/"
+      "title": "englh-i_reading-the-situation",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "checkedAt": "2026-12-04T19:42:24.270Z",
-      "httpStatus": 200,
-      "visibleText": 655,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:23.817Z",
+      "httpStatus": 503
+    },
+    {
+      "id": "englh-i_same-message-three-readers",
+      "url": "https://englh-i.netlify.app/same-message-three-readers/",
+      "courses": [
+        "ENGLH I"
+      ],
+      "title": "englh-i_same-message-three-readers",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:24.069Z",
+      "httpStatus": 503
     },
     {
       "id": "englh-i_summary-showdown",
@@ -7731,51 +6796,16 @@
       "courses": [
         "ENGLH I"
       ],
-      "title": "Summary Showdown | ENGLH I",
-      "status": "OK",
-      "fails": [],
-      "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "sections loaded",
-            "ok": true,
-            "detail": "expected 4, got 4"
-          },
-          {
-            "name": "export libraries",
-            "ok": true,
-            "detail": "jsPDF or docx missing"
-          },
-          {
-            "name": "counter judges length",
-            "ok": true,
-            "detail": "{\"label\":\"4 sentences\",\"state\":\"long\",\"msg\":\"aim for 2 to 3 sentences\"}"
-          },
-          {
-            "name": "sheet renders every section",
-            "ok": true,
-            "detail": "a section title is missing from the export"
-          },
-          {
-            "name": "no identity fields",
-            "ok": true,
-            "detail": "a field asks for a name or email"
-          }
-        ]
-      },
-      "links": [
-        "https://www.npr.org/sections/shots-health-news/2025/02/04/nx-s1-5285413/cereal-sugar-kids-advertising-health"
+      "title": "englh-i_summary-showdown",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "checkedAt": "2026-12-04T19:42:24.449Z",
-      "httpStatus": 200,
-      "visibleText": 624,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:24.299Z",
+      "httpStatus": 503
     },
     {
       "id": "englh-i_the-gist-stand",
@@ -7783,64 +6813,16 @@
       "courses": [
         "ENGLH I"
       ],
-      "title": "The Gist Stand",
-      "status": "OK",
-      "fails": [],
+      "title": "englh-i_the-gist-stand",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "three.js loaded",
-            "ok": true,
-            "detail": "vendor/three.js missing"
-          },
-          {
-            "name": "every story has exactly one fair summary",
-            "ok": true,
-            "detail": "a story has no fair summary or two"
-          },
-          {
-            "name": "every answer is a tag that round offers",
-            "ok": true,
-            "detail": "a card needs a tag its round lacks"
-          },
-          {
-            "name": "every neighbor is drawn",
-            "ok": true,
-            "detail": "a neighbor has no figure or face"
-          },
-          {
-            "name": "Scoop and the Gist-o-Matic are on the counter",
-            "ok": true,
-            "detail": "the pigeon or the machine is missing"
-          },
-          {
-            "name": "the graded worksheet is loaded",
-            "ok": true,
-            "detail": "the worksheet config or desk is missing"
-          },
-          {
-            "name": "export libraries",
-            "ok": true,
-            "detail": "jsPDF or docx missing"
-          },
-          {
-            "name": "no identity fields",
-            "ok": true,
-            "detail": "the page asks who the student is"
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:25.956Z",
-      "httpStatus": 200,
-      "visibleText": 512,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:24.477Z",
+      "httpStatus": 503
     },
     {
       "id": "englh-i_fact-trail-nyc",
@@ -7848,79 +6830,16 @@
       "courses": [
         "ENGLH I"
       ],
-      "title": "Fact Trail NYC",
-      "status": "OK",
-      "fails": [],
+      "title": "englh-i_fact-trail-nyc",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "three.js loaded",
-            "ok": true,
-            "detail": "vendor/three.js missing"
-          },
-          {
-            "name": "every clue opens a real place",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "the newsroom is reachable from the post",
-            "ok": true,
-            "detail": "post>time>dailyfactz>microsoft>statbrain>library>factcheck>newsroom"
-          },
-          {
-            "name": "verdict answers are among the options",
-            "ok": true,
-            "detail": "a verdict answer is not an option"
-          },
-          {
-            "name": "every door is built",
-            "ok": true,
-            "detail": "a door has no building"
-          },
-          {
-            "name": "Bubbles the goldfish is in the world",
-            "ok": true,
-            "detail": "the goldfish is missing"
-          },
-          {
-            "name": "the editor and neighbors are on the block",
-            "ok": true,
-            "detail": "a character is missing"
-          },
-          {
-            "name": "every quoted note has an MLA citation",
-            "ok": true,
-            "detail": "a citation is malformed"
-          },
-          {
-            "name": "the graded report is loaded",
-            "ok": true,
-            "detail": "the worksheet config or desk is missing"
-          },
-          {
-            "name": "export libraries",
-            "ok": true,
-            "detail": "jsPDF or docx missing"
-          },
-          {
-            "name": "no identity fields",
-            "ok": true,
-            "detail": "the page asks who the student is"
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:26.317Z",
-      "httpStatus": 200,
-      "visibleText": 1016,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:24.730Z",
+      "httpStatus": 503
     },
     {
       "id": "englh-i_tracing-a-viral-claim",
@@ -7928,49 +6847,33 @@
       "courses": [
         "ENGLH I"
       ],
-      "title": "Tracing a Viral Claim | ENGLH I",
-      "status": "OK",
-      "fails": [],
+      "title": "englh-i_tracing-a-viral-claim",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "sections loaded",
-            "ok": true,
-            "detail": "expected 10, got 10"
-          },
-          {
-            "name": "export libraries",
-            "ok": true,
-            "detail": "jsPDF or docx missing"
-          },
-          {
-            "name": "counter judges length",
-            "ok": true,
-            "detail": "{\"label\":\"4 sentences\",\"state\":\"long\",\"msg\":\"aim for 2 to 3 sentences\"}"
-          },
-          {
-            "name": "sheet renders every section",
-            "ok": true,
-            "detail": "a section title is missing from the export"
-          },
-          {
-            "name": "no identity fields",
-            "ok": true,
-            "detail": "a field asks for a name or email"
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:26.883Z",
-      "httpStatus": 200,
-      "visibleText": 669,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:24.745Z",
+      "httpStatus": 503
+    },
+    {
+      "id": "englh-i_from-topic-to-claim",
+      "url": "https://englh-i.netlify.app/from-topic-to-claim/",
+      "courses": [
+        "ENGLH I"
+      ],
+      "title": "englh-i_from-topic-to-claim",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:25.077Z",
+      "httpStatus": 503
     },
     {
       "id": "englh-i_the-other-side",
@@ -7978,49 +6881,16 @@
       "courses": [
         "ENGLH I"
       ],
-      "title": "The Other Side | ENGLH I",
-      "status": "OK",
-      "fails": [],
+      "title": "englh-i_the-other-side",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "sections loaded",
-            "ok": true,
-            "detail": "expected 5, got 5"
-          },
-          {
-            "name": "export libraries",
-            "ok": true,
-            "detail": "jsPDF or docx missing"
-          },
-          {
-            "name": "counter judges length",
-            "ok": true,
-            "detail": "{\"label\":\"4 sentences\",\"state\":\"long\",\"msg\":\"aim for 2 to 3 sentences\"}"
-          },
-          {
-            "name": "sheet renders every section",
-            "ok": true,
-            "detail": "a section title is missing from the export"
-          },
-          {
-            "name": "no identity fields",
-            "ok": true,
-            "detail": "a field asks for a name or email"
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:27.569Z",
-      "httpStatus": 200,
-      "visibleText": 532,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:25.196Z",
+      "httpStatus": 503
     },
     {
       "id": "englh-i_town-hall-showdown",
@@ -8028,64 +6898,33 @@
       "courses": [
         "ENGLH I"
       ],
-      "title": "Town Hall Showdown",
-      "status": "OK",
-      "fails": [],
+      "title": "englh-i_town-hall-showdown",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "three.js loaded",
-            "ok": true,
-            "detail": "vendor/three.js missing"
-          },
-          {
-            "name": "every step has exactly one right choice",
-            "ok": true,
-            "detail": "a step has no right choice or two"
-          },
-          {
-            "name": "every highlight points at the op-ed",
-            "ok": true,
-            "detail": "a highlight key is missing from the op-ed"
-          },
-          {
-            "name": "every speaker has a face",
-            "ok": true,
-            "detail": "a speaker has no face"
-          },
-          {
-            "name": "Dewey and Okafor are in the room",
-            "ok": true,
-            "detail": "the cat or the council member is missing"
-          },
-          {
-            "name": "the graded worksheet is loaded",
-            "ok": true,
-            "detail": "the worksheet config or desk is missing"
-          },
-          {
-            "name": "export libraries",
-            "ok": true,
-            "detail": "jsPDF or docx missing"
-          },
-          {
-            "name": "no identity fields",
-            "ok": true,
-            "detail": "the page asks who the student is"
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:27.880Z",
-      "httpStatus": 200,
-      "visibleText": 510,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:25.466Z",
+      "httpStatus": 503
+    },
+    {
+      "id": "englh-i_final-essay-proposal",
+      "url": "https://englh-i.netlify.app/final-essay-proposal/",
+      "courses": [
+        "ENGLH I"
+      ],
+      "title": "englh-i_final-essay-proposal",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:25.579Z",
+      "httpStatus": 503
     },
     {
       "id": "englh-i_conversation-map",
@@ -8093,49 +6932,16 @@
       "courses": [
         "ENGLH I"
       ],
-      "title": "Conversation Map | ENGLH I",
-      "status": "OK",
-      "fails": [],
+      "title": "englh-i_conversation-map",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "sections loaded",
-            "ok": true,
-            "detail": "expected 6, got 6"
-          },
-          {
-            "name": "export libraries",
-            "ok": true,
-            "detail": "jsPDF or docx missing"
-          },
-          {
-            "name": "counter judges length",
-            "ok": true,
-            "detail": "{\"label\":\"4 sentences\",\"state\":\"long\",\"msg\":\"aim for 2 to 3 sentences\"}"
-          },
-          {
-            "name": "sheet renders every section",
-            "ok": true,
-            "detail": "a section title is missing from the export"
-          },
-          {
-            "name": "no identity fields",
-            "ok": true,
-            "detail": "a field asks for a name or email"
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:28.298Z",
-      "httpStatus": 200,
-      "visibleText": 613,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:25.597Z",
+      "httpStatus": 503
     },
     {
       "id": "englh-i_the-parlor",
@@ -8143,74 +6949,16 @@
       "courses": [
         "ENGLH I"
       ],
-      "title": "The Parlor",
-      "status": "OK",
-      "fails": [],
+      "title": "englh-i_the-parlor",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "three.js loaded",
-            "ok": true,
-            "detail": "vendor/three.js missing"
-          },
-          {
-            "name": "every guest has a column",
-            "ok": true,
-            "detail": "a guest has no column"
-          },
-          {
-            "name": "every verb answer is an option",
-            "ok": true,
-            "detail": "a verb answer is missing"
-          },
-          {
-            "name": "every compare question has one right answer",
-            "ok": true,
-            "detail": "a compare question is off"
-          },
-          {
-            "name": "every highlight points at a note",
-            "ok": true,
-            "detail": "a highlight key is missing"
-          },
-          {
-            "name": "every guest is drawn and has a face",
-            "ok": true,
-            "detail": "a guest is missing"
-          },
-          {
-            "name": "Biscuit is at the party",
-            "ok": true,
-            "detail": "the corgi is missing"
-          },
-          {
-            "name": "the graded worksheet is loaded",
-            "ok": true,
-            "detail": "the worksheet config or desk is missing"
-          },
-          {
-            "name": "export libraries",
-            "ok": true,
-            "detail": "jsPDF or docx missing"
-          },
-          {
-            "name": "no identity fields",
-            "ok": true,
-            "detail": "the page asks who the student is"
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:30.155Z",
-      "httpStatus": 200,
-      "visibleText": 572,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:25.956Z",
+      "httpStatus": 503
     },
     {
       "id": "finan3-florence-desk_v2",
@@ -8252,24 +7000,13 @@
         ]
       },
       "links": [],
-      "checkedAt": "2026-12-04T19:42:31.378Z",
+      "checkedAt": "2026-12-04T22:37:26.160Z",
       "httpStatus": 200,
       "visibleText": 565,
       "a11y": {
-        "serious": 1,
+        "serious": 0,
         "other": 0,
-        "violations": [
-          {
-            "id": "label-content-name-mismatch",
-            "impact": "serious",
-            "help": "Elements must have their visible text as part of their accessible name",
-            "nodes": 1,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
+        "violations": []
       }
     },
     {
@@ -8284,7 +7021,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:31.600Z",
+      "checkedAt": "2026-12-04T22:37:26.303Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -8305,7 +7042,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:34.733Z",
+      "checkedAt": "2026-12-04T22:37:26.511Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -8368,24 +7105,13 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:42:37.418Z",
+      "checkedAt": "2026-12-04T22:37:26.519Z",
       "httpStatus": 200,
       "visibleText": 1458,
       "a11y": {
-        "serious": 1,
+        "serious": 0,
         "other": 0,
-        "violations": [
-          {
-            "id": "label-content-name-mismatch",
-            "impact": "serious",
-            "help": "Elements must have their visible text as part of their accessible name",
-            "nodes": 1,
-            "themes": [
-              "light",
-              "dark"
-            ]
-          }
-        ]
+        "violations": []
       }
     },
     {
@@ -8400,7 +7126,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:37.464Z",
+      "checkedAt": "2026-12-04T22:37:26.871Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -8467,7 +7193,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:42:40.253Z",
+      "checkedAt": "2026-12-04T22:37:27.480Z",
       "httpStatus": 200,
       "visibleText": 945,
       "a11y": {
@@ -8488,7 +7214,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:42.130Z",
+      "checkedAt": "2026-12-04T22:37:29.524Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -8509,7 +7235,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:43.600Z",
+      "checkedAt": "2026-12-04T22:37:29.650Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -8530,7 +7256,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:45.914Z",
+      "checkedAt": "2026-12-04T22:37:30.042Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -8551,7 +7277,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:46.382Z",
+      "checkedAt": "2026-12-04T22:37:30.212Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -8572,7 +7298,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:47.108Z",
+      "checkedAt": "2026-12-04T22:37:30.798Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -8593,7 +7319,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:48.573Z",
+      "checkedAt": "2026-12-04T22:37:31.394Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -8614,7 +7340,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:49.687Z",
+      "checkedAt": "2026-12-04T22:37:32.507Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -8675,9 +7401,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2026-12-04T19:42:49.992Z",
+      "checkedAt": "2026-12-04T22:37:32.928Z",
       "httpStatus": 200,
-      "visibleText": 1198,
+      "visibleText": 1146,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -8722,7 +7448,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:42:53.300Z",
+      "checkedAt": "2026-12-04T22:37:33.102Z",
       "httpStatus": 200,
       "visibleText": 1208,
       "a11y": {
@@ -8769,7 +7495,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:42:53.827Z",
+      "checkedAt": "2026-12-04T22:37:33.666Z",
       "httpStatus": 200,
       "visibleText": 1233,
       "a11y": {
@@ -8790,7 +7516,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:42:54.093Z",
+      "checkedAt": "2026-12-04T22:37:33.902Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -8837,7 +7563,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:42:56.839Z",
+      "checkedAt": "2026-12-04T22:37:34.306Z",
       "httpStatus": 200,
       "visibleText": 1017,
       "a11y": {
@@ -8884,7 +7610,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:42:57.490Z",
+      "checkedAt": "2026-12-04T22:37:35.178Z",
       "httpStatus": 200,
       "visibleText": 1250,
       "a11y": {
@@ -8931,7 +7657,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:42:58.168Z",
+      "checkedAt": "2026-12-04T22:37:35.943Z",
       "httpStatus": 200,
       "visibleText": 1281,
       "a11y": {
@@ -8978,7 +7704,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:43:01.228Z",
+      "checkedAt": "2026-12-04T22:37:36.387Z",
       "httpStatus": 200,
       "visibleText": 1197,
       "a11y": {
@@ -8999,7 +7725,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:01.466Z",
+      "checkedAt": "2026-12-04T22:37:36.701Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -9046,7 +7772,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:43:01.593Z",
+      "checkedAt": "2026-12-04T22:37:36.899Z",
       "httpStatus": 200,
       "visibleText": 1154,
       "a11y": {
@@ -9093,7 +7819,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:43:02.387Z",
+      "checkedAt": "2026-12-04T22:37:37.452Z",
       "httpStatus": 200,
       "visibleText": 1209,
       "a11y": {
@@ -9140,7 +7866,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:43:05.544Z",
+      "checkedAt": "2026-12-04T22:37:38.434Z",
       "httpStatus": 200,
       "visibleText": 1176,
       "a11y": {
@@ -9161,7 +7887,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:07.087Z",
+      "checkedAt": "2026-12-04T22:37:38.694Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -9208,7 +7934,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:43:07.407Z",
+      "checkedAt": "2026-12-04T22:37:39.865Z",
       "httpStatus": 200,
       "visibleText": 1186,
       "a11y": {
@@ -9229,7 +7955,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:07.581Z",
+      "checkedAt": "2026-12-04T22:37:40.070Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -9276,7 +8002,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:43:09.002Z",
+      "checkedAt": "2026-12-04T22:37:40.267Z",
       "httpStatus": 200,
       "visibleText": 1166,
       "a11y": {
@@ -9284,6 +8010,91 @@
         "other": 0,
         "violations": []
       }
+    },
+    {
+      "id": "gdm-i_is-it-a-game",
+      "url": "https://gdm-i.netlify.app/is-it-a-game/",
+      "courses": [
+        "GDM I"
+      ],
+      "title": "gdm-i_is-it-a-game",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:40.978Z",
+      "httpStatus": 503
+    },
+    {
+      "id": "gdm-i_assemble-your-party",
+      "url": "https://gdm-i.netlify.app/assemble-your-party/",
+      "courses": [
+        "GDM I"
+      ],
+      "title": "gdm-i_assemble-your-party",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:41.295Z",
+      "httpStatus": 503
+    },
+    {
+      "id": "gdm-i_scope-it",
+      "url": "https://gdm-i.netlify.app/scope-it/",
+      "courses": [
+        "GDM I"
+      ],
+      "title": "gdm-i_scope-it",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:41.537Z",
+      "httpStatus": 503
+    },
+    {
+      "id": "gdm-i_balance-lab",
+      "url": "https://gdm-i.netlify.app/balance-lab/",
+      "courses": [
+        "GDM I"
+      ],
+      "title": "gdm-i_balance-lab",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:41.671Z",
+      "httpStatus": 503
+    },
+    {
+      "id": "gdm-i_juice-box",
+      "url": "https://gdm-i.netlify.app/juice-box/",
+      "courses": [
+        "GDM I"
+      ],
+      "title": "gdm-i_juice-box",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2026-12-04T22:37:41.868Z",
+      "httpStatus": 503
     },
     {
       "id": "healthcareadmin-careerexplorer",
@@ -9301,7 +8112,7 @@
         "https://www.glassdoor.com/",
         "https://www.bls.gov/oes/current/oes_nat.htm"
       ],
-      "checkedAt": "2026-12-04T19:43:09.828Z",
+      "checkedAt": "2026-12-04T22:37:42.061Z",
       "httpStatus": 200,
       "visibleText": 1220,
       "a11y": {
@@ -9375,7 +8186,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:10.780Z",
+      "checkedAt": "2026-12-04T22:37:42.298Z",
       "httpStatus": 200,
       "visibleText": 2261,
       "a11y": {
@@ -9417,7 +8228,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:10.969Z",
+      "checkedAt": "2026-12-04T22:37:42.476Z",
       "httpStatus": 200,
       "visibleText": 666,
       "a11y": {
@@ -9438,7 +8249,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:11.113Z",
+      "checkedAt": "2026-12-04T22:37:43.459Z",
       "httpStatus": 200,
       "visibleText": 742,
       "a11y": {
@@ -9459,7 +8270,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:12.255Z",
+      "checkedAt": "2026-12-04T22:37:43.741Z",
       "httpStatus": 200,
       "visibleText": 1096,
       "a11y": {
@@ -9480,7 +8291,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:13.124Z",
+      "checkedAt": "2026-12-04T22:37:43.774Z",
       "httpStatus": 200,
       "visibleText": 7926,
       "a11y": {
@@ -9522,7 +8333,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:13.693Z",
+      "checkedAt": "2026-12-04T22:37:45.365Z",
       "httpStatus": 200,
       "visibleText": 2232,
       "a11y": {
@@ -9543,7 +8354,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:14.385Z",
+      "checkedAt": "2026-12-04T22:37:45.538Z",
       "httpStatus": 200,
       "visibleText": 1478,
       "a11y": {
@@ -9575,7 +8386,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:14.741Z",
+      "checkedAt": "2026-12-04T22:37:45.884Z",
       "httpStatus": 200,
       "visibleText": 3556,
       "a11y": {
@@ -9607,7 +8418,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:14.827Z",
+      "checkedAt": "2026-12-04T22:37:46.731Z",
       "httpStatus": 200,
       "visibleText": 1121,
       "a11y": {
@@ -9628,7 +8439,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:16.386Z",
+      "checkedAt": "2026-12-04T22:37:46.941Z",
       "httpStatus": 200,
       "visibleText": 1151,
       "a11y": {
@@ -9649,7 +8460,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:16.736Z",
+      "checkedAt": "2026-12-04T22:37:47.137Z",
       "httpStatus": 200,
       "visibleText": 1100,
       "a11y": {
@@ -9670,7 +8481,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:17.515Z",
+      "checkedAt": "2026-12-04T22:37:48.613Z",
       "httpStatus": 200,
       "visibleText": 1138,
       "a11y": {
@@ -9691,7 +8502,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:18.150Z",
+      "checkedAt": "2026-12-04T22:37:48.870Z",
       "httpStatus": 200,
       "visibleText": 1263,
       "a11y": {
@@ -9712,7 +8523,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:18.291Z",
+      "checkedAt": "2026-12-04T22:37:49.043Z",
       "httpStatus": 200,
       "visibleText": 1179,
       "a11y": {
@@ -9733,7 +8544,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:18.461Z",
+      "checkedAt": "2026-12-04T22:37:50.183Z",
       "httpStatus": 200,
       "visibleText": 1337,
       "a11y": {
@@ -9842,7 +8653,7 @@
         "https://www.openintro.org/book/os/",
         "https://openstax.org/books/introductory-statistics-2e/pages/7-1-the-central-limit-theorem-for-sample-means-averages"
       ],
-      "checkedAt": "2026-12-04T19:43:19.469Z",
+      "checkedAt": "2026-12-04T22:37:50.271Z",
       "httpStatus": 200,
       "visibleText": 13789,
       "a11y": {
@@ -9857,54 +8668,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 192 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit2",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:19.948Z",
-      "httpStatus": 200,
-      "visibleText": 192,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:50.519Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit2",
@@ -9912,52 +8685,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 2: Mis vacaciones preferidas · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit2",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:20.293Z",
-      "httpStatus": 200,
-      "visibleText": 930,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:50.967Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-practica_index.html-unit3",
@@ -9965,54 +8702,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 137 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit3",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:21.429Z",
-      "httpStatus": 200,
-      "visibleText": 137,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:51.439Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit3",
@@ -10020,52 +8719,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 3: Una receta para celebrar · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit3",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:21.688Z",
-      "httpStatus": 200,
-      "visibleText": 853,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:51.789Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-practica_index.html-unit4",
@@ -10073,54 +8736,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 126 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit4",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:21.765Z",
-      "httpStatus": 200,
-      "visibleText": 126,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:52.086Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit4",
@@ -10128,52 +8753,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 4: ¡Ayúdame con la fiesta! · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit4",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:23.446Z",
-      "httpStatus": 200,
-      "visibleText": 758,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:52.388Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-practica_index.html-unit5",
@@ -10181,54 +8770,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 142 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit5",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:23.652Z",
-      "httpStatus": 200,
-      "visibleText": 142,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:52.424Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit5",
@@ -10236,52 +8787,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 5: Mi rutina · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit5",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:24.290Z",
-      "httpStatus": 200,
-      "visibleText": 736,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:52.560Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-practica_index.html-unit6",
@@ -10289,54 +8804,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 176 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit6",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:24.591Z",
-      "httpStatus": 200,
-      "visibleText": 176,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:52.571Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit6",
@@ -10344,52 +8821,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 6: Un día en mi vida de estudiante · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit6",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:25.286Z",
-      "httpStatus": 200,
-      "visibleText": 796,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:53.242Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-practica_index.html-unit7",
@@ -10397,54 +8838,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 153 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit7",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:25.452Z",
-      "httpStatus": 200,
-      "visibleText": 153,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:53.362Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit7",
@@ -10452,52 +8855,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 7: Mi vida ahora · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit7",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:26.580Z",
-      "httpStatus": 200,
-      "visibleText": 888,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:53.580Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-practica_index.html-unit8",
@@ -10505,54 +8872,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 142 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit8",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:26.871Z",
-      "httpStatus": 200,
-      "visibleText": 142,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:53.799Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit8",
@@ -10560,52 +8889,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 8: Cuando yo era niño o niña · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit8",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:27.182Z",
-      "httpStatus": 200,
-      "visibleText": 1136,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:54.267Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-practica_index.html-unit9",
@@ -10613,54 +8906,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 162 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit9",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:27.565Z",
-      "httpStatus": 200,
-      "visibleText": 162,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:54.439Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit9",
@@ -10668,52 +8923,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 9: El fin de semana pasado · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit9",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:28.419Z",
-      "httpStatus": 200,
-      "visibleText": 899,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:54.473Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-practica_index.html-unit10",
@@ -10721,54 +8940,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 158 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit10",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:28.681Z",
-      "httpStatus": 200,
-      "visibleText": 158,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:54.794Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit10",
@@ -10776,52 +8957,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 10: De compras · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit10",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:29.952Z",
-      "httpStatus": 200,
-      "visibleText": 673,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:54.920Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-practica_index.html-unit11",
@@ -10829,54 +8974,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 162 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit11",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:30.202Z",
-      "httpStatus": 200,
-      "visibleText": 162,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:55.219Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit11",
@@ -10884,52 +8991,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 11: Un recuerdo especial, propuesta · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit11",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:30.365Z",
-      "httpStatus": 200,
-      "visibleText": 798,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:55.381Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-practica_index.html-unit12",
@@ -10937,54 +9008,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 156 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit12",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:30.652Z",
-      "httpStatus": 200,
-      "visibleText": 156,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:55.508Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit12",
@@ -10992,52 +9025,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 12: Un recuerdo especial, borrador · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit12",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:31.788Z",
-      "httpStatus": 200,
-      "visibleText": 889,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:55.709Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-practica_index.html-unit13",
@@ -11045,54 +9042,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Spanish II Practice",
-      "status": "WARN",
-      "fails": [],
-      "warns": [
-        "Page rendered only 136 characters of visible text (floor 300), but its own self-check passed."
+      "title": "spanish-ii_spnsh2-practica_index.html-unit13",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
       ],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all decks load",
-            "ok": true,
-            "detail": "13 decks"
-          },
-          {
-            "name": "every answer key grades correctly",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every question has its picture",
-            "ok": true,
-            "detail": "missing in units "
-          },
-          {
-            "name": "graded sets are complete and repeatable",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "receipt check code is stable",
-            "ok": true
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "warns": [],
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:32.043Z",
-      "httpStatus": 200,
-      "visibleText": 136,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:55.921Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit13",
@@ -11100,52 +9059,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 13: Repaso general · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit13",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:32.931Z",
-      "httpStatus": 200,
-      "visibleText": 896,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:56.289Z",
+      "httpStatus": 503
     },
     {
       "id": "spanish-ii_spnsh2-tareas_index.html-unit14",
@@ -11153,52 +9076,16 @@
       "courses": [
         "SPNSH II"
       ],
-      "title": "Unit 14: Un recuerdo especial · Spanish II",
-      "status": "OK",
-      "fails": [],
+      "title": "spanish-ii_spnsh2-tareas_index.html-unit14",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 503)."
+      ],
       "warns": [],
-      "selfCheck": {
-        "ok": true,
-        "checks": [
-          {
-            "name": "all assignment configs load",
-            "ok": true,
-            "detail": "2,3,4,5,6,7,8,9,10,11,12,13,14"
-          },
-          {
-            "name": "every Parte with sentences has a graded deck",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "every graded sentence has its picture",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "PDF library loaded",
-            "ok": true
-          },
-          {
-            "name": "this assignment builds its PDF",
-            "ok": true,
-            "detail": ""
-          },
-          {
-            "name": "page rendered",
-            "ok": true
-          }
-        ]
-      },
+      "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:33.429Z",
-      "httpStatus": 200,
-      "visibleText": 942,
-      "a11y": {
-        "serious": 0,
-        "other": 0,
-        "violations": []
-      }
+      "checkedAt": "2026-12-04T22:37:56.382Z",
+      "httpStatus": 503
     },
     {
       "id": "bond-desk",
@@ -11212,7 +9099,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:33.649Z",
+      "checkedAt": "2026-12-04T22:37:56.538Z",
       "httpStatus": 200,
       "visibleText": 1084,
       "a11y": {
@@ -11233,7 +9120,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:33.844Z",
+      "checkedAt": "2026-12-04T22:37:56.826Z",
       "httpStatus": 200,
       "visibleText": 1624,
       "a11y": {
@@ -11254,7 +9141,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2026-12-04T19:43:34.834Z",
+      "checkedAt": "2026-12-04T22:37:56.862Z",
       "httpStatus": 200,
       "visibleText": 4989,
       "a11y": {
@@ -11336,7 +9223,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/Tangents_Rates.aspx",
         "https://openstax.org/books/calculus-volume-1/pages/2-1-a-preview-of-calculus"
       ],
-      "checkedAt": "2026-12-04T19:43:35.168Z",
+      "checkedAt": "2026-12-04T22:37:57.191Z",
       "httpStatus": 200,
       "visibleText": 9235,
       "a11y": {
@@ -11383,7 +9270,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:43:35.748Z",
+      "checkedAt": "2026-12-04T22:37:57.369Z",
       "httpStatus": 200,
       "visibleText": 1154,
       "a11y": {
@@ -11430,7 +9317,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:43:36.568Z",
+      "checkedAt": "2026-12-04T22:37:57.767Z",
       "httpStatus": 200,
       "visibleText": 813,
       "a11y": {
@@ -11477,7 +9364,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:43:36.675Z",
+      "checkedAt": "2026-12-04T22:37:59.570Z",
       "httpStatus": 200,
       "visibleText": 1270,
       "a11y": {
@@ -11524,7 +9411,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2026-12-04T19:43:36.697Z",
+      "checkedAt": "2026-12-04T22:37:59.972Z",
       "httpStatus": 200,
       "visibleText": 1221,
       "a11y": {
