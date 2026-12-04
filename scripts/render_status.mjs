@@ -42,6 +42,18 @@ const headline = summary.fail
     ? 'Everything is working. Some pages have minor notes.'
     : 'Everything is working.';
 
+// Accessibility is its own line, not part of Working/Broken: a page can work for most
+// students and still shut out one who uses a screen reader or keyboard.
+const themeNote = (v) => (v.themes.length === 1 ? ` (${v.themes[0]} theme only)` : '');
+const a11yLine = (r) => {
+  const a = r.a11y;
+  if (!a || a.error) return '';
+  const serious = a.violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
+  if (!serious.length) return '';
+  return `<p class="a11y-head">Accessibility: ${serious.length} serious problem${serious.length === 1 ? '' : 's'} (WCAG 2.1 AA)</p>
+        <ul class="detail a11y">${serious.map((v) => `<li>${esc(v.help)}, ${v.nodes} place${v.nodes === 1 ? '' : 's'}${themeNote(v)}</li>`).join('')}</ul>`;
+};
+
 const card = (r) => `
       <li class="page ${r.status.toLowerCase()}">
         <div class="page-head">
@@ -51,6 +63,7 @@ const card = (r) => `
         </div>
         ${r.fails.length ? `<ul class="detail bad">${r.fails.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
         ${r.warns.length ? `<ul class="detail meh">${r.warns.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}
+        ${a11yLine(r)}
       </li>`;
 
 const html = `<!doctype html>
@@ -61,7 +74,7 @@ const html = `<!doctype html>
 <style>
   :root{color-scheme:light dark;
     --bg:#faf9f7; --card:#fff; --ink:#1b1a18; --muted:#6b6862; --line:#e5e1da;
-    --ok:#3f8f5f; --warn:#b07d1a; --bad:#c0392b; --accent:#2c3e6b;}
+    --ok:#387f54; --warn:#956a16; --bad:#c0392b; --accent:#2c3e6b;}
   @media (prefers-color-scheme:dark){:root{
     --bg:#16161a; --card:#1f1f25; --ink:#eceaf0; --muted:#a09daa; --line:#32323c;
     --ok:#6fc48c; --warn:#e0ad4a; --bad:#ef7566; --accent:#9db2e8;}}
@@ -91,6 +104,8 @@ const html = `<!doctype html>
   .ok .badge{color:var(--ok)} .warn .badge{color:var(--warn)} .fail .badge{color:var(--bad)}
   .detail{margin:.55rem 0 0;padding-left:1.15rem;font-size:.87rem;line-height:1.45}
   .detail.bad{color:var(--bad)} .detail.meh{color:var(--muted)}
+  .a11y-head{margin:.6rem 0 0;font-size:.87rem;font-weight:600;color:var(--warn)}
+  .detail.a11y{margin-top:.2rem;color:var(--muted)}
   footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);
     color:var(--muted);font-size:.85rem}
 </style></head><body><div class="wrap">
@@ -105,6 +120,7 @@ const html = `<!doctype html>
     <li><b>${summary.warn}</b> with notes</li>
     <li><b>${summary.fail}</b> broken</li>
     <li><b>${summary.total}</b> pages total</li>
+    ${summary.a11ySerious !== undefined ? `<li><b>${summary.a11ySerious}</b> with serious accessibility problems</li>` : ''}
   </ul>
   <p class="what"><strong>Instructors:</strong> you do not need to check anything on this page yourself.
   If a page below is marked <strong>Broken</strong>, or if a page looks wrong to you while teaching,

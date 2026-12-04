@@ -83,6 +83,20 @@ and mostly not the course's fault, and a board that goes red every week gets ign
 
 ---
 
+## 🟡 ACCESSIBILITY: a page works but fails WCAG 2.1 AA
+
+Every page is also scanned with axe-core (the same rules as the 2026-11-19 spring scan), in
+light and dark, and each page's serious and critical problems are listed under its card
+(`results.json`: `a11y`). This never marks a page Broken or fails the run: a page can work for
+most students and still shut out one using a screen reader or keyboard, and the fix belongs to
+whoever owns the page. To fix one, open the page's repo, run the same scan locally (the
+Workbench's `scripts/a11y/page_scan.mjs`, or `node scripts/check.mjs --only <slug> --no-links`
+here), fix, rescan, push. The usual problems: low-contrast text (darken or lighten the one
+color, keep its hue), missing `lang` on `<html>`, unlabeled controls, and an SVG with
+`role="img"` wrapping focusable children (make it `role="group"` with a label).
+
+---
+
 ## Orientation, if you are new to this repo
 
 - **What this is and what it checks:** [`README.md`](README.md)

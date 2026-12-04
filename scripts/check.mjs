@@ -13,6 +13,13 @@
  */
 import { chromium } from 'playwright';
 import { readFileSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+
+// axe-core, the same scanner and rule set as the 2026-11-19 spring accessibility scan, so the
+// weekly numbers line up with Laura's sheet. Rize is obligated to WCAG 2.1 AA; the 2.2 AA rules
+// are included because the Workbench builds to 2.2.
+const AXE = readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf8');
+const AXE_TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
 
 const arg = (name, dflt) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -176,6 +183,12 @@ async function checkPage(browser, entry) {
         [...new Set([...document.querySelectorAll('a[href^="http"]')]
           .map((a) => a.href).filter((h) => !h.startsWith(o)))], origin);
     }
+
+    // --- 7. Accessibility (WCAG 2.1 AA, axe-core) --------------------------
+    // Scanned in light and dark, since our pages follow the student's system theme.
+    // Reported on its own line, never as Broken: a page can work and still fail a student
+    // who uses a screen reader, and the two need different people to fix them.
+    result.a11y = await scanA11y(page);
   } catch (e) {
     result.fails.push(`Check could not complete: ${String(e).slice(0, 300)}`);
   } finally {
@@ -184,6 +197,31 @@ async function checkPage(browser, entry) {
 
   result.status = result.fails.length ? 'FAIL' : result.warns.length ? 'WARN' : 'OK';
   return result;
+}
+
+async function scanA11y(page) {
+  try {
+    await page.addScriptTag({ content: AXE });
+    const byRule = new Map();
+    for (const scheme of ['light', 'dark']) {
+      await page.emulateMedia({ colorScheme: scheme });
+      await page.waitForTimeout(300);
+      const vs = await page.evaluate(async (tags) => {
+        const r = await window.axe.run(document, { runOnly: { type: 'tag', values: tags }, resultTypes: ['violations'] });
+        return r.violations.map((v) => ({ id: v.id, impact: v.impact, help: v.help, nodes: v.nodes.length }));
+      }, AXE_TAGS);
+      for (const v of vs) {
+        const prev = byRule.get(v.id);
+        if (prev) { prev.nodes = Math.max(prev.nodes, v.nodes); prev.themes.push(scheme); }
+        else byRule.set(v.id, { ...v, themes: [scheme] });
+      }
+    }
+    const violations = [...byRule.values()];
+    const serious = violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
+    return { serious: serious.length, other: violations.length - serious.length, violations };
+  } catch (e) {
+    return { error: String(e).slice(0, 200) };
+  }
 }
 
 /** HEAD, falling back to GET. Distinguishes dead from merely bot-hostile. */
@@ -279,7 +317,10 @@ const summary = {
   warn: results.filter((r) => r.status === 'WARN').length,
   ok: results.filter((r) => r.status === 'OK').length,
   deadLinks: linkReport.length,
+  a11ySerious: results.filter((r) => r.a11y?.serious > 0).length,
+  a11yUnscanned: results.filter((r) => !r.a11y || r.a11y.error).length,
 };
 writeFileSync(OUT, JSON.stringify({ summary, results }, null, 2));
 console.log(`\n${summary.ok} OK  ${summary.warn} WARN  ${summary.fail} FAIL  (${summary.deadLinks} dead outbound links)`);
+console.log(`Accessibility: ${summary.a11ySerious} page(s) with serious problems, ${summary.a11yUnscanned} not scanned`);
 process.exit(summary.fail > 0 ? 1 : 0);
