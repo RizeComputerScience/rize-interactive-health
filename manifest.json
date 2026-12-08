@@ -1384,42 +1384,6 @@
       }
     },
     {
-      "id": "chem-ii-unit2",
-      "url": "https://chem-ii-unit2.netlify.app/",
-      "courses": [
-        "CHEMY II"
-      ],
-      "owner": "netlify:chem-ii-unit2",
-      "source": "psyque:blueprint",
-      "expect": {
-        "minVisibleText": 300
-      }
-    },
-    {
-      "id": "chem-ii-unit3",
-      "url": "https://chem-ii-unit3.netlify.app/",
-      "courses": [
-        "CHEMY II"
-      ],
-      "owner": "netlify:chem-ii-unit3",
-      "source": "psyque:blueprint",
-      "expect": {
-        "minVisibleText": 300
-      }
-    },
-    {
-      "id": "chem-ii-unit4",
-      "url": "https://chem-ii-unit4.netlify.app/",
-      "courses": [
-        "CHEMY II"
-      ],
-      "owner": "netlify:chem-ii-unit4",
-      "source": "psyque:blueprint",
-      "expect": {
-        "minVisibleText": 300
-      }
-    },
-    {
       "id": "calc1-practice-unit-01",
       "url": "https://rizecomputerscience.github.io/calc1-practice-unit-01/",
       "courses": [
@@ -3085,6 +3049,39 @@
         "minVisibleText": 300,
         "selfCheck": true
       }
+    },
+    {
+      "id": "chem-ii-unit2",
+      "url": "https://chem-ii-unit2.netlify.app/",
+      "courses": [],
+      "owner": "netlify:chem-ii-unit2",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      },
+      "retired": true
+    },
+    {
+      "id": "chem-ii-unit3",
+      "url": "https://chem-ii-unit3.netlify.app/",
+      "courses": [],
+      "owner": "netlify:chem-ii-unit3",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      },
+      "retired": true
+    },
+    {
+      "id": "chem-ii-unit4",
+      "url": "https://chem-ii-unit4.netlify.app/",
+      "courses": [],
+      "owner": "netlify:chem-ii-unit4",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      },
+      "retired": true
     }
   ]
 }
