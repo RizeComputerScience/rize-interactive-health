@@ -3050,17 +3050,6 @@
         "minVisibleText": 300,
         "selfCheck": true
       }
-    },
-    {
-      "id": "englh-i_from-topic-to-claim",
-      "url": "https://englh-i.netlify.app/from-topic-to-claim/",
-      "courses": [],
-      "owner": "netlify:englh-i",
-      "source": "psyque:blueprint",
-      "expect": {
-        "minVisibleText": 300
-      },
-      "retired": true
     }
   ]
 }
