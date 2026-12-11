@@ -45,6 +45,7 @@ will be when the term starts.
 | `JavaScript error on load: q.choices.forEach is not a function` | Generated question data stored `choices` as an object keyed A-E; the renderer needs an array. The renderer was byte-identical to a working sibling exam, so the fix was the data, not the code. |
 | `JavaScript error on load: Cannot set properties of undefined (setting 'item-N')` | Per-item values assigned by inline `<script>` blocks in the body, which run long before the main script initialised the map. Every numeric question lost its expected answer, and the grader's null branch styled *every* answer green. Fixed by initialising the map in `<head>`. |
 | `Page rendered only N characters of visible text` | The page loaded but its content never mounted. Usually an exception earlier in the same script. |
+| (fixed 2026-12-11) Healthy games and step-by-step pages failing as "only N characters" | They open on a start screen or draw on a canvas. A short page with two or more visible controls, or a painted canvas, and no JavaScript error now counts as mounted and shows as a warning. |
 | `Page did not load (HTTP 404)` | Either the page moved and Sanity still points at the old URL, or a manifest entry is stale. Check which side is wrong before editing either. |
 
 **Shape bugs in generated content are the pattern.** When a build script emits the data a

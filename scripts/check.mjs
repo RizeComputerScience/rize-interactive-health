@@ -152,6 +152,34 @@ async function checkPage(browser, entry) {
       result.warns.push(`Page rendered only ${visibleText} characters of visible text (floor ${floor}), but its own self-check passed.`);
       thin = null;
     }
+    // A game or step-by-step page can open on a start screen with little text. If it
+    // shows at least two working controls (buttons, tabs, inputs) and threw no
+    // JavaScript error, it mounted: warn so the board still shows it, but do not
+    // fail the run. A page that crashed on load still fails below in section 4.
+    if (thin && !pageErrors.length) {
+      const controls = await page.evaluate(() =>
+        [...document.querySelectorAll('button, [role="button"], [role="tab"], input, select, textarea')]
+          .filter((e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && !e.disabled; })
+          .length).catch(() => 0);
+      // A canvas game draws its own text and buttons: count a large canvas with a
+      // painted (not single-colour) picture as mounted too.
+      const painted = await page.evaluate(() => [...document.querySelectorAll('canvas')].some((c) => {
+        const r = c.getBoundingClientRect();
+        if (r.width * r.height < 0.2 * innerWidth * innerHeight) return false;
+        const off = document.createElement('canvas'); off.width = 64; off.height = 36;
+        const g = off.getContext('2d'); g.drawImage(c, 0, 0, 64, 36);
+        const d = g.getImageData(0, 0, 64, 36).data; const seen = new Set();
+        for (let i = 0; i < d.length; i += 4) seen.add(`${d[i] >> 4},${d[i + 1] >> 4},${d[i + 2] >> 4}`);
+        return seen.size >= 8;
+      })).catch(() => false);
+      if (painted) {
+        result.warns.push(`Page has no text outside its canvas (${visibleText} characters), but the canvas is painted and no error was thrown, so it mounted.`);
+        thin = null;
+      } else if (controls >= 2) {
+        result.warns.push(`Page rendered only ${visibleText} characters of visible text (floor ${floor}), but it shows ${controls} controls and threw no error, so it mounted (likely a start screen).`);
+        thin = null;
+      }
+    }
     if (thin) result.fails.push(thin);
     if (sc === null && entry.expect?.selfCheck === true) {
       result.fails.push('Page is declared as self-checking but exposes no window.__selfCheck().');
