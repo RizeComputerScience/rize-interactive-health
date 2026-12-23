@@ -3866,6 +3866,110 @@
         "minVisibleText": 300,
         "selfCheck": true
       }
+    },
+    {
+      "id": "econm-x-surprise-me",
+      "url": "https://rizecomputerscience.github.io/econm-x-surprise-me/",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "manual",
+      "expect": {
+        "minVisibleText": 0,
+        "selfCheck": true
+      }
+    },
+    {
+      "id": "econm-x-before-dawn",
+      "url": "https://rizecomputerscience.github.io/econm-x-before-dawn/",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "manual",
+      "expect": {
+        "minVisibleText": 0,
+        "selfCheck": true
+      }
+    },
+    {
+      "id": "econm-x-tea-valley",
+      "url": "https://rizecomputerscience.github.io/econm-x-tea-valley/",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "manual",
+      "expect": {
+        "minVisibleText": 0,
+        "selfCheck": true
+      }
+    },
+    {
+      "id": "econm-x-math-refresher-1",
+      "url": "https://rizecomputerscience.github.io/econm-x-math-refreshers/#line",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "manual",
+      "expect": {
+        "minVisibleText": 300,
+        "selfCheck": true
+      }
+    },
+    {
+      "id": "econm-x-math-refresher-2",
+      "url": "https://rizecomputerscience.github.io/econm-x-math-refreshers/#slope",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "manual",
+      "expect": {
+        "minVisibleText": 300,
+        "selfCheck": true
+      }
+    },
+    {
+      "id": "econm-x-math-refresher-3",
+      "url": "https://rizecomputerscience.github.io/econm-x-math-refreshers/#cross",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "manual",
+      "expect": {
+        "minVisibleText": 300,
+        "selfCheck": true
+      }
+    },
+    {
+      "id": "econm-x-math-refresher-4",
+      "url": "https://rizecomputerscience.github.io/econm-x-math-refreshers/#area",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "manual",
+      "expect": {
+        "minVisibleText": 300,
+        "selfCheck": true
+      }
+    },
+    {
+      "id": "econm-x-math-refresher-5",
+      "url": "https://rizecomputerscience.github.io/econm-x-math-refreshers/#elastic",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "manual",
+      "expect": {
+        "minVisibleText": 300,
+        "selfCheck": true
+      }
     }
   ]
 }
