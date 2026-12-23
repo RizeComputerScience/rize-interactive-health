@@ -1989,6 +1989,18 @@
       }
     },
     {
+      "id": "gdm-i_assemble-your-party",
+      "url": "https://gdm-i.netlify.app/assemble-your-party/",
+      "courses": [
+        "GDM I"
+      ],
+      "owner": "netlify:gdm-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
       "id": "gdm-i_mda-sorter",
       "url": "https://gdm-i.netlify.app/mda-sorter/",
       "courses": [
@@ -2687,6 +2699,31 @@
       }
     },
     {
+      "id": "econm-x-math-refreshers",
+      "url": "https://rizecomputerscience.github.io/econm-x-math-refreshers/",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
+      "id": "econm-x-surprise-me",
+      "url": "https://rizecomputerscience.github.io/econm-x-surprise-me/",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 0,
+        "selfCheck": true
+      }
+    },
+    {
       "id": "englh-i_reading-the-situation",
       "url": "https://englh-i.netlify.app/reading-the-situation/",
       "courses": [
@@ -3214,8 +3251,32 @@
       }
     },
     {
-      "id": "gdm-i_assemble-your-party",
-      "url": "https://gdm-i.netlify.app/assemble-your-party/",
+      "id": "gdm-i_star-run",
+      "url": "https://gdm-i.netlify.app/star-run/",
+      "courses": [
+        "GDM I"
+      ],
+      "owner": "netlify:gdm-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
+      "id": "gdm-i_tune-it",
+      "url": "https://gdm-i.netlify.app/tune-it/",
+      "courses": [
+        "GDM I"
+      ],
+      "owner": "netlify:gdm-i",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 300
+      }
+    },
+    {
+      "id": "gdm-i_level-sketcher",
+      "url": "https://gdm-i.netlify.app/level-sketcher/",
       "courses": [
         "GDM I"
       ],
@@ -3864,19 +3925,6 @@
       "source": "manual",
       "expect": {
         "minVisibleText": 300,
-        "selfCheck": true
-      }
-    },
-    {
-      "id": "econm-x-surprise-me",
-      "url": "https://rizecomputerscience.github.io/econm-x-surprise-me/",
-      "courses": [
-        "ECONM X"
-      ],
-      "owner": "RizeComputerScience",
-      "source": "manual",
-      "expect": {
-        "minVisibleText": 0,
         "selfCheck": true
       }
     },
