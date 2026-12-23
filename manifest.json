@@ -2707,7 +2707,8 @@
       "owner": "RizeComputerScience",
       "source": "psyque:blueprint",
       "expect": {
-        "minVisibleText": 300
+        "minVisibleText": 300,
+        "selfCheck": true
       }
     },
     {
