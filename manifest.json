@@ -3956,6 +3956,19 @@
       }
     },
     {
+      "id": "econm-x-house-rules",
+      "url": "https://rizecomputerscience.github.io/econm-x-house-rules/",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "manual",
+      "expect": {
+        "minVisibleText": 0,
+        "selfCheck": true
+      }
+    },
+    {
       "id": "econm-x-math-refresher-1",
       "url": "https://rizecomputerscience.github.io/econm-x-math-refreshers/#line",
       "courses": [
