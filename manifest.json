@@ -2725,6 +2725,32 @@
       }
     },
     {
+      "id": "econm-x-before-dawn",
+      "url": "https://rizecomputerscience.github.io/econm-x-before-dawn/",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 0,
+        "selfCheck": true
+      }
+    },
+    {
+      "id": "econm-x-tea-valley",
+      "url": "https://rizecomputerscience.github.io/econm-x-tea-valley/",
+      "courses": [
+        "ECONM X"
+      ],
+      "owner": "RizeComputerScience",
+      "source": "psyque:blueprint",
+      "expect": {
+        "minVisibleText": 0,
+        "selfCheck": true
+      }
+    },
+    {
       "id": "englh-i_reading-the-situation",
       "url": "https://englh-i.netlify.app/reading-the-situation/",
       "courses": [
@@ -3926,32 +3952,6 @@
       "source": "manual",
       "expect": {
         "minVisibleText": 300,
-        "selfCheck": true
-      }
-    },
-    {
-      "id": "econm-x-before-dawn",
-      "url": "https://rizecomputerscience.github.io/econm-x-before-dawn/",
-      "courses": [
-        "ECONM X"
-      ],
-      "owner": "RizeComputerScience",
-      "source": "manual",
-      "expect": {
-        "minVisibleText": 0,
-        "selfCheck": true
-      }
-    },
-    {
-      "id": "econm-x-tea-valley",
-      "url": "https://rizecomputerscience.github.io/econm-x-tea-valley/",
-      "courses": [
-        "ECONM X"
-      ],
-      "owner": "RizeComputerScience",
-      "source": "manual",
-      "expect": {
-        "minVisibleText": 0,
         "selfCheck": true
       }
     },
