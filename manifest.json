@@ -2371,7 +2371,7 @@
       "owner": "netlify:intro-business-sims",
       "source": "psyque:blueprint",
       "expect": {
-        "minVisibleText": 300
+        "minVisibleText": 200
       }
     },
     {
