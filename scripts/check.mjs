@@ -299,7 +299,9 @@ console.log(`Checking ${pages.length} page(s) with concurrency ${CONCURRENCY}...
 // GitHub's ubuntu runners ship Chrome; fall back to the bundled build if missing.
 async function launch() {
   try {
-    return await chromium.launch({ channel: 'chrome' });
+    // The runner has no GPU, and Chrome no longer falls back to software WebGL by itself, so 3D pages
+    // that work for students failed here with "Error creating WebGL context" (2026-12-28).
+    return await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] });
   } catch (e) {
     console.warn('Google Chrome unavailable, using bundled Chromium (H.264 video will not play).');
     return await chromium.launch();
