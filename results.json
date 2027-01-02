@@ -1,13 +1,13 @@
 {
   "summary": {
-    "generated": "2027-01-01T18:52:49.251Z",
-    "total": 336,
-    "fail": 7,
-    "warn": 75,
-    "ok": 254,
-    "deadLinks": 7,
-    "a11ySerious": 24,
-    "a11yUnscanned": 7
+    "generated": "2027-01-02T17:25:58.265Z",
+    "total": 339,
+    "fail": 10,
+    "warn": 74,
+    "ok": 255,
+    "deadLinks": 5,
+    "a11ySerious": 26,
+    "a11yUnscanned": 10
   },
   "results": [
     {
@@ -22,7 +22,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:02.983Z",
+      "checkedAt": "2027-01-02T17:19:53.372Z",
       "httpStatus": 200,
       "visibleText": 1327,
       "a11y": {
@@ -48,7 +48,7 @@
         "https://www.investopedia.com/terms/1/10-k.asp",
         "https://www.khanacademy.org/economics-finance-domain/core-finance/accounting-and-financial-stateme"
       ],
-      "checkedAt": "2027-01-01T18:48:02.983Z",
+      "checkedAt": "2027-01-02T17:19:53.372Z",
       "httpStatus": 200,
       "visibleText": 6664,
       "a11y": {
@@ -69,7 +69,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:02.983Z",
+      "checkedAt": "2027-01-02T17:19:53.372Z",
       "httpStatus": 200,
       "visibleText": 2603,
       "a11y": {
@@ -92,7 +92,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:02.983Z",
+      "checkedAt": "2027-01-02T17:19:53.372Z",
       "httpStatus": 200,
       "visibleText": 14866,
       "a11y": {
@@ -115,7 +115,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:02.983Z",
+      "checkedAt": "2027-01-02T17:19:53.372Z",
       "httpStatus": 200,
       "visibleText": 13697,
       "a11y": {
@@ -136,7 +136,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:02.983Z",
+      "checkedAt": "2027-01-02T17:19:53.372Z",
       "httpStatus": 200,
       "visibleText": 5716,
       "a11y": {
@@ -169,7 +169,7 @@
         "https://www.youtube.com/watch?v=9jLlOPqHxLs",
         "https://www.youtube.com/watch?v=GMNcJ0pXAY8"
       ],
-      "checkedAt": "2027-01-01T18:48:07.569Z",
+      "checkedAt": "2027-01-02T17:19:58.137Z",
       "httpStatus": 200,
       "visibleText": 14979,
       "a11y": {
@@ -190,7 +190,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:07.677Z",
+      "checkedAt": "2027-01-02T17:19:58.227Z",
       "httpStatus": 200,
       "visibleText": 1367,
       "a11y": {
@@ -211,7 +211,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:08.369Z",
+      "checkedAt": "2027-01-02T17:19:58.911Z",
       "httpStatus": 200,
       "visibleText": 2073,
       "a11y": {
@@ -232,7 +232,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:08.816Z",
+      "checkedAt": "2027-01-02T17:19:59.313Z",
       "httpStatus": 200,
       "visibleText": 2464,
       "a11y": {
@@ -253,7 +253,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:10.793Z",
+      "checkedAt": "2027-01-02T17:20:01.601Z",
       "httpStatus": 200,
       "visibleText": 1397,
       "a11y": {
@@ -274,7 +274,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:11.548Z",
+      "checkedAt": "2027-01-02T17:20:02.557Z",
       "httpStatus": 200,
       "visibleText": 2535,
       "a11y": {
@@ -302,7 +302,7 @@
         "https://www.conference-board.org/press/job-satisfaction-2024",
         "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
       ],
-      "checkedAt": "2027-01-01T18:48:12.012Z",
+      "checkedAt": "2027-01-02T17:20:02.954Z",
       "httpStatus": 200,
       "visibleText": 2851,
       "a11y": {
@@ -348,7 +348,7 @@
         "https://makerdao.com/en/whitepaper/",
         "https://daistats.com/"
       ],
-      "checkedAt": "2027-01-01T18:48:12.525Z",
+      "checkedAt": "2027-01-02T17:20:03.336Z",
       "httpStatus": 200,
       "visibleText": 6946,
       "a11y": {
@@ -369,7 +369,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:12.620Z",
+      "checkedAt": "2027-01-02T17:20:03.352Z",
       "httpStatus": 200,
       "visibleText": 4540,
       "a11y": {
@@ -394,7 +394,7 @@
         "https://corporatefinanceinstitute.com/resources/accounting/statement-of-cash-flows/",
         "https://www.investopedia.com/investing/what-is-a-cash-flow-statement/"
       ],
-      "checkedAt": "2027-01-01T18:48:13.110Z",
+      "checkedAt": "2027-01-02T17:20:04.645Z",
       "httpStatus": 200,
       "visibleText": 14897,
       "a11y": {
@@ -415,7 +415,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:13.949Z",
+      "checkedAt": "2027-01-02T17:20:05.003Z",
       "httpStatus": 200,
       "visibleText": 18199,
       "a11y": {
@@ -436,7 +436,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:14.621Z",
+      "checkedAt": "2027-01-02T17:20:06.107Z",
       "httpStatus": 200,
       "visibleText": 2688,
       "a11y": {
@@ -457,7 +457,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:15.075Z",
+      "checkedAt": "2027-01-02T17:20:06.414Z",
       "httpStatus": 200,
       "visibleText": 5251,
       "a11y": {
@@ -478,7 +478,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:15.378Z",
+      "checkedAt": "2027-01-02T17:20:06.463Z",
       "httpStatus": 200,
       "visibleText": 1350,
       "a11y": {
@@ -499,7 +499,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:15.986Z",
+      "checkedAt": "2027-01-02T17:20:07.669Z",
       "httpStatus": 200,
       "visibleText": 6493,
       "a11y": {
@@ -520,7 +520,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:16.270Z",
+      "checkedAt": "2027-01-02T17:20:08.036Z",
       "httpStatus": 200,
       "visibleText": 9222,
       "a11y": {
@@ -541,9 +541,9 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:16.913Z",
+      "checkedAt": "2027-01-02T17:20:09.188Z",
       "httpStatus": 200,
-      "visibleText": 1237,
+      "visibleText": 1613,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -574,7 +574,7 @@
         "https://www.piie.com/blogs/realtime-economics/2026/china-gives-state-backed-digital-cash-us-and-europe-should-take-note",
         "https://www.bis.org/publ/bppdf/bispap159.htm"
       ],
-      "checkedAt": "2027-01-01T18:48:17.626Z",
+      "checkedAt": "2027-01-02T17:20:09.295Z",
       "httpStatus": 200,
       "visibleText": 14202,
       "a11y": {
@@ -595,7 +595,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:17.665Z",
+      "checkedAt": "2027-01-02T17:20:09.618Z",
       "httpStatus": 200,
       "visibleText": 1408,
       "a11y": {
@@ -620,7 +620,7 @@
         "https://actuary.org/article/unmasking-hidden-bias/",
         "https://fortune.com/2021/05/26/lemonade-insurance-ai-face-scanning-fraud/"
       ],
-      "checkedAt": "2027-01-01T18:48:18.316Z",
+      "checkedAt": "2027-01-02T17:20:09.946Z",
       "httpStatus": 200,
       "visibleText": 19366,
       "a11y": {
@@ -644,7 +644,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:19.250Z",
+      "checkedAt": "2027-01-02T17:20:11.124Z",
       "httpStatus": 200,
       "visibleText": 3420,
       "a11y": {
@@ -679,7 +679,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:19.418Z",
+      "checkedAt": "2027-01-02T17:20:11.303Z",
       "httpStatus": 200,
       "visibleText": 10800,
       "a11y": {
@@ -700,7 +700,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:19.839Z",
+      "checkedAt": "2027-01-02T17:20:12.390Z",
       "httpStatus": 200,
       "visibleText": 1445,
       "a11y": {
@@ -721,9 +721,9 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:20.774Z",
+      "checkedAt": "2027-01-02T17:20:12.786Z",
       "httpStatus": 200,
-      "visibleText": 1200,
+      "visibleText": 1334,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -757,7 +757,7 @@
         "https://www.youtube.com/watch?v=uPRQnQxsL3E",
         "https://www.youtube.com/watch?v=5X5v7vRYQjc"
       ],
-      "checkedAt": "2027-01-01T18:48:21.206Z",
+      "checkedAt": "2027-01-02T17:20:12.834Z",
       "httpStatus": 200,
       "visibleText": 16450,
       "a11y": {
@@ -782,7 +782,7 @@
         "https://www.investopedia.com/terms/y/year-over-year.asp",
         "https://support.microsoft.com/en-us/office/create-a-chart-from-start-to-finish-0baf399e-dd61-4e18-8a73-b3fd5d5680c2"
       ],
-      "checkedAt": "2027-01-01T18:48:21.311Z",
+      "checkedAt": "2027-01-02T17:20:13.168Z",
       "httpStatus": 200,
       "visibleText": 5744,
       "a11y": {
@@ -807,7 +807,7 @@
         "https://www.berkshirehathaway.com/reports.html",
         "https://www.sec.gov/cgi-bin/browse-edgar?company=berkshire+hathaway&CIK=&type=10-K&dateb=&owner=include&count=40&search_text=&action=getcompany"
       ],
-      "checkedAt": "2027-01-01T18:48:22.290Z",
+      "checkedAt": "2027-01-02T17:20:14.697Z",
       "httpStatus": 200,
       "visibleText": 3893,
       "a11y": {
@@ -828,7 +828,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:22.823Z",
+      "checkedAt": "2027-01-02T17:20:15.324Z",
       "httpStatus": 200,
       "visibleText": 1431,
       "a11y": {
@@ -849,7 +849,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:23.659Z",
+      "checkedAt": "2027-01-02T17:20:16.178Z",
       "httpStatus": 200,
       "visibleText": 4134,
       "a11y": {
@@ -891,7 +891,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:23.930Z",
+      "checkedAt": "2027-01-02T17:20:16.241Z",
       "httpStatus": 200,
       "visibleText": 1360,
       "a11y": {
@@ -926,7 +926,7 @@
         "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/",
         "https://ethereum.org/developers/docs/standards/tokens/erc-20/"
       ],
-      "checkedAt": "2027-01-01T18:48:24.927Z",
+      "checkedAt": "2027-01-02T17:20:17.210Z",
       "httpStatus": 200,
       "visibleText": 12852,
       "a11y": {
@@ -951,7 +951,7 @@
         "https://www.investopedia.com/terms/b/balancesheet.asp",
         "https://corporatefinanceinstitute.com/resources/accounting/balance-sheet/"
       ],
-      "checkedAt": "2027-01-01T18:48:25.148Z",
+      "checkedAt": "2027-01-02T17:20:17.409Z",
       "httpStatus": 200,
       "visibleText": 7884,
       "a11y": {
@@ -975,7 +975,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:25.748Z",
+      "checkedAt": "2027-01-02T17:20:18.301Z",
       "httpStatus": 200,
       "visibleText": 17252,
       "a11y": {
@@ -996,7 +996,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:26.846Z",
+      "checkedAt": "2027-01-02T17:20:19.063Z",
       "httpStatus": 200,
       "visibleText": 1284,
       "a11y": {
@@ -1017,7 +1017,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:27.145Z",
+      "checkedAt": "2027-01-02T17:20:20.289Z",
       "httpStatus": 200,
       "visibleText": 1431,
       "a11y": {
@@ -1038,7 +1038,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:27.251Z",
+      "checkedAt": "2027-01-02T17:20:20.721Z",
       "httpStatus": 200,
       "visibleText": 6612,
       "a11y": {
@@ -1072,7 +1072,7 @@
       "links": [
         "https://support.microsoft.com/en-us/office/create-a-chart-from-start-to-finish-0baf399e-dd61-4e18-8a73-b3fd5d5680c2"
       ],
-      "checkedAt": "2027-01-01T18:48:28.079Z",
+      "checkedAt": "2027-01-02T17:20:20.888Z",
       "httpStatus": 200,
       "visibleText": 11265,
       "a11y": {
@@ -1093,7 +1093,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:28.358Z",
+      "checkedAt": "2027-01-02T17:20:21.113Z",
       "httpStatus": 200,
       "visibleText": 1367,
       "a11y": {
@@ -1117,7 +1117,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:29.573Z",
+      "checkedAt": "2027-01-02T17:20:22.288Z",
       "httpStatus": 200,
       "visibleText": 7125,
       "a11y": {
@@ -1138,7 +1138,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:29.692Z",
+      "checkedAt": "2027-01-02T17:20:23.022Z",
       "httpStatus": 200,
       "visibleText": 1358,
       "a11y": {
@@ -1163,7 +1163,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:29.995Z",
+      "checkedAt": "2027-01-02T17:20:23.159Z",
       "httpStatus": 200,
       "visibleText": 864,
       "a11y": {
@@ -1227,7 +1227,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:48:30.834Z",
+      "checkedAt": "2027-01-02T17:20:24.208Z",
       "httpStatus": 200,
       "visibleText": 6802,
       "a11y": {
@@ -1280,7 +1280,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:48:31.193Z",
+      "checkedAt": "2027-01-02T17:20:24.490Z",
       "httpStatus": 200,
       "visibleText": 7015,
       "a11y": {
@@ -1301,7 +1301,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:31.561Z",
+      "checkedAt": "2027-01-02T17:20:24.949Z",
       "httpStatus": 200,
       "visibleText": 3260,
       "a11y": {
@@ -1322,7 +1322,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:32.846Z",
+      "checkedAt": "2027-01-02T17:20:26.191Z",
       "httpStatus": 200,
       "visibleText": 6188,
       "a11y": {
@@ -1354,7 +1354,7 @@
         "https://etherscan.io/",
         "https://etherscan.io/gastracker"
       ],
-      "checkedAt": "2027-01-01T18:48:33.444Z",
+      "checkedAt": "2027-01-02T17:20:26.892Z",
       "httpStatus": 200,
       "visibleText": 14191,
       "a11y": {
@@ -1380,7 +1380,7 @@
       "links": [
         "https://agilealliance.org/resources/experience-reports/scrum-kanban-teams-journey/"
       ],
-      "checkedAt": "2027-01-01T18:48:34.839Z",
+      "checkedAt": "2027-01-02T17:20:28.118Z",
       "httpStatus": 200,
       "visibleText": 1533,
       "a11y": {
@@ -1422,9 +1422,9 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:35.680Z",
+      "checkedAt": "2027-01-02T17:20:29.199Z",
       "httpStatus": 200,
-      "visibleText": 842,
+      "visibleText": 847,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -1443,7 +1443,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:37.008Z",
+      "checkedAt": "2027-01-02T17:20:30.641Z",
       "httpStatus": 200,
       "visibleText": 942,
       "a11y": {
@@ -1464,7 +1464,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:37.517Z",
+      "checkedAt": "2027-01-02T17:20:31.239Z",
       "httpStatus": 200,
       "visibleText": 1618,
       "a11y": {
@@ -1494,7 +1494,7 @@
         "https://www.bis.org/about/bisih/topics/cbdc/mcbdc_bridge.htm",
         "https://www.atlanticcouncil.org/programs/geoeconomics-center/dollar-dominance-monitor/"
       ],
-      "checkedAt": "2027-01-01T18:48:38.270Z",
+      "checkedAt": "2027-01-02T17:20:31.772Z",
       "httpStatus": 200,
       "visibleText": 11768,
       "a11y": {
@@ -1515,7 +1515,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:39.043Z",
+      "checkedAt": "2027-01-02T17:20:32.689Z",
       "httpStatus": 200,
       "visibleText": 1331,
       "a11y": {
@@ -1536,7 +1536,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:40.190Z",
+      "checkedAt": "2027-01-02T17:20:33.794Z",
       "httpStatus": 200,
       "visibleText": 2278,
       "a11y": {
@@ -1560,7 +1560,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:40.785Z",
+      "checkedAt": "2027-01-02T17:20:34.201Z",
       "httpStatus": 200,
       "visibleText": 12063,
       "a11y": {
@@ -1585,7 +1585,7 @@
         "https://www.congress.gov/event/117th-congress/house-event/LC66883/text",
         "https://www.npr.org/2021/02/18/968829355/gamestop-hearing-today-roaring-kitty-along-with-ceos-to-appear-before-congress"
       ],
-      "checkedAt": "2027-01-01T18:48:41.640Z",
+      "checkedAt": "2027-01-02T17:20:35.010Z",
       "httpStatus": 200,
       "visibleText": 3515,
       "a11y": {
@@ -1614,7 +1614,7 @@
         "https://www.youtube.com/watch?v=-4yCXpv-drg",
         "https://www.youtube.com/watch?v=iotrTlRT3q0"
       ],
-      "checkedAt": "2027-01-01T18:48:42.095Z",
+      "checkedAt": "2027-01-02T17:20:36.049Z",
       "httpStatus": 200,
       "visibleText": 5795,
       "a11y": {
@@ -1641,7 +1641,7 @@
         "https://www.brookings.edu/articles/an-ai-fair-lending-policy-agenda-for-the-federal-financial-regulators/",
         "https://www.federalreserve.gov/econres/feds/files/2017056pap.pdf"
       ],
-      "checkedAt": "2027-01-01T18:48:43.103Z",
+      "checkedAt": "2027-01-02T17:20:36.761Z",
       "httpStatus": 200,
       "visibleText": 4390,
       "a11y": {
@@ -1662,7 +1662,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:44.760Z",
+      "checkedAt": "2027-01-02T17:20:38.442Z",
       "httpStatus": 200,
       "visibleText": 1356,
       "a11y": {
@@ -1719,7 +1719,7 @@
         "https://investors.toasttab.com/",
         "https://pos.toasttab.com/about"
       ],
-      "checkedAt": "2027-01-01T18:48:44.916Z",
+      "checkedAt": "2027-01-02T17:20:38.865Z",
       "httpStatus": 200,
       "visibleText": 2643,
       "a11y": {
@@ -1745,7 +1745,7 @@
         "https://www.britannica.com/money/profit-margin-types",
         "https://corporatefinanceinstitute.com/resources/accounting/profit-margin/"
       ],
-      "checkedAt": "2027-01-01T18:48:45.106Z",
+      "checkedAt": "2027-01-02T17:20:39.121Z",
       "httpStatus": 200,
       "visibleText": 8164,
       "a11y": {
@@ -1798,7 +1798,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:48:45.972Z",
+      "checkedAt": "2027-01-02T17:20:40.310Z",
       "httpStatus": 200,
       "visibleText": 8139,
       "a11y": {
@@ -1900,7 +1900,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/AvgFcnValue.aspx",
         "https://openstax.org/books/calculus-volume-1/pages/6-8-exponential-growth-and-decay"
       ],
-      "checkedAt": "2027-01-01T18:48:46.725Z",
+      "checkedAt": "2027-01-02T17:20:41.826Z",
       "httpStatus": 200,
       "visibleText": 5698,
       "a11y": {
@@ -2000,7 +2000,7 @@
         "https://tutorial.math.lamar.edu/Classes/DE/DirectionFields.aspx",
         "https://tutorial.math.lamar.edu/Classes/DE/EulersMethod.aspx"
       ],
-      "checkedAt": "2027-01-01T18:48:47.181Z",
+      "checkedAt": "2027-01-02T17:20:42.473Z",
       "httpStatus": 200,
       "visibleText": 3788,
       "a11y": {
@@ -2097,7 +2097,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:48:48.147Z",
+      "checkedAt": "2027-01-02T17:20:42.832Z",
       "httpStatus": 200,
       "visibleText": 5282,
       "a11y": {
@@ -2202,7 +2202,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:48:48.246Z",
+      "checkedAt": "2027-01-02T17:20:43.837Z",
       "httpStatus": 200,
       "visibleText": 4828,
       "a11y": {
@@ -2310,7 +2310,7 @@
         "https://www.youtube.com/watch?v=ToIXSwZ1pJU",
         "https://www.jirka.org/diffyqs/html/heateq_section.html"
       ],
-      "checkedAt": "2027-01-01T18:48:48.517Z",
+      "checkedAt": "2027-01-02T17:20:46.012Z",
       "httpStatus": 200,
       "visibleText": 6658,
       "a11y": {
@@ -2452,7 +2452,7 @@
         "https://www.jirka.org/diffyqs/html/sec_twodimaut.html",
         "https://www.jirka.org/diffyqs/html/eigenmethod_section.html"
       ],
-      "checkedAt": "2027-01-01T18:48:51.191Z",
+      "checkedAt": "2027-01-02T17:20:47.592Z",
       "httpStatus": 200,
       "visibleText": 5232,
       "a11y": {
@@ -2495,7 +2495,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/ChainRule.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/DiffExpLogFcns.aspx"
       ],
-      "checkedAt": "2027-01-01T18:48:51.247Z",
+      "checkedAt": "2027-01-02T17:20:48.019Z",
       "httpStatus": 200,
       "visibleText": 5380,
       "a11y": {
@@ -2596,7 +2596,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/ShapeofGraphPtII.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/MeanValueTheorem.aspx"
       ],
-      "checkedAt": "2027-01-01T18:48:53.127Z",
+      "checkedAt": "2027-01-02T17:20:48.820Z",
       "httpStatus": 200,
       "visibleText": 7452,
       "a11y": {
@@ -2651,7 +2651,7 @@
       "links": [
         "https://digital.gov/resources/how-write-research-plan"
       ],
-      "checkedAt": "2027-01-01T18:48:53.847Z",
+      "checkedAt": "2027-01-02T17:20:50.175Z",
       "httpStatus": 200,
       "visibleText": 1222,
       "a11y": {
@@ -2743,7 +2743,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDefiniteIntegral.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/AvgFcnValue.aspx"
       ],
-      "checkedAt": "2027-01-01T18:48:54.611Z",
+      "checkedAt": "2027-01-02T17:20:53.032Z",
       "httpStatus": 200,
       "visibleText": 4016,
       "a11y": {
@@ -2784,9 +2784,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:48:55.849Z",
+      "checkedAt": "2027-01-02T17:20:53.115Z",
       "httpStatus": 200,
-      "visibleText": 1003,
+      "visibleText": 1022,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -2871,7 +2871,7 @@
       "links": [
         "https://tutorial.math.lamar.edu/Classes/CalcI/Continuity.aspx"
       ],
-      "checkedAt": "2027-01-01T18:48:56.818Z",
+      "checkedAt": "2027-01-02T17:20:54.276Z",
       "httpStatus": 200,
       "visibleText": 3057,
       "a11y": {
@@ -2894,7 +2894,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:57.172Z",
+      "checkedAt": "2027-01-02T17:20:54.879Z",
       "httpStatus": 200,
       "visibleText": 1613,
       "a11y": {
@@ -2917,7 +2917,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:58.061Z",
+      "checkedAt": "2027-01-02T17:20:56.964Z",
       "httpStatus": 200,
       "visibleText": 1989,
       "a11y": {
@@ -2940,7 +2940,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:48:58.705Z",
+      "checkedAt": "2027-01-02T17:20:57.187Z",
       "httpStatus": 200,
       "visibleText": 3191,
       "a11y": {
@@ -2976,7 +2976,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:48:59.259Z",
+      "checkedAt": "2027-01-02T17:20:58.535Z",
       "httpStatus": 200,
       "visibleText": 2719,
       "a11y": {
@@ -3082,7 +3082,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/LinearApproximations.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/Differentials.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:00.745Z",
+      "checkedAt": "2027-01-02T17:20:58.816Z",
       "httpStatus": 200,
       "visibleText": 6161,
       "a11y": {
@@ -3105,7 +3105,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:01.077Z",
+      "checkedAt": "2027-01-02T17:20:59.227Z",
       "httpStatus": 200,
       "visibleText": 2852,
       "a11y": {
@@ -3128,7 +3128,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:01.943Z",
+      "checkedAt": "2027-01-02T17:21:01.980Z",
       "httpStatus": 200,
       "visibleText": 4046,
       "a11y": {
@@ -3151,7 +3151,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:02.464Z",
+      "checkedAt": "2027-01-02T17:21:02.267Z",
       "httpStatus": 200,
       "visibleText": 3103,
       "a11y": {
@@ -3256,7 +3256,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:03.083Z",
+      "checkedAt": "2027-01-02T17:21:04.180Z",
       "httpStatus": 200,
       "visibleText": 4503,
       "a11y": {
@@ -3369,7 +3369,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:04.865Z",
+      "checkedAt": "2027-01-02T17:21:05.029Z",
       "httpStatus": 200,
       "visibleText": 6471,
       "a11y": {
@@ -3390,7 +3390,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:05.597Z",
+      "checkedAt": "2027-01-02T17:21:05.568Z",
       "httpStatus": 200,
       "visibleText": 405,
       "a11y": {
@@ -3506,7 +3506,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DerivativeInterp.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDerivative.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:06.250Z",
+      "checkedAt": "2027-01-02T17:21:07.296Z",
       "httpStatus": 200,
       "visibleText": 4318,
       "a11y": {
@@ -3542,7 +3542,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:06.541Z",
+      "checkedAt": "2027-01-02T17:21:08.084Z",
       "httpStatus": 200,
       "visibleText": 2869,
       "a11y": {
@@ -3656,7 +3656,7 @@
         "https://tutorial.math.lamar.edu/Classes/DE/Separable.aspx",
         "https://tutorial.math.lamar.edu/Classes/DE/EulersMethod.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:07.036Z",
+      "checkedAt": "2027-01-02T17:21:09.180Z",
       "httpStatus": 200,
       "visibleText": 4864,
       "a11y": {
@@ -3679,7 +3679,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:09.669Z",
+      "checkedAt": "2027-01-02T17:21:09.820Z",
       "httpStatus": 200,
       "visibleText": 2154,
       "a11y": {
@@ -3702,7 +3702,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:09.942Z",
+      "checkedAt": "2027-01-02T17:21:11.340Z",
       "httpStatus": 200,
       "visibleText": 2138,
       "a11y": {
@@ -3725,7 +3725,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:10.345Z",
+      "checkedAt": "2027-01-02T17:21:11.647Z",
       "httpStatus": 200,
       "visibleText": 2463,
       "a11y": {
@@ -3748,7 +3748,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:11.297Z",
+      "checkedAt": "2027-01-02T17:21:13.576Z",
       "httpStatus": 200,
       "visibleText": 2192,
       "a11y": {
@@ -3829,7 +3829,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:13.334Z",
+      "checkedAt": "2027-01-02T17:21:13.578Z",
       "httpStatus": 200,
       "visibleText": 2991,
       "a11y": {
@@ -3933,7 +3933,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/Tangents_Rates.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDerivative.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:13.833Z",
+      "checkedAt": "2027-01-02T17:21:15.083Z",
       "httpStatus": 200,
       "visibleText": 3525,
       "a11y": {
@@ -3956,7 +3956,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:14.081Z",
+      "checkedAt": "2027-01-02T17:21:15.398Z",
       "httpStatus": 200,
       "visibleText": 2791,
       "a11y": {
@@ -3979,7 +3979,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:15.067Z",
+      "checkedAt": "2027-01-02T17:21:17.422Z",
       "httpStatus": 200,
       "visibleText": 3749,
       "a11y": {
@@ -4002,7 +4002,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:16.967Z",
+      "checkedAt": "2027-01-02T17:21:17.548Z",
       "httpStatus": 200,
       "visibleText": 6458,
       "a11y": {
@@ -4038,7 +4038,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:17.736Z",
+      "checkedAt": "2027-01-02T17:21:19.098Z",
       "httpStatus": 200,
       "visibleText": 2757,
       "a11y": {
@@ -4143,7 +4143,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DiffTrigFcns.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/HigherOrderDerivatives.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:18.023Z",
+      "checkedAt": "2027-01-02T17:21:19.596Z",
       "httpStatus": 200,
       "visibleText": 5533,
       "a11y": {
@@ -4164,13 +4164,23 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:18.592Z",
+      "checkedAt": "2027-01-02T17:21:21.774Z",
       "httpStatus": 200,
       "visibleText": 1555,
       "a11y": {
-        "serious": 0,
+        "serious": 1,
         "other": 0,
-        "violations": []
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "nodes": 6,
+            "themes": [
+              "dark"
+            ]
+          }
+        ]
       }
     },
     {
@@ -4249,7 +4259,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDefiniteIntegral.aspx",
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:49:19.083Z",
+      "checkedAt": "2027-01-02T17:21:22.943Z",
       "httpStatus": 200,
       "visibleText": 3664,
       "a11y": {
@@ -4364,7 +4374,7 @@
         "https://www.jirka.org/diffyqs/html/heateq_section.html",
         "https://tutorial.math.lamar.edu/Classes/DE/SolvingHeatEquation.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:19.282Z",
+      "checkedAt": "2027-01-02T17:21:23.353Z",
       "httpStatus": 200,
       "visibleText": 4880,
       "a11y": {
@@ -4456,7 +4466,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/LinearApproximations.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/Differentials.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:22.155Z",
+      "checkedAt": "2027-01-02T17:21:24.057Z",
       "httpStatus": 200,
       "visibleText": 3271,
       "a11y": {
@@ -4479,7 +4489,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:22.549Z",
+      "checkedAt": "2027-01-02T17:21:25.104Z",
       "httpStatus": 200,
       "visibleText": 3165,
       "a11y": {
@@ -4502,7 +4512,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:22.842Z",
+      "checkedAt": "2027-01-02T17:21:26.134Z",
       "httpStatus": 200,
       "visibleText": 2519,
       "a11y": {
@@ -4525,7 +4535,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:23.344Z",
+      "checkedAt": "2027-01-02T17:21:27.302Z",
       "httpStatus": 200,
       "visibleText": 2922,
       "a11y": {
@@ -4548,7 +4558,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:23.640Z",
+      "checkedAt": "2027-01-02T17:21:27.699Z",
       "httpStatus": 200,
       "visibleText": 2652,
       "a11y": {
@@ -4571,7 +4581,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:25.917Z",
+      "checkedAt": "2027-01-02T17:21:28.126Z",
       "httpStatus": 200,
       "visibleText": 3189,
       "a11y": {
@@ -4594,7 +4604,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:26.157Z",
+      "checkedAt": "2027-01-02T17:21:29.292Z",
       "httpStatus": 200,
       "visibleText": 4399,
       "a11y": {
@@ -4615,13 +4625,23 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:26.634Z",
+      "checkedAt": "2027-01-02T17:21:30.267Z",
       "httpStatus": 200,
-      "visibleText": 772,
+      "visibleText": 824,
       "a11y": {
-        "serious": 0,
+        "serious": 1,
         "other": 0,
-        "violations": []
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "nodes": 2,
+            "themes": [
+              "dark"
+            ]
+          }
+        ]
       }
     },
     {
@@ -4651,7 +4671,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:27.691Z",
+      "checkedAt": "2027-01-02T17:21:31.692Z",
       "httpStatus": 200,
       "visibleText": 2766,
       "a11y": {
@@ -4715,7 +4735,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:27.804Z",
+      "checkedAt": "2027-01-02T17:21:32.071Z",
       "httpStatus": 200,
       "visibleText": 2580,
       "a11y": {
@@ -4810,7 +4830,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/InfiniteLimits.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/LimitsAtInfinityI.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:29.336Z",
+      "checkedAt": "2027-01-02T17:21:32.979Z",
       "httpStatus": 200,
       "visibleText": 6825,
       "a11y": {
@@ -4833,7 +4853,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:30.279Z",
+      "checkedAt": "2027-01-02T17:21:34.587Z",
       "httpStatus": 200,
       "visibleText": 2367,
       "a11y": {
@@ -4856,7 +4876,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:30.560Z",
+      "checkedAt": "2027-01-02T17:21:35.081Z",
       "httpStatus": 200,
       "visibleText": 4380,
       "a11y": {
@@ -4879,7 +4899,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:30.861Z",
+      "checkedAt": "2027-01-02T17:21:35.292Z",
       "httpStatus": 200,
       "visibleText": 5032,
       "a11y": {
@@ -4979,7 +4999,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDefiniteIntegral.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/ComputingDefiniteIntegrals.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:30.969Z",
+      "checkedAt": "2027-01-02T17:21:37.741Z",
       "httpStatus": 200,
       "visibleText": 7023,
       "a11y": {
@@ -5083,7 +5103,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/DefnOfDerivative.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/DerivativeInterp.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:33.814Z",
+      "checkedAt": "2027-01-02T17:21:38.673Z",
       "httpStatus": 200,
       "visibleText": 6339,
       "a11y": {
@@ -5119,7 +5139,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:34.126Z",
+      "checkedAt": "2027-01-02T17:21:39.930Z",
       "httpStatus": 200,
       "visibleText": 2568,
       "a11y": {
@@ -5247,7 +5267,7 @@
         "https://www.jirka.org/diffyqs/html/transformsofders_section.html",
         "https://tutorial.math.lamar.edu/Classes/DE/IVPWithStepFunction.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:35.397Z",
+      "checkedAt": "2027-01-02T17:21:40.477Z",
       "httpStatus": 200,
       "visibleText": 4538,
       "a11y": {
@@ -5342,7 +5362,7 @@
       "links": [
         "https://tutorial.math.lamar.edu/Classes/CalcI/RelatedRates.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:35.737Z",
+      "checkedAt": "2027-01-02T17:21:41.960Z",
       "httpStatus": 200,
       "visibleText": 3966,
       "a11y": {
@@ -5365,7 +5385,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:36.012Z",
+      "checkedAt": "2027-01-02T17:21:42.621Z",
       "httpStatus": 200,
       "visibleText": 4161,
       "a11y": {
@@ -5388,7 +5408,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:38.517Z",
+      "checkedAt": "2027-01-02T17:21:43.049Z",
       "httpStatus": 200,
       "visibleText": 3503,
       "a11y": {
@@ -5411,7 +5431,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:39.515Z",
+      "checkedAt": "2027-01-02T17:21:44.074Z",
       "httpStatus": 200,
       "visibleText": 2453,
       "a11y": {
@@ -5526,7 +5546,7 @@
         "https://www.desmos.com/scientific",
         "https://tutorial.math.lamar.edu/Extras/CommonErrors/CommonMathErrors.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:39.995Z",
+      "checkedAt": "2027-01-02T17:21:45.037Z",
       "httpStatus": 200,
       "visibleText": 17956,
       "a11y": {
@@ -5625,7 +5645,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/OneSidedLimits.aspx",
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:49:40.136Z",
+      "checkedAt": "2027-01-02T17:21:46.324Z",
       "httpStatus": 200,
       "visibleText": 6960,
       "a11y": {
@@ -5739,7 +5759,7 @@
         "https://www.jirka.org/diffyqs/html/auteq_section.html",
         "https://www.jirka.org/diffyqs/html/slopefields_section.html"
       ],
-      "checkedAt": "2027-01-01T18:49:40.691Z",
+      "checkedAt": "2027-01-02T17:21:47.524Z",
       "httpStatus": 200,
       "visibleText": 4342,
       "a11y": {
@@ -5760,7 +5780,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:42.733Z",
+      "checkedAt": "2027-01-02T17:21:47.991Z",
       "httpStatus": 200,
       "visibleText": 206,
       "a11y": {
@@ -5783,7 +5803,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:43.655Z",
+      "checkedAt": "2027-01-02T17:21:48.653Z",
       "httpStatus": 200,
       "visibleText": 224,
       "a11y": {
@@ -5829,7 +5849,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:44.799Z",
+      "checkedAt": "2027-01-02T17:21:50.293Z",
       "httpStatus": 200,
       "visibleText": 628,
       "a11y": {
@@ -5850,7 +5870,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:45.163Z",
+      "checkedAt": "2027-01-02T17:21:50.779Z",
       "httpStatus": 200,
       "visibleText": 175,
       "a11y": {
@@ -5899,7 +5919,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:45.417Z",
+      "checkedAt": "2027-01-02T17:21:51.908Z",
       "httpStatus": 200,
       "visibleText": 637,
       "a11y": {
@@ -5936,7 +5956,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:45.473Z",
+      "checkedAt": "2027-01-02T17:21:52.058Z",
       "httpStatus": 200,
       "visibleText": 745,
       "a11y": {
@@ -6061,7 +6081,7 @@
         "https://www.jirka.org/diffyqs/html/nlinstability_section.html",
         "https://www.jirka.org/diffyqs/html/nlinapps_section.html"
       ],
-      "checkedAt": "2027-01-01T18:49:46.541Z",
+      "checkedAt": "2027-01-02T17:21:52.215Z",
       "httpStatus": 200,
       "visibleText": 4733,
       "a11y": {
@@ -6175,7 +6195,7 @@
         "https://tutorial.math.lamar.edu/Classes/DE/DirectionFields.aspx",
         "https://www.jirka.org/diffyqs/html/introde_section.html"
       ],
-      "checkedAt": "2027-01-01T18:49:47.657Z",
+      "checkedAt": "2027-01-02T17:21:52.885Z",
       "httpStatus": 200,
       "visibleText": 4245,
       "a11y": {
@@ -6292,7 +6312,7 @@
         "https://www.jirka.org/diffyqs/html/sec_nonhom.html#sec_nonhom-5",
         "https://tutorial.math.lamar.edu/Classes/DE/VariationofParameters.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:48.809Z",
+      "checkedAt": "2027-01-02T17:21:54.476Z",
       "httpStatus": 200,
       "visibleText": 4739,
       "a11y": {
@@ -6385,7 +6405,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/Optimization.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/MoreOptimization.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:49.016Z",
+      "checkedAt": "2027-01-02T17:21:54.967Z",
       "httpStatus": 200,
       "visibleText": 9246,
       "a11y": {
@@ -6480,7 +6500,7 @@
       "links": [
         "https://tutorial.math.lamar.edu/Classes/CalcI/Optimization.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:49.137Z",
+      "checkedAt": "2027-01-02T17:21:55.492Z",
       "httpStatus": 200,
       "visibleText": 3697,
       "a11y": {
@@ -6503,7 +6523,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:49.302Z",
+      "checkedAt": "2027-01-02T17:21:55.818Z",
       "httpStatus": 200,
       "visibleText": 2117,
       "a11y": {
@@ -6526,7 +6546,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:50.225Z",
+      "checkedAt": "2027-01-02T17:21:56.758Z",
       "httpStatus": 200,
       "visibleText": 1518,
       "a11y": {
@@ -6549,7 +6569,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:51.104Z",
+      "checkedAt": "2027-01-02T17:21:57.282Z",
       "httpStatus": 200,
       "visibleText": 2816,
       "a11y": {
@@ -6572,7 +6592,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:52.398Z",
+      "checkedAt": "2027-01-02T17:21:58.792Z",
       "httpStatus": 200,
       "visibleText": 3226,
       "a11y": {
@@ -6595,7 +6615,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:52.562Z",
+      "checkedAt": "2027-01-02T17:21:59.613Z",
       "httpStatus": 200,
       "visibleText": 3217,
       "a11y": {
@@ -6629,7 +6649,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:53.107Z",
+      "checkedAt": "2027-01-02T17:22:00.085Z",
       "httpStatus": 200,
       "visibleText": 4223,
       "a11y": {
@@ -6652,7 +6672,7 @@
       "links": [
         "https://openstax.org/details/books/chemistry-2e"
       ],
-      "checkedAt": "2027-01-01T18:49:53.523Z",
+      "checkedAt": "2027-01-02T17:22:00.312Z",
       "httpStatus": 200,
       "visibleText": 1108,
       "a11y": {
@@ -6745,7 +6765,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/Functions.aspx",
         "https://openstax.org/books/calculus-volume-1/pages/1-1-review-of-functions"
       ],
-      "checkedAt": "2027-01-01T18:49:53.782Z",
+      "checkedAt": "2027-01-02T17:22:00.721Z",
       "httpStatus": 200,
       "visibleText": 6879,
       "a11y": {
@@ -6859,7 +6879,7 @@
         "https://tutorial.math.lamar.edu/Classes/DE/Vibrations.aspx",
         "https://tutorial.math.lamar.edu/Classes/DE/UndeterminedCoefficients.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:54.671Z",
+      "checkedAt": "2027-01-02T17:22:01.614Z",
       "httpStatus": 200,
       "visibleText": 4137,
       "a11y": {
@@ -6895,7 +6915,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:49:55.836Z",
+      "checkedAt": "2027-01-02T17:22:02.854Z",
       "httpStatus": 200,
       "visibleText": 2289,
       "a11y": {
@@ -7009,7 +7029,7 @@
         "https://tutorial.math.lamar.edu/Classes/DE/Linear.aspx",
         "https://www.jirka.org/diffyqs/html/intfactor_section.html"
       ],
-      "checkedAt": "2027-01-01T18:49:56.217Z",
+      "checkedAt": "2027-01-02T17:22:03.721Z",
       "httpStatus": 200,
       "visibleText": 4168,
       "a11y": {
@@ -7032,7 +7052,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:56.966Z",
+      "checkedAt": "2027-01-02T17:22:04.386Z",
       "httpStatus": 200,
       "visibleText": 3834,
       "a11y": {
@@ -7055,7 +7075,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:57.783Z",
+      "checkedAt": "2027-01-02T17:22:05.007Z",
       "httpStatus": 200,
       "visibleText": 2737,
       "a11y": {
@@ -7078,7 +7098,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:49:58.175Z",
+      "checkedAt": "2027-01-02T17:22:05.755Z",
       "httpStatus": 200,
       "visibleText": 3531,
       "a11y": {
@@ -7194,7 +7214,7 @@
         "https://tutorial.math.lamar.edu/Classes/DE/ComplexRoots.aspx",
         "https://tutorial.math.lamar.edu/Classes/DE/RepeatedRoots.aspx"
       ],
-      "checkedAt": "2027-01-01T18:49:58.705Z",
+      "checkedAt": "2027-01-02T17:22:06.113Z",
       "httpStatus": 200,
       "visibleText": 4498,
       "a11y": {
@@ -7217,7 +7237,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:00.334Z",
+      "checkedAt": "2027-01-02T17:22:08.188Z",
       "httpStatus": 200,
       "visibleText": 1735,
       "a11y": {
@@ -7240,7 +7260,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:01.223Z",
+      "checkedAt": "2027-01-02T17:22:09.313Z",
       "httpStatus": 200,
       "visibleText": 2869,
       "a11y": {
@@ -7263,7 +7283,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:01.941Z",
+      "checkedAt": "2027-01-02T17:22:09.530Z",
       "httpStatus": 200,
       "visibleText": 4434,
       "a11y": {
@@ -7366,7 +7386,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/RelatedRates.aspx",
         "https://tutorial.math.lamar.edu/Classes/CalcI/LHospitalsRule.aspx"
       ],
-      "checkedAt": "2027-01-01T18:50:02.362Z",
+      "checkedAt": "2027-01-02T17:22:10.557Z",
       "httpStatus": 200,
       "visibleText": 6601,
       "a11y": {
@@ -7387,7 +7407,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:02.844Z",
+      "checkedAt": "2027-01-02T17:22:10.686Z",
       "httpStatus": 200,
       "visibleText": 1355,
       "a11y": {
@@ -7410,7 +7430,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:03.248Z",
+      "checkedAt": "2027-01-02T17:22:12.093Z",
       "httpStatus": 200,
       "visibleText": 0,
       "a11y": {
@@ -7431,7 +7451,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:04.195Z",
+      "checkedAt": "2027-01-02T17:22:12.757Z",
       "httpStatus": 200,
       "visibleText": 1217,
       "a11y": {
@@ -7452,7 +7472,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:05.905Z",
+      "checkedAt": "2027-01-02T17:22:14.349Z",
       "httpStatus": 200,
       "visibleText": 1234,
       "a11y": {
@@ -7484,7 +7504,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:06.319Z",
+      "checkedAt": "2027-01-02T17:22:14.725Z",
       "httpStatus": 200,
       "visibleText": 2010,
       "a11y": {
@@ -7505,7 +7525,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:06.418Z",
+      "checkedAt": "2027-01-02T17:22:15.317Z",
       "httpStatus": 200,
       "visibleText": 2801,
       "a11y": {
@@ -7526,7 +7546,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:06.977Z",
+      "checkedAt": "2027-01-02T17:22:15.556Z",
       "httpStatus": 200,
       "visibleText": 1373,
       "a11y": {
@@ -7547,7 +7567,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:07.373Z",
+      "checkedAt": "2027-01-02T17:22:15.661Z",
       "httpStatus": 200,
       "visibleText": 1090,
       "a11y": {
@@ -7568,7 +7588,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:08.099Z",
+      "checkedAt": "2027-01-02T17:22:16.889Z",
       "httpStatus": 200,
       "visibleText": 1633,
       "a11y": {
@@ -7589,7 +7609,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:09.313Z",
+      "checkedAt": "2027-01-02T17:22:17.782Z",
       "httpStatus": 200,
       "visibleText": 1948,
       "a11y": {
@@ -7610,7 +7630,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:11.698Z",
+      "checkedAt": "2027-01-02T17:22:20.987Z",
       "httpStatus": 200,
       "visibleText": 1970,
       "a11y": {
@@ -7631,7 +7651,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:12.081Z",
+      "checkedAt": "2027-01-02T17:22:21.263Z",
       "httpStatus": 200,
       "visibleText": 2029,
       "a11y": {
@@ -7652,7 +7672,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:12.505Z",
+      "checkedAt": "2027-01-02T17:22:21.616Z",
       "httpStatus": 200,
       "visibleText": 2321,
       "a11y": {
@@ -7673,7 +7693,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:12.529Z",
+      "checkedAt": "2027-01-02T17:22:22.113Z",
       "httpStatus": 200,
       "visibleText": 1783,
       "a11y": {
@@ -7722,7 +7742,7 @@
       "links": [
         "https://www.bls.gov/ooh/"
       ],
-      "checkedAt": "2027-01-01T18:50:13.268Z",
+      "checkedAt": "2027-01-02T17:22:22.610Z",
       "httpStatus": 200,
       "visibleText": 5453,
       "a11y": {
@@ -7774,7 +7794,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:14.486Z",
+      "checkedAt": "2027-01-02T17:22:23.338Z",
       "httpStatus": 200,
       "visibleText": 12778,
       "a11y": {
@@ -7833,7 +7853,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:16.276Z",
+      "checkedAt": "2027-01-02T17:22:26.165Z",
       "httpStatus": 200,
       "visibleText": 2031,
       "a11y": {
@@ -7906,7 +7926,7 @@
         "https://docs.google.com/document/d/1ofR8VfdqxFwWDX75taufW-1vn8BycDumD6aTcQAPuXc/copy",
         "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai"
       ],
-      "checkedAt": "2027-01-01T18:50:16.860Z",
+      "checkedAt": "2027-01-02T17:22:26.378Z",
       "httpStatus": 200,
       "visibleText": 7753,
       "a11y": {
@@ -7957,7 +7977,7 @@
       "links": [
         "https://docs.google.com/document/d/1_xBHXaXdwMCG8sYAD7QZ_1C4hprZ1mkCe7omC1AAZrk/copy"
       ],
-      "checkedAt": "2027-01-01T18:50:17.234Z",
+      "checkedAt": "2027-01-02T17:22:26.701Z",
       "httpStatus": 200,
       "visibleText": 21165,
       "a11y": {
@@ -8019,7 +8039,7 @@
       "links": [
         "https://docs.google.com/document/d/1sqtfulB74hdBPqwDnjL1fJ4mGIPlCzSCVFK-UFDS4KU/copy"
       ],
-      "checkedAt": "2027-01-01T18:50:17.655Z",
+      "checkedAt": "2027-01-02T17:22:27.042Z",
       "httpStatus": 200,
       "visibleText": 13848,
       "a11y": {
@@ -8106,7 +8126,7 @@
         "https://www.projectworks.com/blog/social-impact-assessment",
         "https://managemagazine.com/article-bank/social-impact-assessment-what-is-it-and-how-to-do-it/"
       ],
-      "checkedAt": "2027-01-01T18:50:17.929Z",
+      "checkedAt": "2027-01-02T17:22:27.118Z",
       "httpStatus": 200,
       "visibleText": 13345,
       "a11y": {
@@ -8177,7 +8197,7 @@
         "https://www.mixmode.ai/blog/what-the-clearview-ai-breach-tells-us-about-cybersecurity-today",
         "https://www.clearview.ai/"
       ],
-      "checkedAt": "2027-01-01T18:50:18.060Z",
+      "checkedAt": "2027-01-02T17:22:28.068Z",
       "httpStatus": 200,
       "visibleText": 3951,
       "a11y": {
@@ -8252,7 +8272,7 @@
         "https://www.technologyreview.com/2023/12/11/1084942/five-things-you-need-to-know-about-the-eus-new-ai-act/",
         "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
       ],
-      "checkedAt": "2027-01-01T18:50:20.086Z",
+      "checkedAt": "2027-01-02T17:22:30.191Z",
       "httpStatus": 200,
       "visibleText": 12191,
       "a11y": {
@@ -8349,7 +8369,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:20.247Z",
+      "checkedAt": "2027-01-02T17:22:30.237Z",
       "httpStatus": 200,
       "visibleText": 1563,
       "a11y": {
@@ -8365,11 +8385,9 @@
         "AIL IV"
       ],
       "title": "AI Hiring Systems and the NIST AI RMF · AIL IV Assignment 8",
-      "status": "WARN",
+      "status": "OK",
       "fails": [],
-      "warns": [
-        "Outbound link is dead (HTTP 404): https://www.ecfr.gov/current/title-41/subtitle-B/chapter-60/part-60-3"
-      ],
+      "warns": [],
       "selfCheck": {
         "ok": true,
         "checks": [
@@ -8407,7 +8425,7 @@
         "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page",
         "https://www.dol.gov/newsroom/releases/odep/odep20240924"
       ],
-      "checkedAt": "2027-01-01T18:50:20.702Z",
+      "checkedAt": "2027-01-02T17:22:30.511Z",
       "httpStatus": 200,
       "visibleText": 10308,
       "a11y": {
@@ -8426,7 +8444,6 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Outbound link is dead (HTTP 406): https://www.euronews.com/next/2024/12/20/italys-privacy-watchdog-fines-openai-15-million-after-probe-into-chatgpt-data-collection",
         "Outbound link is dead (HTTP 406): https://time.com/6247678/openai-kenya-workers/"
       ],
       "selfCheck": {
@@ -8474,7 +8491,7 @@
         "https://time.com/6247678/openai-kenya-workers/",
         "https://originality.ai/blog/openai-chatgpt-lawsuit-list"
       ],
-      "checkedAt": "2027-01-01T18:50:21.073Z",
+      "checkedAt": "2027-01-02T17:22:30.787Z",
       "httpStatus": 200,
       "visibleText": 10659,
       "a11y": {
@@ -8525,7 +8542,7 @@
       "links": [
         "https://docs.google.com/document/d/13n9uE5kA8TUz56oF0oi979E6Zvmqd-wBFY0tmtO_be0/copy"
       ],
-      "checkedAt": "2027-01-01T18:50:21.408Z",
+      "checkedAt": "2027-01-02T17:22:31.143Z",
       "httpStatus": 200,
       "visibleText": 22102,
       "a11y": {
@@ -8587,7 +8604,7 @@
       "links": [
         "https://docs.google.com/document/d/13n9uE5kA8TUz56oF0oi979E6Zvmqd-wBFY0tmtO_be0/copy"
       ],
-      "checkedAt": "2027-01-01T18:50:21.608Z",
+      "checkedAt": "2027-01-02T17:22:31.417Z",
       "httpStatus": 200,
       "visibleText": 22189,
       "a11y": {
@@ -8655,7 +8672,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:23.119Z",
+      "checkedAt": "2027-01-02T17:22:33.664Z",
       "httpStatus": 200,
       "visibleText": 801,
       "a11y": {
@@ -8716,7 +8733,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:23.317Z",
+      "checkedAt": "2027-01-02T17:22:34.088Z",
       "httpStatus": 200,
       "visibleText": 1247,
       "a11y": {
@@ -8769,7 +8786,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:23.920Z",
+      "checkedAt": "2027-01-02T17:22:34.606Z",
       "httpStatus": 200,
       "visibleText": 852,
       "a11y": {
@@ -8818,7 +8835,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:24.281Z",
+      "checkedAt": "2027-01-02T17:22:34.879Z",
       "httpStatus": 200,
       "visibleText": 1973,
       "a11y": {
@@ -8852,7 +8869,7 @@
         }
       ],
       "links": [],
-      "checkedAt": "2027-01-01T18:50:24.904Z",
+      "checkedAt": "2027-01-02T17:22:35.197Z",
       "httpStatus": 200,
       "visibleText": 238,
       "a11y": {
@@ -8889,7 +8906,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:25.283Z",
+      "checkedAt": "2027-01-02T17:22:35.405Z",
       "httpStatus": 200,
       "visibleText": 1645,
       "a11y": {
@@ -8938,7 +8955,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:26.174Z",
+      "checkedAt": "2027-01-02T17:22:36.530Z",
       "httpStatus": 200,
       "visibleText": 554,
       "a11y": {
@@ -8998,7 +9015,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:26.265Z",
+      "checkedAt": "2027-01-02T17:22:37.267Z",
       "httpStatus": 200,
       "visibleText": 617,
       "a11y": {
@@ -9039,7 +9056,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:26.533Z",
+      "checkedAt": "2027-01-02T17:22:37.941Z",
       "httpStatus": 200,
       "visibleText": 582,
       "a11y": {
@@ -9060,7 +9077,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:27.932Z",
+      "checkedAt": "2027-01-02T17:22:38.731Z",
       "httpStatus": 200,
       "visibleText": 2324,
       "a11y": {
@@ -9101,7 +9118,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:28.097Z",
+      "checkedAt": "2027-01-02T17:22:38.899Z",
       "httpStatus": 200,
       "visibleText": 657,
       "a11y": {
@@ -9153,7 +9170,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:28.571Z",
+      "checkedAt": "2027-01-02T17:22:39.595Z",
       "httpStatus": 200,
       "visibleText": 551,
       "a11y": {
@@ -9186,7 +9203,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:29.530Z",
+      "checkedAt": "2027-01-02T17:22:39.822Z",
       "httpStatus": 200,
       "visibleText": 508,
       "a11y": {
@@ -9223,7 +9240,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:29.731Z",
+      "checkedAt": "2027-01-02T17:22:40.549Z",
       "httpStatus": 200,
       "visibleText": 1858,
       "a11y": {
@@ -9264,7 +9281,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:29.827Z",
+      "checkedAt": "2027-01-02T17:22:41.831Z",
       "httpStatus": 200,
       "visibleText": 547,
       "a11y": {
@@ -9285,7 +9302,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:31.305Z",
+      "checkedAt": "2027-01-02T17:22:42.123Z",
       "httpStatus": 200,
       "visibleText": 2121,
       "a11y": {
@@ -9328,7 +9345,7 @@
       "links": [
         "https://www.sec.gov/edgar/search/"
       ],
-      "checkedAt": "2027-01-01T18:50:31.405Z",
+      "checkedAt": "2027-01-02T17:22:42.307Z",
       "httpStatus": 200,
       "visibleText": 596,
       "a11y": {
@@ -9349,7 +9366,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:31.477Z",
+      "checkedAt": "2027-01-02T17:22:42.771Z",
       "httpStatus": 200,
       "visibleText": 2061,
       "a11y": {
@@ -9383,7 +9400,7 @@
         }
       ],
       "links": [],
-      "checkedAt": "2027-01-01T18:50:32.813Z",
+      "checkedAt": "2027-01-02T17:22:43.112Z",
       "httpStatus": 200,
       "visibleText": 501,
       "a11y": {
@@ -9418,7 +9435,7 @@
       "links": [
         "https://www.sec.gov/edgar/search/"
       ],
-      "checkedAt": "2027-01-01T18:50:33.009Z",
+      "checkedAt": "2027-01-02T17:22:44.086Z",
       "httpStatus": 200,
       "visibleText": 1206,
       "a11y": {
@@ -9455,7 +9472,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:33.261Z",
+      "checkedAt": "2027-01-02T17:22:44.919Z",
       "httpStatus": 200,
       "visibleText": 1115,
       "a11y": {
@@ -9476,7 +9493,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:34.672Z",
+      "checkedAt": "2027-01-02T17:22:45.539Z",
       "httpStatus": 200,
       "visibleText": 2091,
       "a11y": {
@@ -9517,7 +9534,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:34.684Z",
+      "checkedAt": "2027-01-02T17:22:45.823Z",
       "httpStatus": 200,
       "visibleText": 543,
       "a11y": {
@@ -9554,7 +9571,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:34.906Z",
+      "checkedAt": "2027-01-02T17:22:46.092Z",
       "httpStatus": 200,
       "visibleText": 897,
       "a11y": {
@@ -9584,7 +9601,7 @@
         }
       ],
       "links": [],
-      "checkedAt": "2027-01-01T18:50:35.973Z",
+      "checkedAt": "2027-01-02T17:22:46.242Z",
       "httpStatus": 200,
       "visibleText": 459,
       "a11y": {
@@ -9617,7 +9634,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:36.524Z",
+      "checkedAt": "2027-01-02T17:22:47.408Z",
       "httpStatus": 200,
       "visibleText": 522,
       "a11y": {
@@ -9678,7 +9695,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:36.563Z",
+      "checkedAt": "2027-01-02T17:22:48.533Z",
       "httpStatus": 200,
       "visibleText": 2166,
       "a11y": {
@@ -9699,7 +9716,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:37.987Z",
+      "checkedAt": "2027-01-02T17:22:48.749Z",
       "httpStatus": 200,
       "visibleText": 1138,
       "a11y": {
@@ -9720,7 +9737,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:38.025Z",
+      "checkedAt": "2027-01-02T17:22:48.867Z",
       "httpStatus": 200,
       "visibleText": 862,
       "a11y": {
@@ -9741,7 +9758,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:38.200Z",
+      "checkedAt": "2027-01-02T17:22:49.146Z",
       "httpStatus": 200,
       "visibleText": 1572,
       "a11y": {
@@ -9781,7 +9798,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:38.761Z",
+      "checkedAt": "2027-01-02T17:22:49.432Z",
       "httpStatus": 200,
       "visibleText": 5298,
       "a11y": {
@@ -9821,7 +9838,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:39.458Z",
+      "checkedAt": "2027-01-02T17:22:50.524Z",
       "httpStatus": 200,
       "visibleText": 8439,
       "a11y": {
@@ -9861,7 +9878,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:39.907Z",
+      "checkedAt": "2027-01-02T17:22:51.570Z",
       "httpStatus": 200,
       "visibleText": 5168,
       "a11y": {
@@ -9901,7 +9918,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:41.024Z",
+      "checkedAt": "2027-01-02T17:22:51.793Z",
       "httpStatus": 200,
       "visibleText": 5244,
       "a11y": {
@@ -9946,7 +9963,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:41.690Z",
+      "checkedAt": "2027-01-02T17:22:52.552Z",
       "httpStatus": 200,
       "visibleText": 2080,
       "a11y": {
@@ -10027,7 +10044,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:41.912Z",
+      "checkedAt": "2027-01-02T17:22:52.722Z",
       "httpStatus": 200,
       "visibleText": 0,
       "a11y": {
@@ -10093,13 +10110,17 @@
             "ok": true
           },
           {
+            "name": "lease day: the cheapest card moves",
+            "ok": true
+          },
+          {
             "name": "no audio before the student acts",
             "ok": true
           }
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:42.061Z",
+      "checkedAt": "2027-01-02T17:22:52.871Z",
       "httpStatus": 200,
       "visibleText": 0,
       "a11y": {
@@ -10155,7 +10176,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:42.968Z",
+      "checkedAt": "2027-01-02T17:22:54.178Z",
       "httpStatus": 200,
       "visibleText": 0,
       "a11y": {
@@ -10225,9 +10246,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:43.612Z",
+      "checkedAt": "2027-01-02T17:22:56.199Z",
       "httpStatus": 200,
-      "visibleText": 97,
+      "visibleText": 98,
       "a11y": {
         "serious": 0,
         "other": 1,
@@ -10288,7 +10309,7 @@
       "links": [
         "https://news.harvard.edu/gazette/story/2025/03/harvard-expands-financial-aid/"
       ],
-      "checkedAt": "2027-01-01T18:50:44.774Z",
+      "checkedAt": "2027-01-02T17:22:56.553Z",
       "httpStatus": 200,
       "visibleText": 655,
       "a11y": {
@@ -10338,7 +10359,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:45.232Z",
+      "checkedAt": "2027-01-02T17:22:56.853Z",
       "httpStatus": 200,
       "visibleText": 584,
       "a11y": {
@@ -10390,7 +10411,7 @@
       "links": [
         "https://www.npr.org/sections/shots-health-news/2025/02/04/nx-s1-5285413/cereal-sugar-kids-advertising-health"
       ],
-      "checkedAt": "2027-01-01T18:50:45.426Z",
+      "checkedAt": "2027-01-02T17:22:57.014Z",
       "httpStatus": 200,
       "visibleText": 624,
       "a11y": {
@@ -10455,7 +10476,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:45.976Z",
+      "checkedAt": "2027-01-02T17:22:58.864Z",
       "httpStatus": 200,
       "visibleText": 512,
       "a11y": {
@@ -10535,7 +10556,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:52:08.573Z",
+      "checkedAt": "2027-01-02T17:24:21.133Z",
       "httpStatus": 200,
       "visibleText": 1016,
       "a11y": {
@@ -10585,7 +10606,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:47.245Z",
+      "checkedAt": "2027-01-02T17:22:59.759Z",
       "httpStatus": 200,
       "visibleText": 669,
       "a11y": {
@@ -10635,7 +10656,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:48.393Z",
+      "checkedAt": "2027-01-02T17:23:00.976Z",
       "httpStatus": 200,
       "visibleText": 754,
       "a11y": {
@@ -10685,7 +10706,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:48.720Z",
+      "checkedAt": "2027-01-02T17:23:01.276Z",
       "httpStatus": 200,
       "visibleText": 532,
       "a11y": {
@@ -10750,7 +10771,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:49.011Z",
+      "checkedAt": "2027-01-02T17:24:47.232Z",
       "httpStatus": 200,
       "visibleText": 510,
       "a11y": {
@@ -10800,7 +10821,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:50.373Z",
+      "checkedAt": "2027-01-02T17:23:03.008Z",
       "httpStatus": 200,
       "visibleText": 495,
       "a11y": {
@@ -10850,7 +10871,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:51.399Z",
+      "checkedAt": "2027-01-02T17:23:04.713Z",
       "httpStatus": 200,
       "visibleText": 613,
       "a11y": {
@@ -10925,7 +10946,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:51.566Z",
+      "checkedAt": "2027-01-02T17:25:03.762Z",
       "httpStatus": 200,
       "visibleText": 572,
       "a11y": {
@@ -10948,7 +10969,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:53.422Z",
+      "checkedAt": "2027-01-02T17:23:06.281Z",
       "httpStatus": 404
     },
     {
@@ -10991,7 +11012,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:50:53.727Z",
+      "checkedAt": "2027-01-02T17:23:06.525Z",
       "httpStatus": 200,
       "visibleText": 565,
       "a11y": {
@@ -11012,7 +11033,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:54.487Z",
+      "checkedAt": "2027-01-02T17:23:08.948Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11033,7 +11054,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:50:56.704Z",
+      "checkedAt": "2027-01-02T17:23:09.647Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11096,7 +11117,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:50:58.485Z",
+      "checkedAt": "2027-01-02T17:23:13.773Z",
       "httpStatus": 200,
       "visibleText": 1458,
       "a11y": {
@@ -11117,7 +11138,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:00.426Z",
+      "checkedAt": "2027-01-02T17:23:14.593Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11184,7 +11205,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:02.254Z",
+      "checkedAt": "2027-01-02T17:23:17.135Z",
       "httpStatus": 200,
       "visibleText": 945,
       "a11y": {
@@ -11205,7 +11226,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:03.361Z",
+      "checkedAt": "2027-01-02T17:23:17.865Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11226,7 +11247,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:05.159Z",
+      "checkedAt": "2027-01-02T17:23:20.989Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11247,7 +11268,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:06.722Z",
+      "checkedAt": "2027-01-02T17:23:21.053Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11268,7 +11289,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:08.761Z",
+      "checkedAt": "2027-01-02T17:23:23.758Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11289,7 +11310,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:12.035Z",
+      "checkedAt": "2027-01-02T17:23:23.829Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11310,7 +11331,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:12.301Z",
+      "checkedAt": "2027-01-02T17:23:26.802Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11331,7 +11352,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:14.742Z",
+      "checkedAt": "2027-01-02T17:23:27.219Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11392,9 +11413,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:14.814Z",
+      "checkedAt": "2027-01-02T17:23:30.066Z",
       "httpStatus": 200,
-      "visibleText": 1190,
+      "visibleText": 1186,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -11439,7 +11460,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:15.608Z",
+      "checkedAt": "2027-01-02T17:23:30.161Z",
       "httpStatus": 200,
       "visibleText": 1208,
       "a11y": {
@@ -11486,7 +11507,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:17.403Z",
+      "checkedAt": "2027-01-02T17:23:33.440Z",
       "httpStatus": 200,
       "visibleText": 1233,
       "a11y": {
@@ -11507,7 +11528,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:17.972Z",
+      "checkedAt": "2027-01-02T17:23:33.812Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11554,7 +11575,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:18.651Z",
+      "checkedAt": "2027-01-02T17:23:35.026Z",
       "httpStatus": 200,
       "visibleText": 1017,
       "a11y": {
@@ -11601,7 +11622,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:20.482Z",
+      "checkedAt": "2027-01-02T17:23:36.776Z",
       "httpStatus": 200,
       "visibleText": 1250,
       "a11y": {
@@ -11648,7 +11669,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:21.715Z",
+      "checkedAt": "2027-01-02T17:23:37.425Z",
       "httpStatus": 200,
       "visibleText": 1281,
       "a11y": {
@@ -11695,7 +11716,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:21.889Z",
+      "checkedAt": "2027-01-02T17:23:38.026Z",
       "httpStatus": 200,
       "visibleText": 1197,
       "a11y": {
@@ -11716,7 +11737,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:21.904Z",
+      "checkedAt": "2027-01-02T17:23:39.002Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11763,7 +11784,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:24.439Z",
+      "checkedAt": "2027-01-02T17:23:40.189Z",
       "httpStatus": 200,
       "visibleText": 1154,
       "a11y": {
@@ -11810,7 +11831,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:25.877Z",
+      "checkedAt": "2027-01-02T17:23:40.992Z",
       "httpStatus": 200,
       "visibleText": 1209,
       "a11y": {
@@ -11857,7 +11878,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:26.117Z",
+      "checkedAt": "2027-01-02T17:23:41.713Z",
       "httpStatus": 200,
       "visibleText": 1176,
       "a11y": {
@@ -11878,7 +11899,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:27.460Z",
+      "checkedAt": "2027-01-02T17:23:42.043Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11925,7 +11946,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:28.471Z",
+      "checkedAt": "2027-01-02T17:23:43.057Z",
       "httpStatus": 200,
       "visibleText": 1186,
       "a11y": {
@@ -11946,7 +11967,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:29.968Z",
+      "checkedAt": "2027-01-02T17:23:43.232Z",
       "httpStatus": 200,
       "visibleText": 13,
       "a11y": {
@@ -11993,7 +12014,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:51:30.140Z",
+      "checkedAt": "2027-01-02T17:23:44.632Z",
       "httpStatus": 200,
       "visibleText": 1166,
       "a11y": {
@@ -12001,6 +12022,57 @@
         "other": 0,
         "violations": []
       }
+    },
+    {
+      "id": "finan-x-practice_broken-model",
+      "url": "https://finan-x-practice.netlify.app/broken-model/",
+      "courses": [
+        "FINAN X"
+      ],
+      "title": "finan-x-practice_broken-model",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 401)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2027-01-02T17:23:44.913Z",
+      "httpStatus": 401
+    },
+    {
+      "id": "finan-x-practice_which-value-governs",
+      "url": "https://finan-x-practice.netlify.app/which-value-governs/",
+      "courses": [
+        "FINAN X"
+      ],
+      "title": "finan-x-practice_which-value-governs",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 401)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2027-01-02T17:23:45.223Z",
+      "httpStatus": 401
+    },
+    {
+      "id": "finan-x-practice_investment-committee",
+      "url": "https://finan-x-practice.netlify.app/investment-committee/",
+      "courses": [
+        "FINAN X"
+      ],
+      "title": "finan-x-practice_investment-committee",
+      "status": "FAIL",
+      "fails": [
+        "Page did not load (HTTP 401)."
+      ],
+      "warns": [],
+      "selfCheck": null,
+      "links": [],
+      "checkedAt": "2027-01-02T17:23:45.654Z",
+      "httpStatus": 401
     },
     {
       "id": "gdm-i_is-it-a-game",
@@ -12016,7 +12088,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:30.872Z",
+      "checkedAt": "2027-01-02T17:23:45.899Z",
       "httpStatus": 200,
       "visibleText": 35,
       "a11y": {
@@ -12039,7 +12111,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:32.504Z",
+      "checkedAt": "2027-01-02T17:23:46.182Z",
       "httpStatus": 404
     },
     {
@@ -12056,7 +12128,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:32.914Z",
+      "checkedAt": "2027-01-02T17:23:46.413Z",
       "httpStatus": 404
     },
     {
@@ -12073,7 +12145,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:33.330Z",
+      "checkedAt": "2027-01-02T17:23:47.006Z",
       "httpStatus": 404
     },
     {
@@ -12090,7 +12162,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:33.767Z",
+      "checkedAt": "2027-01-02T17:23:47.203Z",
       "httpStatus": 404
     },
     {
@@ -12107,7 +12179,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:34.067Z",
+      "checkedAt": "2027-01-02T17:23:47.502Z",
       "httpStatus": 404
     },
     {
@@ -12122,7 +12194,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:34.234Z",
+      "checkedAt": "2027-01-02T17:23:47.935Z",
       "httpStatus": 200,
       "visibleText": 594,
       "a11y": {
@@ -12143,7 +12215,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:34.241Z",
+      "checkedAt": "2027-01-02T17:23:48.058Z",
       "httpStatus": 200,
       "visibleText": 1498,
       "a11y": {
@@ -12166,7 +12238,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:34.514Z",
+      "checkedAt": "2027-01-02T17:23:48.270Z",
       "httpStatus": 404
     },
     {
@@ -12181,7 +12253,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:34.710Z",
+      "checkedAt": "2027-01-02T17:23:48.900Z",
       "httpStatus": 200,
       "visibleText": 1034,
       "a11y": {
@@ -12206,11 +12278,11 @@
         "https://www.glassdoor.com/",
         "https://www.bls.gov/oes/current/oes_nat.htm"
       ],
-      "checkedAt": "2027-01-01T18:51:35.138Z",
+      "checkedAt": "2027-01-02T17:23:49.075Z",
       "httpStatus": 200,
       "visibleText": 1220,
       "a11y": {
-        "serious": 4,
+        "serious": 5,
         "other": 0,
         "violations": [
           {
@@ -12237,7 +12309,17 @@
             "id": "color-contrast",
             "impact": "serious",
             "help": "Elements must meet minimum color contrast ratio thresholds",
-            "nodes": 3,
+            "nodes": 8,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "impact": "serious",
+            "help": "Elements must have their visible text as part of their accessible name",
+            "nodes": 1,
             "themes": [
               "light",
               "dark"
@@ -12270,7 +12352,7 @@
       ],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:37.589Z",
+      "checkedAt": "2027-01-02T17:23:50.009Z",
       "httpStatus": 200,
       "visibleText": 2261,
       "a11y": {
@@ -12312,7 +12394,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:37.626Z",
+      "checkedAt": "2027-01-02T17:23:50.262Z",
       "httpStatus": 200,
       "visibleText": 666,
       "a11y": {
@@ -12333,7 +12415,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:38.119Z",
+      "checkedAt": "2027-01-02T17:23:51.208Z",
       "httpStatus": 200,
       "visibleText": 742,
       "a11y": {
@@ -12354,7 +12436,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:38.933Z",
+      "checkedAt": "2027-01-02T17:23:51.275Z",
       "httpStatus": 200,
       "visibleText": 1096,
       "a11y": {
@@ -12375,7 +12457,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:40.866Z",
+      "checkedAt": "2027-01-02T17:23:52.489Z",
       "httpStatus": 200,
       "visibleText": 7926,
       "a11y": {
@@ -12417,7 +12499,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:41.031Z",
+      "checkedAt": "2027-01-02T17:23:52.812Z",
       "httpStatus": 200,
       "visibleText": 2232,
       "a11y": {
@@ -12438,7 +12520,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:41.204Z",
+      "checkedAt": "2027-01-02T17:23:53.449Z",
       "httpStatus": 200,
       "visibleText": 1478,
       "a11y": {
@@ -12470,7 +12552,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:41.541Z",
+      "checkedAt": "2027-01-02T17:23:53.862Z",
       "httpStatus": 200,
       "visibleText": 3556,
       "a11y": {
@@ -12502,7 +12584,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:42.032Z",
+      "checkedAt": "2027-01-02T17:23:54.596Z",
       "httpStatus": 200,
       "visibleText": 1121,
       "a11y": {
@@ -12523,7 +12605,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:44.359Z",
+      "checkedAt": "2027-01-02T17:23:54.944Z",
       "httpStatus": 200,
       "visibleText": 1151,
       "a11y": {
@@ -12544,7 +12626,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:44.635Z",
+      "checkedAt": "2027-01-02T17:23:55.716Z",
       "httpStatus": 200,
       "visibleText": 1100,
       "a11y": {
@@ -12565,7 +12647,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:45.240Z",
+      "checkedAt": "2027-01-02T17:23:56.663Z",
       "httpStatus": 200,
       "visibleText": 1138,
       "a11y": {
@@ -12586,7 +12668,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:45.401Z",
+      "checkedAt": "2027-01-02T17:23:57.089Z",
       "httpStatus": 200,
       "visibleText": 1263,
       "a11y": {
@@ -12607,7 +12689,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:45.489Z",
+      "checkedAt": "2027-01-02T17:23:57.457Z",
       "httpStatus": 200,
       "visibleText": 1179,
       "a11y": {
@@ -12628,7 +12710,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:51:45.956Z",
+      "checkedAt": "2027-01-02T17:23:57.600Z",
       "httpStatus": 200,
       "visibleText": 1337,
       "a11y": {
@@ -12737,7 +12819,7 @@
         "https://www.openintro.org/book/os/",
         "https://openstax.org/books/introductory-statistics-2e/pages/7-1-the-central-limit-theorem-for-sample-means-averages"
       ],
-      "checkedAt": "2027-01-01T18:51:47.449Z",
+      "checkedAt": "2027-01-02T17:23:57.969Z",
       "httpStatus": 200,
       "visibleText": 13789,
       "a11y": {
@@ -12756,7 +12838,7 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Page rendered only 182 characters of visible text (floor 300), but its own self-check passed."
+        "Page rendered only 163 characters of visible text (floor 300), but its own self-check passed."
       ],
       "selfCheck": {
         "ok": true,
@@ -12792,9 +12874,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:47.668Z",
+      "checkedAt": "2027-01-02T17:23:58.873Z",
       "httpStatus": 200,
-      "visibleText": 182,
+      "visibleText": 163,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -12845,7 +12927,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:48.623Z",
+      "checkedAt": "2027-01-02T17:23:59.521Z",
       "httpStatus": 200,
       "visibleText": 933,
       "a11y": {
@@ -12864,7 +12946,7 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Page rendered only 134 characters of visible text (floor 300), but its own self-check passed."
+        "Page rendered only 145 characters of visible text (floor 300), but its own self-check passed."
       ],
       "selfCheck": {
         "ok": true,
@@ -12900,9 +12982,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:48.857Z",
+      "checkedAt": "2027-01-02T17:24:00.127Z",
       "httpStatus": 200,
-      "visibleText": 134,
+      "visibleText": 145,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -12953,7 +13035,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:49.060Z",
+      "checkedAt": "2027-01-02T17:24:00.649Z",
       "httpStatus": 200,
       "visibleText": 853,
       "a11y": {
@@ -12972,7 +13054,7 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Page rendered only 134 characters of visible text (floor 300), but its own self-check passed."
+        "Page rendered only 131 characters of visible text (floor 300), but its own self-check passed."
       ],
       "selfCheck": {
         "ok": true,
@@ -13008,9 +13090,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:49.117Z",
+      "checkedAt": "2027-01-02T17:24:00.857Z",
       "httpStatus": 200,
-      "visibleText": 134,
+      "visibleText": 131,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -13061,7 +13143,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:50.858Z",
+      "checkedAt": "2027-01-02T17:24:02.148Z",
       "httpStatus": 200,
       "visibleText": 758,
       "a11y": {
@@ -13080,7 +13162,7 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Page rendered only 142 characters of visible text (floor 300), but its own self-check passed."
+        "Page rendered only 144 characters of visible text (floor 300), but its own self-check passed."
       ],
       "selfCheck": {
         "ok": true,
@@ -13116,9 +13198,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:51.531Z",
+      "checkedAt": "2027-01-02T17:24:02.342Z",
       "httpStatus": 200,
-      "visibleText": 142,
+      "visibleText": 144,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -13169,7 +13251,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:51.807Z",
+      "checkedAt": "2027-01-02T17:24:02.640Z",
       "httpStatus": 200,
       "visibleText": 736,
       "a11y": {
@@ -13224,7 +13306,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:52.023Z",
+      "checkedAt": "2027-01-02T17:24:03.200Z",
       "httpStatus": 200,
       "visibleText": 175,
       "a11y": {
@@ -13277,7 +13359,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:52.304Z",
+      "checkedAt": "2027-01-02T17:24:03.899Z",
       "httpStatus": 200,
       "visibleText": 796,
       "a11y": {
@@ -13296,7 +13378,7 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Page rendered only 150 characters of visible text (floor 300), but its own self-check passed."
+        "Page rendered only 160 characters of visible text (floor 300), but its own self-check passed."
       ],
       "selfCheck": {
         "ok": true,
@@ -13332,9 +13414,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:52.465Z",
+      "checkedAt": "2027-01-02T17:24:04.261Z",
       "httpStatus": 200,
-      "visibleText": 150,
+      "visibleText": 160,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -13385,7 +13467,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:53.710Z",
+      "checkedAt": "2027-01-02T17:24:05.319Z",
       "httpStatus": 200,
       "visibleText": 888,
       "a11y": {
@@ -13404,7 +13486,7 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Page rendered only 127 characters of visible text (floor 300), but its own self-check passed."
+        "Page rendered only 141 characters of visible text (floor 300), but its own self-check passed."
       ],
       "selfCheck": {
         "ok": true,
@@ -13440,9 +13522,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:54.295Z",
+      "checkedAt": "2027-01-02T17:24:05.500Z",
       "httpStatus": 200,
-      "visibleText": 127,
+      "visibleText": 141,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -13493,7 +13575,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:54.720Z",
+      "checkedAt": "2027-01-02T17:24:05.739Z",
       "httpStatus": 200,
       "visibleText": 1139,
       "a11y": {
@@ -13512,7 +13594,7 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Page rendered only 158 characters of visible text (floor 300), but its own self-check passed."
+        "Page rendered only 166 characters of visible text (floor 300), but its own self-check passed."
       ],
       "selfCheck": {
         "ok": true,
@@ -13548,9 +13630,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:54.975Z",
+      "checkedAt": "2027-01-02T17:24:06.186Z",
       "httpStatus": 200,
-      "visibleText": 158,
+      "visibleText": 166,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -13601,7 +13683,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:55.409Z",
+      "checkedAt": "2027-01-02T17:24:07.028Z",
       "httpStatus": 200,
       "visibleText": 899,
       "a11y": {
@@ -13620,7 +13702,7 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Page rendered only 158 characters of visible text (floor 300), but its own self-check passed."
+        "Page rendered only 154 characters of visible text (floor 300), but its own self-check passed."
       ],
       "selfCheck": {
         "ok": true,
@@ -13656,9 +13738,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:55.590Z",
+      "checkedAt": "2027-01-02T17:24:07.303Z",
       "httpStatus": 200,
-      "visibleText": 158,
+      "visibleText": 154,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -13709,7 +13791,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:56.512Z",
+      "checkedAt": "2027-01-02T17:24:08.384Z",
       "httpStatus": 200,
       "visibleText": 673,
       "a11y": {
@@ -13728,7 +13810,7 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Page rendered only 143 characters of visible text (floor 300), but its own self-check passed."
+        "Page rendered only 155 characters of visible text (floor 300), but its own self-check passed."
       ],
       "selfCheck": {
         "ok": true,
@@ -13764,9 +13846,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:57.060Z",
+      "checkedAt": "2027-01-02T17:24:08.661Z",
       "httpStatus": 200,
-      "visibleText": 143,
+      "visibleText": 155,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -13817,7 +13899,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:57.513Z",
+      "checkedAt": "2027-01-02T17:24:08.924Z",
       "httpStatus": 200,
       "visibleText": 798,
       "a11y": {
@@ -13836,7 +13918,7 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Page rendered only 156 characters of visible text (floor 300), but its own self-check passed."
+        "Page rendered only 163 characters of visible text (floor 300), but its own self-check passed."
       ],
       "selfCheck": {
         "ok": true,
@@ -13872,9 +13954,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:57.932Z",
+      "checkedAt": "2027-01-02T17:24:08.968Z",
       "httpStatus": 200,
-      "visibleText": 156,
+      "visibleText": 163,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -13925,7 +14007,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:58.423Z",
+      "checkedAt": "2027-01-02T17:24:10.195Z",
       "httpStatus": 200,
       "visibleText": 889,
       "a11y": {
@@ -13944,7 +14026,7 @@
       "status": "WARN",
       "fails": [],
       "warns": [
-        "Page rendered only 152 characters of visible text (floor 300), but its own self-check passed."
+        "Page rendered only 142 characters of visible text (floor 300), but its own self-check passed."
       ],
       "selfCheck": {
         "ok": true,
@@ -13980,9 +14062,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:58.537Z",
+      "checkedAt": "2027-01-02T17:24:10.359Z",
       "httpStatus": 200,
-      "visibleText": 152,
+      "visibleText": 142,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -14033,7 +14115,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:59.254Z",
+      "checkedAt": "2027-01-02T17:24:11.130Z",
       "httpStatus": 200,
       "visibleText": 899,
       "a11y": {
@@ -14086,7 +14168,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:51:59.866Z",
+      "checkedAt": "2027-01-02T17:24:11.824Z",
       "httpStatus": 200,
       "visibleText": 945,
       "a11y": {
@@ -14107,7 +14189,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:52:00.277Z",
+      "checkedAt": "2027-01-02T17:24:12.062Z",
       "httpStatus": 200,
       "visibleText": 1084,
       "a11y": {
@@ -14128,7 +14210,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:52:00.683Z",
+      "checkedAt": "2027-01-02T17:24:12.146Z",
       "httpStatus": 200,
       "visibleText": 1624,
       "a11y": {
@@ -14149,7 +14231,7 @@
       "warns": [],
       "selfCheck": null,
       "links": [],
-      "checkedAt": "2027-01-01T18:52:01.336Z",
+      "checkedAt": "2027-01-02T17:24:13.299Z",
       "httpStatus": 200,
       "visibleText": 4989,
       "a11y": {
@@ -14231,7 +14313,7 @@
         "https://tutorial.math.lamar.edu/Classes/CalcI/Tangents_Rates.aspx",
         "https://openstax.org/books/calculus-volume-1/pages/2-1-a-preview-of-calculus"
       ],
-      "checkedAt": "2027-01-01T18:52:01.530Z",
+      "checkedAt": "2027-01-02T17:24:13.387Z",
       "httpStatus": 200,
       "visibleText": 9235,
       "a11y": {
@@ -14278,7 +14360,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:52:02.073Z",
+      "checkedAt": "2027-01-02T17:24:13.893Z",
       "httpStatus": 200,
       "visibleText": 1154,
       "a11y": {
@@ -14325,7 +14407,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:52:02.778Z",
+      "checkedAt": "2027-01-02T17:24:14.789Z",
       "httpStatus": 200,
       "visibleText": 813,
       "a11y": {
@@ -14372,7 +14454,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:52:02.978Z",
+      "checkedAt": "2027-01-02T17:24:14.948Z",
       "httpStatus": 200,
       "visibleText": 1270,
       "a11y": {
@@ -14419,7 +14501,7 @@
       "links": [
         "https://www.desmos.com/scientific"
       ],
-      "checkedAt": "2027-01-01T18:52:03.307Z",
+      "checkedAt": "2027-01-02T17:24:15.251Z",
       "httpStatus": 200,
       "visibleText": 1221,
       "a11y": {
@@ -14464,7 +14546,7 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:52:04.049Z",
+      "checkedAt": "2027-01-02T17:24:16.220Z",
       "httpStatus": 200,
       "visibleText": 2080,
       "a11y": {
@@ -14509,9 +14591,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:52:05.298Z",
+      "checkedAt": "2027-01-02T17:24:16.756Z",
       "httpStatus": 200,
-      "visibleText": 2022,
+      "visibleText": 2027,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -14554,9 +14636,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:52:05.390Z",
+      "checkedAt": "2027-01-02T17:24:17.795Z",
       "httpStatus": 200,
-      "visibleText": 2002,
+      "visibleText": 1998,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -14599,9 +14681,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:52:05.557Z",
+      "checkedAt": "2027-01-02T17:24:18.039Z",
       "httpStatus": 200,
-      "visibleText": 1598,
+      "visibleText": 1606,
       "a11y": {
         "serious": 0,
         "other": 0,
@@ -14644,9 +14726,9 @@
         ]
       },
       "links": [],
-      "checkedAt": "2027-01-01T18:52:05.733Z",
+      "checkedAt": "2027-01-02T17:24:18.220Z",
       "httpStatus": 200,
-      "visibleText": 2668,
+      "visibleText": 2675,
       "a11y": {
         "serious": 0,
         "other": 0,
